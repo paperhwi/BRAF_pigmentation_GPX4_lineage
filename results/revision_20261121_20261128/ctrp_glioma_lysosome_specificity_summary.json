@@ -1,0 +1,842 @@
+{
+  "Glioma_KEGG80_panZ_minN20": {
+    "n_drugs": 491,
+    "median_rho": 0.06550807968233077,
+    "iqr_rho": [
+      -0.04474105236135238,
+      0.1837594008049583
+    ],
+    "n_pos": 318,
+    "pct_pos": 64.76578411405295,
+    "n_pos_p05": 27,
+    "n_neg_p05": 3,
+    "n_bh_q05": 0,
+    "min_bh_q": 0.6180689681535257,
+    "global_nonferro_zAUC_rho": 0.26723044397463,
+    "global_nonferro_zAUC_p": 0.07949496813964725,
+    "mw_p_gpx4_3": 0.004413852277885845,
+    "mw_p_ferro_4": 0.0012740447385098852,
+    "fisher_p_gpx4_3": 0.000149173159949072,
+    "fisher_p_ferro_4": 7.336384915528131e-06,
+    "ferro_4_details": [
+      {
+        "rank_pos": 2,
+        "pct_rank": 0.4073319755600815,
+        "drug_name": "ML162",
+        "n": 42,
+        "rho": 0.46568349404424286,
+        "p": 0.0018844189868500738,
+        "BH_q": 0.6180689681535257,
+        "partial_rho_adj_globalAUC": 0.38751951181052974,
+        "partial_p_adj_globalAUC": 0.012305082894594975,
+        "rho_curvecurator": 0.528401264079086
+      },
+      {
+        "rank_pos": 15,
+        "pct_rank": 3.054989816700611,
+        "drug_name": "(1S,3R)-Rsl3",
+        "n": 43,
+        "rho": 0.36031410450015094,
+        "p": 0.01762282139908414,
+        "BH_q": 0.744278144993403,
+        "partial_rho_adj_globalAUC": 0.28383192097345866,
+        "partial_p_adj_globalAUC": 0.0685164793632295,
+        "rho_curvecurator": 0.3000704721634954
+      },
+      {
+        "rank_pos": 23,
+        "pct_rank": 4.684317718940937,
+        "drug_name": "ML210",
+        "n": 43,
+        "rho": 0.32935668982180605,
+        "p": 0.03103141553347861,
+        "BH_q": 0.7562181309068069,
+        "partial_rho_adj_globalAUC": 0.274549974168555,
+        "partial_p_adj_globalAUC": 0.0784793136059485,
+        "rho_curvecurator": 0.3097251585623678
+      },
+      {
+        "rank_pos": 33,
+        "pct_rank": 6.720977596741344,
+        "drug_name": "erastin",
+        "n": 44,
+        "rho": 0.3002114164904862,
+        "p": 0.047705331168191846,
+        "BH_q": 0.7562181309068069,
+        "partial_rho_adj_globalAUC": 0.2328899605233131,
+        "partial_p_adj_globalAUC": 0.1328616574072726,
+        "rho_curvecurator": 0.31994362226920364
+      }
+    ]
+  },
+  "Glioma_KEGG80_panZ_minN35": {
+    "n_drugs": 405,
+    "median_rho": 0.06342494714587738,
+    "iqr_rho": [
+      -0.044185937475317995,
+      0.18358645488687222
+    ],
+    "n_pos": 260,
+    "pct_pos": 64.19753086419753,
+    "n_pos_p05": 23,
+    "n_neg_p05": 1,
+    "n_bh_q05": 0,
+    "min_bh_q": 0.5098124890064724,
+    "global_nonferro_zAUC_rho": 0.26723044397463,
+    "global_nonferro_zAUC_p": 0.07949496813964725,
+    "mw_p_gpx4_3": 0.003930341132086947,
+    "mw_p_ferro_4": 0.00104753622086913,
+    "fisher_p_gpx4_3": 0.00016114928283564504,
+    "fisher_p_ferro_4": 8.017377255504728e-06,
+    "ferro_4_details": [
+      {
+        "rank_pos": 1,
+        "pct_rank": 0.24691358024691357,
+        "drug_name": "ML162",
+        "n": 42,
+        "rho": 0.46568349404424286,
+        "p": 0.0018844189868500738,
+        "BH_q": 0.5098124890064724,
+        "partial_rho_adj_globalAUC": 0.38751951181052974,
+        "partial_p_adj_globalAUC": 0.012305082894594975,
+        "rho_curvecurator": 0.528401264079086
+      },
+      {
+        "rank_pos": 10,
+        "pct_rank": 2.4691358024691357,
+        "drug_name": "(1S,3R)-Rsl3",
+        "n": 43,
+        "rho": 0.36031410450015094,
+        "p": 0.01762282139908414,
+        "BH_q": 0.7471823121969187,
+        "partial_rho_adj_globalAUC": 0.28383192097345866,
+        "partial_p_adj_globalAUC": 0.0685164793632295,
+        "rho_curvecurator": 0.3000704721634954
+      },
+      {
+        "rank_pos": 15,
+        "pct_rank": 3.7037037037037037,
+        "drug_name": "ML210",
+        "n": 43,
+        "rho": 0.32935668982180605,
+        "p": 0.03103141553347861,
+        "BH_q": 0.7471823121969187,
+        "partial_rho_adj_globalAUC": 0.274549974168555,
+        "partial_p_adj_globalAUC": 0.0784793136059485,
+        "rho_curvecurator": 0.3097251585623678
+      },
+      {
+        "rank_pos": 22,
+        "pct_rank": 5.432098765432099,
+        "drug_name": "erastin",
+        "n": 44,
+        "rho": 0.3002114164904862,
+        "p": 0.047705331168191846,
+        "BH_q": 0.7471823121969187,
+        "partial_rho_adj_globalAUC": 0.2328899605233131,
+        "partial_p_adj_globalAUC": 0.1328616574072726,
+        "rho_curvecurator": 0.31994362226920364
+      }
+    ]
+  },
+  "Glioma_KEGG80_raw_minN20": {
+    "n_drugs": 491,
+    "median_rho": 0.059347629115070966,
+    "iqr_rho": [
+      -0.050972580448106916,
+      0.15445258612158008
+    ],
+    "n_pos": 309,
+    "pct_pos": 62.93279022403259,
+    "n_pos_p05": 18,
+    "n_neg_p05": 2,
+    "n_bh_q05": 0,
+    "min_bh_q": 0.5641050902427791,
+    "global_nonferro_zAUC_rho": 0.22269203664552503,
+    "global_nonferro_zAUC_p": 0.1462339695270674,
+    "mw_p_gpx4_3": 0.0033605245477075947,
+    "mw_p_ferro_4": 0.001125379194770559,
+    "fisher_p_gpx4_3": 4.161548667297189e-05,
+    "fisher_p_ferro_4": 0.0001626244530437651,
+    "ferro_4_details": [
+      {
+        "rank_pos": 1,
+        "pct_rank": 0.20366598778004075,
+        "drug_name": "ML162",
+        "n": 42,
+        "rho": 0.48448261891256794,
+        "p": 0.0011488902041604462,
+        "BH_q": 0.5641050902427791,
+        "partial_rho_adj_globalAUC": 0.42620563512701143,
+        "partial_p_adj_globalAUC": 0.005460360306858981,
+        "rho_curvecurator": 0.5219188072279394
+      },
+      {
+        "rank_pos": 7,
+        "pct_rank": 1.4256619144602851,
+        "drug_name": "(1S,3R)-Rsl3",
+        "n": 43,
+        "rho": 0.3810027182120206,
+        "p": 0.011713590580924109,
+        "BH_q": 0.9789301388338236,
+        "partial_rho_adj_globalAUC": 0.32585886390186264,
+        "partial_p_adj_globalAUC": 0.03520992455046871,
+        "rho_curvecurator": 0.32713178294573636
+      },
+      {
+        "rank_pos": 11,
+        "pct_rank": 2.240325865580448,
+        "drug_name": "ML210",
+        "n": 43,
+        "rho": 0.36469344608879495,
+        "p": 0.016197005217371066,
+        "BH_q": 0.9789301388338236,
+        "partial_rho_adj_globalAUC": 0.3303544054609636,
+        "partial_p_adj_globalAUC": 0.03262038377043443,
+        "rho_curvecurator": 0.33388704318936874
+      },
+      {
+        "rank_pos": 44,
+        "pct_rank": 8.961303462321792,
+        "drug_name": "erastin",
+        "n": 44,
+        "rho": 0.25609584214235376,
+        "p": 0.09335571096131272,
+        "BH_q": 0.9789301388338236,
+        "partial_rho_adj_globalAUC": 0.1982688717872204,
+        "partial_p_adj_globalAUC": 0.20247858439432256,
+        "rho_curvecurator": 0.29330514446793515
+      }
+    ]
+  },
+  "Glioma_KEGG80_raw_minN35": {
+    "n_drugs": 405,
+    "median_rho": 0.06053975280109804,
+    "iqr_rho": [
+      -0.049717799777511854,
+      0.1550590183970063
+    ],
+    "n_pos": 258,
+    "pct_pos": 63.70370370370371,
+    "n_pos_p05": 16,
+    "n_neg_p05": 1,
+    "n_bh_q05": 0,
+    "min_bh_q": 0.4653005326849807,
+    "global_nonferro_zAUC_rho": 0.22269203664552503,
+    "global_nonferro_zAUC_p": 0.1462339695270674,
+    "mw_p_gpx4_3": 0.0030968474531159204,
+    "mw_p_ferro_4": 0.0009413708130928556,
+    "fisher_p_gpx4_3": 5.0956294967792885e-05,
+    "fisher_p_ferro_4": 0.00019888165871757973,
+    "ferro_4_details": [
+      {
+        "rank_pos": 1,
+        "pct_rank": 0.24691358024691357,
+        "drug_name": "ML162",
+        "n": 42,
+        "rho": 0.48448261891256794,
+        "p": 0.0011488902041604462,
+        "BH_q": 0.4653005326849807,
+        "partial_rho_adj_globalAUC": 0.42620563512701143,
+        "partial_p_adj_globalAUC": 0.005460360306858981,
+        "rho_curvecurator": 0.5219188072279394
+      },
+      {
+        "rank_pos": 4,
+        "pct_rank": 0.9876543209876543,
+        "drug_name": "(1S,3R)-Rsl3",
+        "n": 43,
+        "rho": 0.3810027182120206,
+        "p": 0.011713590580924109,
+        "BH_q": 0.909791385571519,
+        "partial_rho_adj_globalAUC": 0.32585886390186264,
+        "partial_p_adj_globalAUC": 0.03520992455046871,
+        "rho_curvecurator": 0.32713178294573636
+      },
+      {
+        "rank_pos": 6,
+        "pct_rank": 1.4814814814814814,
+        "drug_name": "ML210",
+        "n": 43,
+        "rho": 0.36469344608879495,
+        "p": 0.016197005217371066,
+        "BH_q": 0.909791385571519,
+        "partial_rho_adj_globalAUC": 0.3303544054609636,
+        "partial_p_adj_globalAUC": 0.03262038377043443,
+        "rho_curvecurator": 0.33388704318936874
+      },
+      {
+        "rank_pos": 30,
+        "pct_rank": 7.407407407407407,
+        "drug_name": "erastin",
+        "n": 44,
+        "rho": 0.25609584214235376,
+        "p": 0.09335571096131272,
+        "BH_q": 0.9563019638410676,
+        "partial_rho_adj_globalAUC": 0.1982688717872204,
+        "partial_p_adj_globalAUC": 0.20247858439432256,
+        "rho_curvecurator": 0.29330514446793515
+      }
+    ]
+  },
+  "Glioma_Lyso4_panZ_minN20": {
+    "n_drugs": 491,
+    "median_rho": 0.004048804514458734,
+    "iqr_rho": [
+      -0.10170643310178193,
+      0.11336957616027382
+    ],
+    "n_pos": 247,
+    "pct_pos": 50.30549898167006,
+    "n_pos_p05": 3,
+    "n_neg_p05": 16,
+    "n_bh_q05": 0,
+    "min_bh_q": 0.266367134193225,
+    "global_nonferro_zAUC_rho": 0.17181113460183225,
+    "global_nonferro_zAUC_p": 0.2647757240940699,
+    "mw_p_gpx4_3": 0.013002740648467048,
+    "mw_p_ferro_4": 0.009742392515853895,
+    "fisher_p_gpx4_3": 1.0,
+    "fisher_p_ferro_4": 1.0,
+    "ferro_4_details": [
+      {
+        "rank_pos": 12,
+        "pct_rank": 2.443991853360489,
+        "drug_name": "ML162",
+        "n": 42,
+        "rho": 0.2948707560165303,
+        "p": 0.057999605504856826,
+        "BH_q": 0.9949374808008804,
+        "partial_rho_adj_globalAUC": 0.24760952414187823,
+        "partial_p_adj_globalAUC": 0.11855660587572307,
+        "rho_curvecurator": 0.32679685600842723
+      },
+      {
+        "rank_pos": 32,
+        "pct_rank": 6.517311608961304,
+        "drug_name": "ML210",
+        "n": 43,
+        "rho": 0.2241014799154334,
+        "p": 0.14854871032171818,
+        "BH_q": 0.9949374808008804,
+        "partial_rho_adj_globalAUC": 0.19735921862161138,
+        "partial_p_adj_globalAUC": 0.21027849744376634,
+        "rho_curvecurator": 0.21066143159166414
+      },
+      {
+        "rank_pos": 85,
+        "pct_rank": 17.311608961303463,
+        "drug_name": "(1S,3R)-Rsl3",
+        "n": 43,
+        "rho": 0.14587737843551798,
+        "p": 0.3506132231940571,
+        "BH_q": 0.9949374808008804,
+        "partial_rho_adj_globalAUC": 0.08067059301154124,
+        "partial_p_adj_globalAUC": 0.611553852139485,
+        "rho_curvecurator": 0.12642706131078224
+      },
+      {
+        "rank_pos": 124,
+        "pct_rank": 25.254582484725052,
+        "drug_name": "erastin",
+        "n": 44,
+        "rho": 0.1131782945736434,
+        "p": 0.4644844352849715,
+        "BH_q": 0.9949374808008804,
+        "partial_rho_adj_globalAUC": 0.06058341240358957,
+        "partial_p_adj_globalAUC": 0.6995556322114624,
+        "rho_curvecurator": 0.10415785764622974
+      }
+    ]
+  },
+  "Glioma_Lyso4_panZ_minN35": {
+    "n_drugs": 405,
+    "median_rho": 0.004048804514458734,
+    "iqr_rho": [
+      -0.09390243902439026,
+      0.0984596798550287
+    ],
+    "n_pos": 204,
+    "pct_pos": 50.37037037037037,
+    "n_pos_p05": 2,
+    "n_neg_p05": 11,
+    "n_bh_q05": 0,
+    "min_bh_q": 0.4394243965305748,
+    "global_nonferro_zAUC_rho": 0.17181113460183225,
+    "global_nonferro_zAUC_p": 0.2647757240940699,
+    "mw_p_gpx4_3": 0.010262307421933906,
+    "mw_p_ferro_4": 0.007159238550777438,
+    "fisher_p_gpx4_3": 1.0,
+    "fisher_p_ferro_4": 1.0,
+    "ferro_4_details": [
+      {
+        "rank_pos": 5,
+        "pct_rank": 1.2345679012345678,
+        "drug_name": "ML162",
+        "n": 42,
+        "rho": 0.2948707560165303,
+        "p": 0.057999605504856826,
+        "BH_q": 0.9905361087433584,
+        "partial_rho_adj_globalAUC": 0.24760952414187823,
+        "partial_p_adj_globalAUC": 0.11855660587572307,
+        "rho_curvecurator": 0.32679685600842723
+      },
+      {
+        "rank_pos": 21,
+        "pct_rank": 5.185185185185185,
+        "drug_name": "ML210",
+        "n": 43,
+        "rho": 0.2241014799154334,
+        "p": 0.14854871032171818,
+        "BH_q": 0.9905361087433584,
+        "partial_rho_adj_globalAUC": 0.19735921862161138,
+        "partial_p_adj_globalAUC": 0.21027849744376634,
+        "rho_curvecurator": 0.21066143159166414
+      },
+      {
+        "rank_pos": 64,
+        "pct_rank": 15.802469135802468,
+        "drug_name": "(1S,3R)-Rsl3",
+        "n": 43,
+        "rho": 0.14587737843551798,
+        "p": 0.3506132231940571,
+        "BH_q": 0.9905361087433584,
+        "partial_rho_adj_globalAUC": 0.08067059301154124,
+        "partial_p_adj_globalAUC": 0.611553852139485,
+        "rho_curvecurator": 0.12642706131078224
+      },
+      {
+        "rank_pos": 95,
+        "pct_rank": 23.45679012345679,
+        "drug_name": "erastin",
+        "n": 44,
+        "rho": 0.1131782945736434,
+        "p": 0.4644844352849715,
+        "BH_q": 0.9905361087433584,
+        "partial_rho_adj_globalAUC": 0.06058341240358957,
+        "partial_p_adj_globalAUC": 0.6995556322114624,
+        "rho_curvecurator": 0.10415785764622974
+      }
+    ]
+  },
+  "Glioma_AIFM2_panZ_minN20": {
+    "n_drugs": 491,
+    "median_rho": 0.05584383664428258,
+    "iqr_rho": [
+      -0.04918600261467336,
+      0.15016875037069877
+    ],
+    "n_pos": 320,
+    "pct_pos": 65.17311608961303,
+    "n_pos_p05": 18,
+    "n_neg_p05": 6,
+    "n_bh_q05": 0,
+    "min_bh_q": 0.20458471776716955,
+    "global_nonferro_zAUC_rho": 0.12573120053778186,
+    "global_nonferro_zAUC_p": 0.4160854198344686,
+    "mw_p_gpx4_3": 0.008320063214138028,
+    "mw_p_ferro_4": 0.005099399253123793,
+    "fisher_p_gpx4_3": 0.10620562895356685,
+    "fisher_p_ferro_4": 0.1391734541151156,
+    "ferro_4_details": [
+      {
+        "rank_pos": 19,
+        "pct_rank": 3.869653767820774,
+        "drug_name": "ML210",
+        "n": 43,
+        "rho": 0.33330816375325184,
+        "p": 0.028953277429459277,
+        "BH_q": 0.7794007260083411,
+        "partial_rho_adj_globalAUC": 0.32031693148345053,
+        "partial_p_adj_globalAUC": 0.03863201210111581,
+        "rho_curvecurator": 0.2931359972111744
+      },
+      {
+        "rank_pos": 31,
+        "pct_rank": 6.313645621181263,
+        "drug_name": "(1S,3R)-Rsl3",
+        "n": 43,
+        "rho": 0.2874726278678364,
+        "p": 0.06159389435009733,
+        "BH_q": 0.945081316434306,
+        "partial_rho_adj_globalAUC": 0.2705579429038905,
+        "partial_p_adj_globalAUC": 0.0830981770690325,
+        "rho_curvecurator": 0.3357530489697269
+      },
+      {
+        "rank_pos": 41,
+        "pct_rank": 8.35030549898167,
+        "drug_name": "ML162",
+        "n": 42,
+        "rho": 0.265629431764566,
+        "p": 0.08908965206312716,
+        "BH_q": 0.945223473450527,
+        "partial_rho_adj_globalAUC": 0.2502632763176955,
+        "partial_p_adj_globalAUC": 0.11453341267894619,
+        "rho_curvecurator": 0.18378509799940074
+      },
+      {
+        "rank_pos": 101,
+        "pct_rank": 20.570264765784113,
+        "drug_name": "erastin",
+        "n": 44,
+        "rho": 0.1747128061284536,
+        "p": 0.25666821573257503,
+        "BH_q": 0.9769309606565453,
+        "partial_rho_adj_globalAUC": 0.14217982011076294,
+        "partial_p_adj_globalAUC": 0.363089116963847,
+        "rho_curvecurator": 0.20818944304294149
+      }
+    ]
+  },
+  "Glioma_AIFM2_panZ_minN35": {
+    "n_drugs": 405,
+    "median_rho": 0.05353771819235514,
+    "iqr_rho": [
+      -0.05145867115762037,
+      0.14400060450327398
+    ],
+    "n_pos": 261,
+    "pct_pos": 64.44444444444444,
+    "n_pos_p05": 12,
+    "n_neg_p05": 3,
+    "n_bh_q05": 0,
+    "min_bh_q": 0.1687511419464433,
+    "global_nonferro_zAUC_rho": 0.12573120053778186,
+    "global_nonferro_zAUC_p": 0.4160854198344686,
+    "mw_p_gpx4_3": 0.006424677384949598,
+    "mw_p_ferro_4": 0.0037868508902196897,
+    "fisher_p_gpx4_3": 0.08648866540913809,
+    "fisher_p_ferro_4": 0.1137576604715519,
+    "ferro_4_details": [
+      {
+        "rank_pos": 10,
+        "pct_rank": 2.4691358024691357,
+        "drug_name": "ML210",
+        "n": 43,
+        "rho": 0.33330816375325184,
+        "p": 0.028953277429459277,
+        "BH_q": 0.939603413227978,
+        "partial_rho_adj_globalAUC": 0.32031693148345053,
+        "partial_p_adj_globalAUC": 0.03863201210111581,
+        "rho_curvecurator": 0.2931359972111744
+      },
+      {
+        "rank_pos": 20,
+        "pct_rank": 4.938271604938271,
+        "drug_name": "(1S,3R)-Rsl3",
+        "n": 43,
+        "rho": 0.2874726278678364,
+        "p": 0.06159389435009733,
+        "BH_q": 0.952307172965233,
+        "partial_rho_adj_globalAUC": 0.2705579429038905,
+        "partial_p_adj_globalAUC": 0.0830981770690325,
+        "rho_curvecurator": 0.3357530489697269
+      },
+      {
+        "rank_pos": 28,
+        "pct_rank": 6.91358024691358,
+        "drug_name": "ML162",
+        "n": 42,
+        "rho": 0.265629431764566,
+        "p": 0.08908965206312716,
+        "BH_q": 0.952307172965233,
+        "partial_rho_adj_globalAUC": 0.2502632763176955,
+        "partial_p_adj_globalAUC": 0.11453341267894619,
+        "rho_curvecurator": 0.18378509799940074
+      },
+      {
+        "rank_pos": 79,
+        "pct_rank": 19.506172839506174,
+        "drug_name": "erastin",
+        "n": 44,
+        "rho": 0.1747128061284536,
+        "p": 0.25666821573257503,
+        "BH_q": 0.9806662959593668,
+        "partial_rho_adj_globalAUC": 0.14217982011076294,
+        "partial_p_adj_globalAUC": 0.363089116963847,
+        "rho_curvecurator": 0.20818944304294149
+      }
+    ]
+  },
+  "Melanoma_Mel5_panZ_minN20": {
+    "n_drugs": 475,
+    "median_rho": -0.005473453749315818,
+    "iqr_rho": [
+      -0.13624549467325042,
+      0.13503345048051602
+    ],
+    "n_pos": 235,
+    "pct_pos": 49.473684210526315,
+    "n_pos_p05": 33,
+    "n_neg_p05": 28,
+    "n_bh_q05": 9,
+    "min_bh_q": 0.0003489739011607201,
+    "global_nonferro_zAUC_rho": -0.08060437866173295,
+    "global_nonferro_zAUC_p": 0.5943740763716334,
+    "mw_p_gpx4_3": 0.002833384071120676,
+    "mw_p_ferro_4": 0.0007593214990256046,
+    "fisher_p_gpx4_3": 0.0003073919712439769,
+    "fisher_p_ferro_4": 1.9537625290930734e-05,
+    "ferro_4_details": [
+      {
+        "rank_pos": 1,
+        "pct_rank": 0.21052631578947367,
+        "drug_name": "ML162",
+        "n": 44,
+        "rho": 0.6677942212825934,
+        "p": 7.346818971804633e-07,
+        "BH_q": 0.0003489739011607201,
+        "partial_rho_adj_globalAUC": 0.7111412368491871,
+        "partial_p_adj_globalAUC": 9.077587530840087e-08,
+        "rho_curvecurator": 0.6589147286821705
+      },
+      {
+        "rank_pos": 2,
+        "pct_rank": 0.42105263157894735,
+        "drug_name": "(1S,3R)-Rsl3",
+        "n": 45,
+        "rho": 0.6334200734685649,
+        "p": 3.0116878921494327e-06,
+        "BH_q": 0.0007152758743854903,
+        "partial_rho_adj_globalAUC": 0.6664483389926685,
+        "partial_p_adj_globalAUC": 7.877851510213e-07,
+        "rho_curvecurator": 0.6154150197628457
+      },
+      {
+        "rank_pos": 3,
+        "pct_rank": 0.631578947368421,
+        "drug_name": "ML210",
+        "n": 43,
+        "rho": 0.5824524312896406,
+        "p": 4.17341219687481e-05,
+        "BH_q": 0.005503511829160518,
+        "partial_rho_adj_globalAUC": 0.6258356486771391,
+        "partial_p_adj_globalAUC": 9.325462336483803e-06,
+        "rho_curvecurator": 0.5536091815161582
+      },
+      {
+        "rank_pos": 25,
+        "pct_rank": 5.2631578947368425,
+        "drug_name": "erastin",
+        "n": 44,
+        "rho": 0.3249224729209497,
+        "p": 0.031396205233068394,
+        "BH_q": 0.34681854617924385,
+        "partial_rho_adj_globalAUC": 0.37164801502351535,
+        "partial_p_adj_globalAUC": 0.014133647198406651,
+        "rho_curvecurator": 0.32670894996476385
+      }
+    ]
+  },
+  "Melanoma_Mel5_panZ_minN35": {
+    "n_drugs": 443,
+    "median_rho": 0.0005637773079633544,
+    "iqr_rho": [
+      -0.13027780113811566,
+      0.1375494071146245
+    ],
+    "n_pos": 223,
+    "pct_pos": 50.338600451467265,
+    "n_pos_p05": 32,
+    "n_neg_p05": 26,
+    "n_bh_q05": 10,
+    "min_bh_q": 0.0003254640804509453,
+    "global_nonferro_zAUC_rho": -0.08060437866173295,
+    "global_nonferro_zAUC_p": 0.5943740763716334,
+    "mw_p_gpx4_3": 0.00284326663748291,
+    "mw_p_ferro_4": 0.0007570464160877829,
+    "fisher_p_gpx4_3": 0.0003446421110552225,
+    "fisher_p_ferro_4": 2.2715048228639668e-05,
+    "ferro_4_details": [
+      {
+        "rank_pos": 1,
+        "pct_rank": 0.22573363431151242,
+        "drug_name": "ML162",
+        "n": 44,
+        "rho": 0.6677942212825934,
+        "p": 7.346818971804633e-07,
+        "BH_q": 0.0003254640804509453,
+        "partial_rho_adj_globalAUC": 0.7111412368491871,
+        "partial_p_adj_globalAUC": 9.077587530840087e-08,
+        "rho_curvecurator": 0.6589147286821705
+      },
+      {
+        "rank_pos": 2,
+        "pct_rank": 0.45146726862302483,
+        "drug_name": "(1S,3R)-Rsl3",
+        "n": 45,
+        "rho": 0.6334200734685649,
+        "p": 3.0116878921494327e-06,
+        "BH_q": 0.0006670888681110994,
+        "partial_rho_adj_globalAUC": 0.6664483389926685,
+        "partial_p_adj_globalAUC": 7.877851510213e-07,
+        "rho_curvecurator": 0.6154150197628457
+      },
+      {
+        "rank_pos": 3,
+        "pct_rank": 0.6772009029345373,
+        "drug_name": "ML210",
+        "n": 43,
+        "rho": 0.5824524312896406,
+        "p": 4.17341219687481e-05,
+        "BH_q": 0.005132748926985494,
+        "partial_rho_adj_globalAUC": 0.6258356486771391,
+        "partial_p_adj_globalAUC": 9.325462336483803e-06,
+        "rho_curvecurator": 0.5536091815161582
+      },
+      {
+        "rank_pos": 23,
+        "pct_rank": 5.191873589164786,
+        "drug_name": "erastin",
+        "n": 44,
+        "rho": 0.3249224729209497,
+        "p": 0.031396205233068394,
+        "BH_q": 0.3392321687377878,
+        "partial_rho_adj_globalAUC": 0.37164801502351535,
+        "partial_p_adj_globalAUC": 0.014133647198406651,
+        "rho_curvecurator": 0.32670894996476385
+      }
+    ]
+  },
+  "Melanoma_KEGG80_panZ_minN20": {
+    "n_drugs": 475,
+    "median_rho": 0.00922266139657444,
+    "iqr_rho": [
+      -0.12608899379478644,
+      0.13663164165491315
+    ],
+    "n_pos": 242,
+    "pct_pos": 50.94736842105263,
+    "n_pos_p05": 25,
+    "n_neg_p05": 18,
+    "n_bh_q05": 0,
+    "min_bh_q": 0.15773311402462611,
+    "global_nonferro_zAUC_rho": -0.05124884366327475,
+    "global_nonferro_zAUC_p": 0.7351799312762517,
+    "mw_p_gpx4_3": 0.007958950551640696,
+    "mw_p_ferro_4": 0.0032538663979272357,
+    "fisher_p_gpx4_3": 0.1500296490148217,
+    "fisher_p_ferro_4": 0.1950492650627654,
+    "ferro_4_details": [
+      {
+        "rank_pos": 18,
+        "pct_rank": 3.789473684210526,
+        "drug_name": "ML162",
+        "n": 44,
+        "rho": 0.33417899929527833,
+        "p": 0.02661984556693425,
+        "BH_q": 0.4291850662354077,
+        "partial_rho_adj_globalAUC": 0.35966112368195813,
+        "partial_p_adj_globalAUC": 0.017844228257520096,
+        "rho_curvecurator": 0.3744890768146582
+      },
+      {
+        "rank_pos": 44,
+        "pct_rank": 9.263157894736842,
+        "drug_name": "(1S,3R)-Rsl3",
+        "n": 45,
+        "rho": 0.2562007972666926,
+        "p": 0.08936294717085677,
+        "BH_q": 0.5593842794209075,
+        "partial_rho_adj_globalAUC": 0.2679358958305141,
+        "partial_p_adj_globalAUC": 0.07867434532571996,
+        "rho_curvecurator": 0.25507246376811593
+      },
+      {
+        "rank_pos": 76,
+        "pct_rank": 16.0,
+        "drug_name": "erastin",
+        "n": 44,
+        "rho": 0.19255709241215502,
+        "p": 0.21047263821535608,
+        "BH_q": 0.6674159702406055,
+        "partial_rho_adj_globalAUC": 0.2172211127859471,
+        "partial_p_adj_globalAUC": 0.16174934428331095,
+        "rho_curvecurator": 0.21042988019732203
+      },
+      {
+        "rank_pos": 77,
+        "pct_rank": 16.210526315789473,
+        "drug_name": "ML210",
+        "n": 43,
+        "rho": 0.19057686499546966,
+        "p": 0.22090392866403008,
+        "BH_q": 0.6782428768983241,
+        "partial_rho_adj_globalAUC": 0.20825573249633883,
+        "partial_p_adj_globalAUC": 0.1856738423681076,
+        "rho_curvecurator": 0.13606161280579887
+      }
+    ]
+  },
+  "Melanoma_KEGG80_panZ_minN35": {
+    "n_drugs": 443,
+    "median_rho": 0.009354413702239788,
+    "iqr_rho": [
+      -0.11893665821876134,
+      0.1456914083082332
+    ],
+    "n_pos": 228,
+    "pct_pos": 51.46726862302483,
+    "n_pos_p05": 25,
+    "n_neg_p05": 17,
+    "n_bh_q05": 0,
+    "min_bh_q": 0.15277710338714826,
+    "global_nonferro_zAUC_rho": -0.05124884366327475,
+    "global_nonferro_zAUC_p": 0.7351799312762517,
+    "mw_p_gpx4_3": 0.008381612759707113,
+    "mw_p_ferro_4": 0.003472996958969226,
+    "fisher_p_gpx4_3": 0.16026726717775147,
+    "fisher_p_ferro_4": 0.20797935426992462,
+    "ferro_4_details": [
+      {
+        "rank_pos": 17,
+        "pct_rank": 3.8374717832957113,
+        "drug_name": "ML162",
+        "n": 44,
+        "rho": 0.33417899929527833,
+        "p": 0.02661984556693425,
+        "BH_q": 0.4140740130866475,
+        "partial_rho_adj_globalAUC": 0.35966112368195813,
+        "partial_p_adj_globalAUC": 0.017844228257520096,
+        "rho_curvecurator": 0.3744890768146582
+      },
+      {
+        "rank_pos": 42,
+        "pct_rank": 9.48081264108352,
+        "drug_name": "(1S,3R)-Rsl3",
+        "n": 45,
+        "rho": 0.2562007972666926,
+        "p": 0.08936294717085677,
+        "BH_q": 0.5522583877328884,
+        "partial_rho_adj_globalAUC": 0.2679358958305141,
+        "partial_p_adj_globalAUC": 0.07867434532571996,
+        "rho_curvecurator": 0.25507246376811593
+      },
+      {
+        "rank_pos": 72,
+        "pct_rank": 16.252821670428894,
+        "drug_name": "erastin",
+        "n": 44,
+        "rho": 0.19255709241215502,
+        "p": 0.21047263821535608,
+        "BH_q": 0.6522968572017016,
+        "partial_rho_adj_globalAUC": 0.2172211127859471,
+        "partial_p_adj_globalAUC": 0.16174934428331095,
+        "rho_curvecurator": 0.21042988019732203
+      },
+      {
+        "rank_pos": 73,
+        "pct_rank": 16.478555304740407,
+        "drug_name": "ML210",
+        "n": 43,
+        "rho": 0.19057686499546966,
+        "p": 0.22090392866403008,
+        "BH_q": 0.6657172816201723,
+        "partial_rho_adj_globalAUC": 0.20825573249633883,
+        "partial_p_adj_globalAUC": 0.1856738423681076,
+        "rho_curvecurator": 0.13606161280579887
+      }
+    ]
+  }
+}

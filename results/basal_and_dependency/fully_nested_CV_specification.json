@@ -1,0 +1,83 @@
+{
+  "gene_panels": {
+    "AXL": [
+      "AXL",
+      "NGFR",
+      "WNT5A",
+      "EGFR",
+      "NRG1",
+      "LOXL2",
+      "FN1",
+      "TGFBI",
+      "SERPINE1",
+      "FOSL1"
+    ],
+    "MITF": [
+      "MITF",
+      "MLANA",
+      "PMEL",
+      "TYR",
+      "TYRP1",
+      "DCT",
+      "SOX10",
+      "GPR143",
+      "TRPM1"
+    ],
+    "NRF2": [
+      "NQO1",
+      "GCLC",
+      "GCLM",
+      "TXN",
+      "TXNRD1",
+      "SRXN1",
+      "GSR",
+      "HMOX1",
+      "G6PD",
+      "ME1",
+      "ABCC1",
+      "FTL",
+      "FTH1",
+      "AKR1C1"
+    ],
+    "GSH": [
+      "GPX4",
+      "GCLC",
+      "GCLM",
+      "GSS",
+      "GSR"
+    ],
+    "NRF2_disjoint": [
+      "NQO1",
+      "TXN",
+      "TXNRD1",
+      "SRXN1",
+      "HMOX1",
+      "G6PD",
+      "ME1",
+      "ABCC1",
+      "FTL",
+      "FTH1",
+      "AKR1C1"
+    ]
+  },
+  "alpha_grid": [
+    0.001,
+    0.0031622776601683794,
+    0.01,
+    0.03162277660168379,
+    0.1,
+    0.31622776601683794,
+    1.0,
+    3.1622776601683795,
+    10.0,
+    31.622776601683793,
+    100.0,
+    316.22776601683796,
+    1000.0
+  ],
+  "outer": "LeaveOneGroupOut, PatientID, 39 donors",
+  "inner": "5-fold GroupKFold, PatientID, mean fold MSE selection",
+  "transformations": "Training-only gene z (population SD), fixed panel averaging, training-only module z, ridge with intercept",
+  "comparison_with_prior": "Prior analysis fixed gene z reference from all official RNA models, then nested module scaling/ridge. This analysis recomputes the gene reference within melanoma training folds. Reference population and any unlabeled test inclusion both change.",
+  "solver_validation": "Every outer prediction matched independent sklearn Ridge solver; allelic-model predictions matched prior donor-grouped analysis within 1e-10"
+}

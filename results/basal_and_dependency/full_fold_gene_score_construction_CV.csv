@@ -1,0 +1,2 @@
+scheme,n_models,n_donors,R2,RMSE,Q2
+nested_leave_one_donor_out_gene_z_fitted_in_every_training_fold,42,39,0.395886791453015,2.296791416620909,0.42335380902641917

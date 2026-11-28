@@ -1,0 +1,10 @@
+{
+  "seed": 20261117,
+  "bootstrap_resamples": 10000,
+  "CI": "percentile 95%, independent-model or donor-median as labelled",
+  "allele_effect_direction": "V600E minus non-V600E",
+  "lineage_effect_direction": "glioma minus melanoma",
+  "actual_NC_signature_scores": "unweighted mean of gene-wise z-scores computed over all official expression models; basal cross-model exploratory association, not treatment-induced dependency",
+  "CV": "R2_global_mean uses observed grand mean denominator; Q2 uses each held-out fold training mean; strict nested patient CV scales only inner training data",
+  "python": "3.12.14"
+}

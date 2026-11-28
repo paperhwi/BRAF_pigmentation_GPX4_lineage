@@ -1,0 +1,48 @@
+{
+  "n_GSE77940_pairs": 6,
+  "n_GSE196434_pairs": 9,
+  "n_scores_reproduced": 390,
+  "maximum_absolute_delta_error": 4.440892098500626e-16,
+  "original_GSE196434_rows": 60667,
+  "gene_assigned_rows": 60662,
+  "nonexpression_HTSeq_counter_rows": [
+    "__no_feature",
+    "__ambiguous",
+    "__too_low_aQual",
+    "__not_aligned",
+    "__alignment_not_unique"
+  ],
+  "mapped_rows": 42050,
+  "min_mapped_fraction_of_gene_assigned_counts": 0.968516960899945,
+  "max_mapped_fraction_of_gene_assigned_counts": 0.9947498596572991,
+  "legacy_nonexpression_coverage_tests": 30,
+  "public_file_matches": [
+    {
+      "accession": "GSE77940",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE77nnn/GSE77940/suppl/GSE77940_pre_post_melanoma.xlsx",
+      "local_original": "<WORKSPACE_PARENT>\\05_public_data_preliminary\\braf\\GSE77940_pre_post_melanoma.xlsx",
+      "fresh_copy": "<PROJECT_ROOT>\\verification_20261118\\clinical_secondary\\GSE77940_pre_post_melanoma.xlsx",
+      "retrieved_utc": "2026-11-18T05:36:18.234945+00:00",
+      "ok": true,
+      "fresh_bytes": 6370311,
+      "fresh_sha256": "58f75964dfbf6d6270c53bde0e9239133693f48d81a0ebc7c96d04cc6972355d",
+      "original_sha256": "58f75964dfbf6d6270c53bde0e9239133693f48d81a0ebc7c96d04cc6972355d",
+      "byte_identical": true
+    },
+    {
+      "accession": "GSE196434",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE196nnn/GSE196434/suppl/GSE196434_MR_GEO_rawdata.txt.gz",
+      "local_original": "<WORKSPACE_PARENT>\\05_public_data_preliminary\\braf\\GSE196434_MR_GEO_rawdata.txt.gz",
+      "fresh_copy": "<PROJECT_ROOT>\\verification_20261118\\clinical_secondary\\GSE196434_MR_GEO_rawdata.txt.gz",
+      "retrieved_utc": "2026-11-18T05:36:18.238497+00:00",
+      "ok": true,
+      "fresh_bytes": 2974598,
+      "fresh_sha256": "db641ce4b05c4ae4843c6026a035f1455bbe175e42a9b6ec89e1181e98d335be",
+      "original_sha256": "db641ce4b05c4ae4843c6026a035f1455bbe175e42a9b6ec89e1181e98d335be",
+      "byte_identical": true
+    }
+  ],
+  "unique_mapped_symbols": 42014,
+  "duplicate_symbol_rows_beyond_first": 36,
+  "preferred_GSE196434_variant": "gene_assigned_symbol_sum_before_log"
+}

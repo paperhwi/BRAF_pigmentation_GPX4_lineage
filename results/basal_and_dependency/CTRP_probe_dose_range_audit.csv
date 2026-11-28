@@ -1,0 +1,13 @@
+drug,lineage_group,min_dose_M,max_dose_M,n_source_records
+ML162,Glioma,1e-09,3.3e-05,43
+ML162,Melanoma,1e-09,1.7e-05,1
+ML162,Melanoma,1e-09,3.3e-05,45
+ML210,Glioma,1e-09,1.7e-05,2
+ML210,Glioma,1e-09,3.3e-05,42
+ML210,Melanoma,1e-09,1.7e-05,2
+ML210,Melanoma,1e-09,3.3e-05,43
+RSL3,Glioma,1e-09,1.7e-05,8
+RSL3,Glioma,1e-09,3.3e-05,37
+RSL3,Melanoma,1e-09,1.7e-05,6
+RSL3,Melanoma,1e-09,3.3e-05,40
+RSL3,Melanoma,4.1e-09,1.7e-05,1

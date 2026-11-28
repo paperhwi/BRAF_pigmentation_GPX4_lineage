@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-18",
+  "checks": {
+    "raw_join_and_source_claim_validation.csv": {
+      "n": 84,
+      "PASS": 84,
+      "REVIEW": 0
+    },
+    "recomputation_and_figure_claim_validation.csv": {
+      "n": 116,
+      "PASS": 116,
+      "REVIEW": 0
+    }
+  },
+  "all_prior_17_numeric_CSVs_reproduced": true,
+  "new_factual_caption_issue": "CTRP V600E glioma ML210 models are KG-1-C, NMC-G1, DBTRG-05MG; AM-38 is a CRISPR-model label and not one of these three CTRP models",
+  "fully_nested_gene_CV_R2": {
+    "BRAF_allele": -0.06719,
+    "state": 0.395887,
+    "state_and_defense": 0.299156,
+    "state_and_disjoint_defense": 0.299754
+  },
+  "previous_results_preserved": true
+}

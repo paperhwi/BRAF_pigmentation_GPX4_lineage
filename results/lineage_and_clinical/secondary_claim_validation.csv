@@ -1,0 +1,11 @@
+claim,status,evidence
+Official supplementary source for both matrices,PASS,Both freshly downloaded supplements SHA256-identical to historical local files; official_supplement_hash_verification.csv
+GSE77940 measurement unit,CORRECTED,"GEO explicitly identifies RPKM, not FPKM/counts; log2(RPKM+0.1) used"
+GSE77940 pairing and treatment,PASS,"Six patients, one pre/one relapse specimen each;5dabrafenib+trametinib,1dabrafenib"
+GSE196434 pairing and treatment,PASS,"Nine patients,13PRE and15POST profiles;6BRAFi monotherapy,3BRAFi+MEKi;patient-phase averaging"
+GSE196434 preferred expression processing,CORRECTED,Exclude5HTSeq counters;all60662ENSGrows in denominator;SUMduplicate symbols beforelog2(CPM+1)
+All secondary patients exact BRAF V600E,NOT_ESTABLISHED,GEO does not provide a verified sample-level allele manifest;do not impose an all-V600E assumption
+Secondary cohorts represent early DTP validation,REJECTED,"GSE77940 is relapse;GSE196434 PRE/POST FFPE multiple lesions,heterogeneousregimens;not an early matchedcellstate experiment"
+Current Hugo2015 citation supports these secondary accessions,CORRECTED,GSE77940 PMIDs24265154/27124452;GSE196434 PMIDs35643181/41550951
+Legacy clinical module inference includes expression only,CORRECTED,30legacy __n coverage-count tests across3cohorts are invalid as expression outcomes and excluded;26true module family here
+Secondary NC programs induced significantly,NOT_DETECTED,Preferredcore/reg p=.671875/.953125 GSE196434;.75/.4375GSE77940;all26moduleBHq>=.8125

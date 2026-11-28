@@ -1,0 +1,7 @@
+{
+  "lineage_library_chi2": 29.749910803482237,
+  "df": 5,
+  "p": 1.651790576678748e-05,
+  "common_media_rule": "at least 4 measured models per disease cohort in same onboarded media; exploratory and unadjusted",
+  "global_gene_z_scaling": "Original score weights were standardized across all official RNA models. New CV recomputes every gene z score in inner/outer training folds; it changes both preprocessing and reference population, so is a sensitivity, not a correction to a prespecified external feature."
+}

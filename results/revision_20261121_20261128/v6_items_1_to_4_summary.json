@@ -1,0 +1,710 @@
+{
+  "item1_gba_audit": {
+    "depmap_24q4_columns": [
+      "GBA2 (57704)",
+      "GBA (2629)"
+    ],
+    "lysosome_core4_contains_gba": false,
+    "developmental_26_panels_contain_gba": 0,
+    "depmap_column_is_GBA_Entrez_2629_which_is_HGNC_GBA1": true,
+    "saved_clear_max_abs_diff_vs_28_with_Entrez2629": 8.881784197001252e-16,
+    "clear_measured_genes": 28,
+    "kegg_measured_genes": 80,
+    "panZ_corr_clear28_vs_hypothetical27": 0.9993829316762802,
+    "panZ_corr_kegg80_vs_hypothetical79": 0.9998728877765792,
+    "gba1_melanoma_18888_rank": [
+      {
+        "gene": "GBA",
+        "mean_log2TPM_mel": 6.723122400354671,
+        "sd_log2TPM_mel": 0.8473058983205194,
+        "rho_GPX4": 0.0853583916083916,
+        "prho_GPX4_adj_MITF": -0.1272062033685058,
+        "prho_GPX4_adj_AXL": 0.0275587508944772,
+        "prho_GPX4_adj_MITF_AXL": -0.1096850855594179,
+        "rank_pos_resistance": 4427,
+        "rank_neg_sensitivity": 14462,
+        "rank_pos_adj_MITF": 13884,
+        "rank_pos_adj_MITF_AXL": 13782
+      },
+      {
+        "gene": "GBA2",
+        "mean_log2TPM_mel": 4.92852883867682,
+        "sd_log2TPM_mel": 0.7296952888087554,
+        "rho_GPX4": 0.0126094035125918,
+        "prho_GPX4_adj_MITF": -0.0402228276380944,
+        "prho_GPX4_adj_AXL": -0.0064040451090484,
+        "prho_GPX4_adj_MITF_AXL": -0.0369924848875151,
+        "rank_pos_resistance": 6961,
+        "rank_neg_sensitivity": 11928,
+        "rank_pos_adj_MITF": 9213,
+        "rank_pos_adj_MITF_AXL": 10010
+      }
+    ],
+    "geo_symbol_presence": [
+      {
+        "dataset": "GSE75299_batch1",
+        "has_GBA": true,
+        "has_GBA1": false
+      },
+      {
+        "dataset": "GSE103687_batch4",
+        "has_GBA": true,
+        "has_GBA1": false
+      },
+      {
+        "dataset": "GSE103688_batch3",
+        "has_GBA": true,
+        "has_GBA1": false
+      },
+      {
+        "dataset": "GSE249718_BT40",
+        "has_GBA": true,
+        "has_GBA1": false
+      },
+      {
+        "dataset": "GSE287972_STN49",
+        "has_GBA": true,
+        "has_GBA1": false
+      },
+      {
+        "dataset": "GSE287972_GSM8756617_SU-aGBM5",
+        "has_GBA": true,
+        "has_GBA1": false
+      },
+      {
+        "dataset": "GSE75299_Patient",
+        "has_GBA": true,
+        "has_GBA1": false
+      },
+      {
+        "dataset": "GSE77940_Patient",
+        "has_GBA": false,
+        "has_GBA1": false
+      }
+    ]
+  },
+  "item2_fig1d_cv": {
+    "n_models": 42,
+    "n_donors": 39,
+    "R2_BRAF_only": -0.06719022812720654,
+    "R2_state_only": 0.39588679145301486,
+    "R2_state_plus_BRAF": 0.3788383904469811,
+    "Q2_state_only": 0.42335380902641906,
+    "Q2_state_plus_BRAF": 0.40708054209030153,
+    "RMSE_state_only": 2.2967914166209096,
+    "RMSE_state_plus_BRAF": 2.328974288897397,
+    "LOO_fixed_R2_state_only": 0.4024554688579737,
+    "LOO_fixed_R2_state_plus_BRAF": 0.38236253071791637,
+    "donor_grouped_fixed_R2_state_only": 0.40798886489840724,
+    "donor_grouped_fixed_R2_state_plus_BRAF": 0.39114598844823256,
+    "OLS_LODO_R2_state_only": 0.3944079799803418,
+    "OLS_LODO_R2_state_plus_BRAF": 0.3779324683597701,
+    "R2_state_plus_BRAF_3cat": 0.34526229777952944,
+    "R2_state_plus_BRAF_interaction": 0.3722824795951163,
+    "delta_R2_adding_BRAF": -0.017048401006033775,
+    "delta_R2_95CI_donor_boot": [
+      -0.07077429255260353,
+      0.02330304891617239
+    ],
+    "delta_R2_p_boot": 0.456,
+    "other_endpoints": [
+      {
+        "endpoint": "GPX4_Chronos_n65",
+        "n_models": 65,
+        "n_donors": 57,
+        "R2_BRAF_only": -0.04682917601322911,
+        "R2_state_only": 0.2523508319941632,
+        "R2_state_plus_BRAF": 0.241887831915513,
+        "delta_R2_adding_BRAF": -0.010463000078650198
+      },
+      {
+        "endpoint": "RSL3_knownBRAF",
+        "n_models": 44,
+        "n_donors": 41,
+        "R2_BRAF_only": -0.0488804695140419,
+        "R2_state_only": 0.34999740131842094,
+        "R2_state_plus_BRAF": 0.32302001195240704,
+        "delta_R2_adding_BRAF": -0.026977389366013904
+      },
+      {
+        "endpoint": "ML162_knownBRAF",
+        "n_models": 43,
+        "n_donors": 41,
+        "R2_BRAF_only": -0.051601629085872514,
+        "R2_state_only": 0.38926111136513797,
+        "R2_state_plus_BRAF": 0.37464271870866184,
+        "delta_R2_adding_BRAF": -0.014618392656476131
+      }
+    ]
+  },
+  "item3_braf_sensitivity": {
+    "melanoma_crispr_66_counts": {
+      "V600E": 45,
+      "No BRAF call": 15,
+      "Other BRAF": 6
+    },
+    "glioma_crispr_72_counts": {
+      "No BRAF call": 67,
+      "V600E": 4,
+      "Other BRAF": 1
+    },
+    "glioma_68_nonV600E_breakdown": {
+      "No BRAF call": 67,
+      "Other BRAF": 1
+    },
+    "glioma_68_WES_WGS_sequenced_count": 0,
+    "glioma_other_braf_models": [
+      {
+        "ModelID": "ACH-001610",
+        "CellLineName": "NP 5",
+        "PatientID": "PT-WoVaBP",
+        "OncotreePrimaryDisease": "Diffuse Glioma",
+        "OncotreeSubtype": "Glioblastoma",
+        "BRAF_status": "Other BRAF",
+        "GPX4": -0.9807769175192328
+      }
+    ],
+    "melanoma_other_braf_models": [
+      {
+        "ModelID": "ACH-000304",
+        "CellLineName": "WM-115",
+        "PatientID": "PT-JAyPtz",
+        "OncotreePrimaryDisease": "Melanoma",
+        "OncotreeSubtype": "Melanoma",
+        "BRAF_status": "Other BRAF",
+        "GPX4": -0.1522143077064205
+      },
+      {
+        "ModelID": "ACH-000801",
+        "CellLineName": "Hs 936.T",
+        "PatientID": "PT-1I8hCi",
+        "OncotreePrimaryDisease": "Melanoma",
+        "OncotreeSubtype": "Melanoma",
+        "BRAF_status": "Other BRAF",
+        "GPX4": -0.3302724354671542
+      },
+      {
+        "ModelID": "ACH-000810",
+        "CellLineName": "SK-MEL-30",
+        "PatientID": "PT-1TshCj",
+        "OncotreePrimaryDisease": "Melanoma",
+        "OncotreeSubtype": "Cutaneous Melanoma",
+        "BRAF_status": "Other BRAF",
+        "GPX4": -0.387294717838343
+      },
+      {
+        "ModelID": "ACH-000882",
+        "CellLineName": "IGR-1",
+        "PatientID": "PT-MRf5jM",
+        "OncotreePrimaryDisease": "Melanoma",
+        "OncotreeSubtype": "Melanoma",
+        "BRAF_status": "Other BRAF",
+        "GPX4": -0.298402731283236
+      },
+      {
+        "ModelID": "ACH-001239",
+        "CellLineName": "WM-266-4",
+        "PatientID": "PT-JAyPtz",
+        "OncotreePrimaryDisease": "Melanoma",
+        "OncotreeSubtype": "Melanoma",
+        "BRAF_status": "Other BRAF",
+        "GPX4": -0.4093766353482616
+      },
+      {
+        "ModelID": "ACH-001563",
+        "CellLineName": "MM127",
+        "PatientID": "PT-uwdvUG",
+        "OncotreePrimaryDisease": "Melanoma",
+        "OncotreeSubtype": "Melanoma",
+        "BRAF_status": "Other BRAF",
+        "GPX4": -0.3619399862019509
+      }
+    ],
+    "sensitivity_tests": [
+      {
+        "comparison": "Melanoma_CRISPR_GPX4_V600E_vs_OtherBRAF_excl_nocall (model-level)",
+        "n_V600E": 45,
+        "n_verified_nonV600E": 6,
+        "median_V600E": -0.4865660494545808,
+        "median_verified_nonV600E": -0.3461062108345525,
+        "median_diff": -0.1404598386200283,
+        "Hodges_Lehmann_shift": -0.17706953232139233,
+        "HL_95CI_bootstrap": [
+          -0.3343517417481603,
+          -0.07215156941771972
+        ],
+        "HL_exact_rank_CI": [
+          -0.5546324530818723,
+          0.026489196453208963
+        ],
+        "HL_exact_rank_CI_max_level": 0.9534448006769776,
+        "MWU_two_sided_p": 0.09335116100094062,
+        "mean_V600E": -0.5855609790317061,
+        "mean_verified_nonV600E": -0.32325013564089433,
+        "mean_diff": -0.2623108433908118,
+        "mean_diff_95CI_pooled_t": [
+          -0.588933102891229,
+          0.06431141610960545
+        ],
+        "pooled_t_p": 0.11297294011176198,
+        "mean_diff_95CI_Welch": [
+          -0.40399653207526187,
+          -0.12062515470636173
+        ],
+        "Welch_t_p": 0.00062447574902527,
+        "Hedges_g": -0.6906285993743847
+      },
+      {
+        "comparison": "Melanoma_CRISPR_GPX4_V600E_vs_OtherBRAF_excl_nocall (donor-median)",
+        "n_V600E": 38,
+        "n_verified_nonV600E": 5,
+        "median_V600E": -0.4780035653002702,
+        "median_verified_nonV600E": -0.3302724354671542,
+        "median_diff": -0.14773112983311604,
+        "Hodges_Lehmann_shift": -0.16621370028302518,
+        "HL_95CI_bootstrap": [
+          -0.2948059755327614,
+          -0.04272140943320163
+        ],
+        "HL_exact_rank_CI": [
+          -0.6095433246653348,
+          0.1070452827841547
+        ],
+        "HL_exact_rank_CI_max_level": 0.9511634140108332,
+        "MWU_two_sided_p": 0.2258658339202866,
+        "mean_V600E": -0.5798393531880258,
+        "mean_verified_nonV600E": -0.33174106846360507,
+        "mean_diff": -0.24809828472442075,
+        "mean_diff_95CI_pooled_t": [
+          -0.6236598114293022,
+          0.12746324198046072
+        ],
+        "pooled_t_p": 0.18952742382429036,
+        "mean_diff_95CI_Welch": [
+          -0.3885529430799256,
+          -0.10764362636891592
+        ],
+        "Welch_t_p": 0.0009367831407378384,
+        "Hedges_g": -0.6229958297301627
+      },
+      {
+        "comparison": "DiffuseGlioma_all72_CRISPR_GPX4_V600E_vs_OtherBRAF_excl_nocall (model-level)",
+        "n_V600E": 4,
+        "n_verified_nonV600E": 1,
+        "median_V600E": -1.0283871458684952,
+        "median_verified_nonV600E": -0.9807769175192328,
+        "median_diff": -0.04761022834926243,
+        "Hodges_Lehmann_shift": -0.04761022834926243,
+        "HL_95CI_bootstrap": [
+          -0.6508950359854003,
+          0.5271266148010882
+        ],
+        "HL_exact_rank_CI": [
+          -0.6508950359854003,
+          0.5271266148010882
+        ],
+        "HL_exact_rank_CI_max_level": 0.6,
+        "MWU_two_sided_p": 1.0,
+        "mean_V600E": -1.0355241369899422,
+        "mean_verified_nonV600E": -0.9807769175192328,
+        "mean_diff": -0.054747219470709374,
+        "mean_diff_95CI_pooled_t": [
+          -1.8303305601233335,
+          1.720836121181915
+        ],
+        "pooled_t_p": 0.9280212980540662,
+        "mean_diff_95CI_Welch": [
+          NaN,
+          NaN
+        ],
+        "Welch_t_p": NaN,
+        "Hedges_g": -0.07978741569043248
+      },
+      {
+        "comparison": "Glioblastoma_only_CRISPR_GPX4_V600E_vs_OtherBRAF_excl_nocall",
+        "n_V600E": 4,
+        "n_verified_nonV600E": 1,
+        "median_V600E": -1.0283871458684952,
+        "median_verified_nonV600E": -0.9807769175192328,
+        "median_diff": -0.04761022834926243,
+        "Hodges_Lehmann_shift": -0.04761022834926243,
+        "HL_95CI_bootstrap": [
+          -0.6508950359854003,
+          0.5271266148010882
+        ],
+        "HL_exact_rank_CI": [
+          -0.6508950359854003,
+          0.5271266148010882
+        ],
+        "HL_exact_rank_CI_max_level": 0.6,
+        "MWU_two_sided_p": 1.0,
+        "mean_V600E": -1.0355241369899422,
+        "mean_verified_nonV600E": -0.9807769175192328,
+        "mean_diff": -0.054747219470709374,
+        "mean_diff_95CI_pooled_t": [
+          -1.8303305601233335,
+          1.720836121181915
+        ],
+        "pooled_t_p": 0.9280212980540662,
+        "mean_diff_95CI_Welch": [
+          NaN,
+          NaN
+        ],
+        "Welch_t_p": NaN,
+        "Hedges_g": -0.07978741569043248
+      },
+      {
+        "comparison": "Glioblastoma_only_CRISPR_GPX4_V600E_vs_all_nonV600E",
+        "n_V600E": 4,
+        "n_verified_nonV600E": 47,
+        "median_V600E": -1.0283871458684952,
+        "median_verified_nonV600E": -1.0364127642923775,
+        "median_diff": 0.008025618423882275,
+        "Hodges_Lehmann_shift": 0.12513325321493615,
+        "HL_95CI_bootstrap": [
+          -0.36904140449397127,
+          0.5420221032721664
+        ],
+        "HL_exact_rank_CI": [
+          -0.4439042179398741,
+          0.8410789579444398
+        ],
+        "HL_exact_rank_CI_max_level": 0.9506522609043617,
+        "MWU_two_sided_p": 0.6975830332132853,
+        "mean_V600E": -1.0355241369899422,
+        "mean_verified_nonV600E": -1.3106033831201216,
+        "mean_diff": 0.2750792461301794,
+        "mean_diff_95CI_pooled_t": [
+          -0.5366899022055317,
+          1.0868483944658904
+        ],
+        "pooled_t_p": 0.49909450695164304,
+        "mean_diff_95CI_Welch": [
+          -0.4611987767230621,
+          1.011357268983421
+        ],
+        "Welch_t_p": 0.36868296431522635,
+        "Hedges_g": 0.34922259487682256
+      },
+      {
+        "comparison": "Melanoma_CTRPv2_ML210_V600E_vs_OtherBRAF_excl_nocall",
+        "n_V600E": 30,
+        "n_verified_nonV600E": 5,
+        "median_V600E": 11.742,
+        "median_verified_nonV600E": 14.73,
+        "median_diff": -2.9879999999999995,
+        "Hodges_Lehmann_shift": -1.3485000000000005,
+        "HL_95CI_bootstrap": [
+          -3.5385,
+          2.324
+        ],
+        "HL_exact_rank_CI": [
+          -4.1598500000000005,
+          2.324
+        ],
+        "HL_exact_rank_CI_max_level": 0.9518470144656103,
+        "MWU_two_sided_p": 0.39461297715567156,
+        "mean_V600E": 11.429693333333335,
+        "mean_verified_nonV600E": 12.62788,
+        "mean_diff": -1.1981866666666647,
+        "mean_diff_95CI_pooled_t": [
+          -4.190556100507765,
+          1.7941827671744357
+        ],
+        "pooled_t_p": 0.42111392914115126,
+        "mean_diff_95CI_Welch": [
+          -5.016258273824311,
+          2.6198849404909823
+        ],
+        "Welch_t_p": 0.4619529137459098,
+        "Hedges_g": -0.3845008452626569
+      },
+      {
+        "comparison": "Melanoma_CTRPv2_RSL3_V600E_vs_OtherBRAF_excl_nocall",
+        "n_V600E": 31,
+        "n_verified_nonV600E": 5,
+        "median_V600E": 9.8168,
+        "median_verified_nonV600E": 11.43,
+        "median_diff": -1.613199999999999,
+        "Hodges_Lehmann_shift": -1.5763999999999996,
+        "HL_95CI_bootstrap": [
+          -4.388199999999999,
+          0.9879999999999995
+        ],
+        "HL_exact_rank_CI": [
+          -4.8435,
+          1.3878000000000004
+        ],
+        "HL_exact_rank_CI_max_level": 0.9531555046260929,
+        "MWU_two_sided_p": 0.37147207367795604,
+        "mean_V600E": 9.890911290322581,
+        "mean_verified_nonV600E": 11.51516,
+        "mean_diff": -1.6242487096774187,
+        "mean_diff_95CI_pooled_t": [
+          -4.665192933971166,
+          1.416695514616329
+        ],
+        "pooled_t_p": 0.28534775081462915,
+        "mean_diff_95CI_Welch": [
+          -4.963343823814369,
+          1.7148464044595313
+        ],
+        "Welch_t_p": 0.2770894876248576,
+        "Hedges_g": -0.5114999536842104
+      },
+      {
+        "comparison": "Melanoma_CTRPv2_ML162_V600E_vs_OtherBRAF_excl_nocall",
+        "n_V600E": 30,
+        "n_verified_nonV600E": 5,
+        "median_V600E": 11.257,
+        "median_verified_nonV600E": 12.372,
+        "median_diff": -1.1150000000000002,
+        "Hodges_Lehmann_shift": -0.7545000000000002,
+        "HL_95CI_bootstrap": [
+          -2.7840000000000007,
+          1.3681
+        ],
+        "HL_exact_rank_CI": [
+          -3.1941999999999995,
+          1.5442
+        ],
+        "HL_exact_rank_CI_max_level": 0.9518470144656103,
+        "MWU_two_sided_p": 0.6307757707188446,
+        "mean_V600E": 11.135864999999999,
+        "mean_verified_nonV600E": 12.05274,
+        "mean_diff": -0.916875000000001,
+        "mean_diff_95CI_pooled_t": [
+          -3.425387154942014,
+          1.591637154942012
+        ],
+        "pooled_t_p": 0.46236446837535156,
+        "mean_diff_95CI_Welch": [
+          -3.6034501895541404,
+          1.7697001895541384
+        ],
+        "Welch_t_p": 0.43563417959953266,
+        "Hedges_g": -0.3509796590396581
+      },
+      {
+        "comparison": "Melanoma_CTRPv2_erastin_V600E_vs_OtherBRAF_excl_nocall",
+        "n_V600E": 30,
+        "n_verified_nonV600E": 5,
+        "median_V600E": 14.616,
+        "median_verified_nonV600E": 14.363,
+        "median_diff": 0.2530000000000001,
+        "Hodges_Lehmann_shift": 0.402000000000001,
+        "HL_95CI_bootstrap": [
+          -0.4269999999999996,
+          1.363999999999999
+        ],
+        "HL_exact_rank_CI": [
+          -1.0599999999999987,
+          1.4580000000000002
+        ],
+        "HL_exact_rank_CI_max_level": 0.9518470144656103,
+        "MWU_two_sided_p": 0.4210182606767046,
+        "mean_V600E": 13.98532666666667,
+        "mean_verified_nonV600E": 13.9412,
+        "mean_diff": 0.04412666666666887,
+        "mean_diff_95CI_pooled_t": [
+          -1.8470818938866134,
+          1.935335227219951
+        ],
+        "pooled_t_p": 0.9624244722509295,
+        "mean_diff_95CI_Welch": [
+          -1.3637502944184934,
+          1.4520036277518311
+        ],
+        "Welch_t_p": 0.9450523151444675,
+        "Hedges_g": 0.022405246342399165
+      }
+    ]
+  },
+  "item4_su_agbm5_24h": {
+    "primary_already_uses_48h_matched_vehicle": true,
+    "acute_excl_24h_6vs2_NC_TF_rec": [
+      {
+        "transform": "original_log2_plus1",
+        "mean_mel": 1.0371893543538107,
+        "mean_gli": -0.196869135201002,
+        "nonoverlap": true,
+        "exact_abs_mean_p": 0.03571428571428571,
+        "min_attainable_p": 0.03571428571428571
+      },
+      {
+        "transform": "common_log2_plus1",
+        "mean_mel": 1.0371893543538107,
+        "mean_gli": -0.196869135201002,
+        "nonoverlap": true,
+        "exact_abs_mean_p": 0.03571428571428571,
+        "min_attainable_p": 0.03571428571428571
+      },
+      {
+        "transform": "common_log2_plus0.1",
+        "mean_mel": 1.2256517116558303,
+        "mean_gli": -0.1733761356122574,
+        "nonoverlap": true,
+        "exact_abs_mean_p": 0.03571428571428571,
+        "min_attainable_p": 0.03571428571428571
+      },
+      {
+        "transform": "common_log2_plus10",
+        "mean_mel": 0.6763011428226854,
+        "mean_gli": -0.1834076882511863,
+        "nonoverlap": true,
+        "exact_abs_mean_p": 0.03571428571428571,
+        "min_attainable_p": 0.03571428571428571
+      },
+      {
+        "transform": "common_within_sample_percentile_rank",
+        "mean_mel": 0.07777999700404452,
+        "mean_gli": -0.0160468783808525,
+        "nonoverlap": true,
+        "exact_abs_mean_p": 0.03571428571428571,
+        "min_attainable_p": 0.03571428571428571
+      }
+    ],
+    "acute_replace_48h_6vs3_NC_TF_rec": [
+      {
+        "transform": "original_log2_plus1",
+        "mean_mel": 1.0371893543538107,
+        "mean_gli": -0.14435430896703982,
+        "nonoverlap": true,
+        "exact_abs_mean_p": 0.011904761904761904,
+        "min_attainable_p": 0.011904761904761904
+      },
+      {
+        "transform": "common_log2_plus1",
+        "mean_mel": 1.0371893543538107,
+        "mean_gli": -0.14435430896703982,
+        "nonoverlap": true,
+        "exact_abs_mean_p": 0.011904761904761904,
+        "min_attainable_p": 0.011904761904761904
+      },
+      {
+        "transform": "common_log2_plus0.1",
+        "mean_mel": 1.2256517116558303,
+        "mean_gli": -0.14426127380524667,
+        "nonoverlap": true,
+        "exact_abs_mean_p": 0.011904761904761904,
+        "min_attainable_p": 0.011904761904761904
+      },
+      {
+        "transform": "common_log2_plus10",
+        "mean_mel": 0.6763011428226854,
+        "mean_gli": -0.13623434644831617,
+        "nonoverlap": true,
+        "exact_abs_mean_p": 0.011904761904761904,
+        "min_attainable_p": 0.011904761904761904
+      },
+      {
+        "transform": "common_within_sample_percentile_rank",
+        "mean_mel": 0.07777999700404452,
+        "mean_gli": -0.013977241834634333,
+        "nonoverlap": true,
+        "exact_abs_mean_p": 0.023809523809523808,
+        "min_attainable_p": 0.011904761904761904
+      }
+    ],
+    "pydeseq2_48h_only_refit": [
+      {
+        "gene": "SLC7A11",
+        "lfc_3group_with_DT24": 0.1149210189646458,
+        "padj_3group_with_DT24": 0.1563913242009908,
+        "lfc_2group_48h_only_no_DT24": 0.11704621926126071,
+        "padj_2group_48h_only_no_DT24": 0.05759358491525978
+      },
+      {
+        "gene": "SLC3A2",
+        "lfc_3group_with_DT24": -0.1559062818463384,
+        "padj_3group_with_DT24": 0.0307308202661374,
+        "lfc_2group_48h_only_no_DT24": -0.15363537270022284,
+        "padj_2group_48h_only_no_DT24": 0.010678744086624496
+      },
+      {
+        "gene": "GPX4",
+        "lfc_3group_with_DT24": 0.5948010815004915,
+        "padj_3group_with_DT24": 1.6641637549466734e-22,
+        "lfc_2group_48h_only_no_DT24": 0.5969605738069477,
+        "padj_2group_48h_only_no_DT24": 1.1576257754768973e-29
+      },
+      {
+        "gene": "GCLC",
+        "lfc_3group_with_DT24": 0.7063905615350601,
+        "padj_3group_with_DT24": 9.185726855835488e-10,
+        "lfc_2group_48h_only_no_DT24": 0.7085685973806543,
+        "padj_2group_48h_only_no_DT24": 2.512312652763656e-09
+      },
+      {
+        "gene": "GCLM",
+        "lfc_3group_with_DT24": 0.049938289496344,
+        "padj_3group_with_DT24": 0.5914897475274128,
+        "lfc_2group_48h_only_no_DT24": 0.05211275750720947,
+        "padj_2group_48h_only_no_DT24": 0.517220925599236
+      },
+      {
+        "gene": "GSS",
+        "lfc_3group_with_DT24": -0.3320624078904337,
+        "padj_3group_with_DT24": 0.0006020389982013,
+        "lfc_2group_48h_only_no_DT24": -0.33001949640941874,
+        "padj_2group_48h_only_no_DT24": 3.791445758506696e-05
+      },
+      {
+        "gene": "GSR",
+        "lfc_3group_with_DT24": -0.1707134781051109,
+        "padj_3group_with_DT24": 0.0414179293138983,
+        "lfc_2group_48h_only_no_DT24": -0.16851631734711958,
+        "padj_2group_48h_only_no_DT24": 0.02789666672463547
+      },
+      {
+        "gene": "ACSL4",
+        "lfc_3group_with_DT24": -0.3490534611402495,
+        "padj_3group_with_DT24": 5.668431729624749e-07,
+        "lfc_2group_48h_only_no_DT24": -0.34698264111236277,
+        "padj_2group_48h_only_no_DT24": 1.1166354554195356e-08
+      },
+      {
+        "gene": "FOXD3",
+        "lfc_3group_with_DT24": NaN,
+        "padj_3group_with_DT24": NaN,
+        "lfc_2group_48h_only_no_DT24": NaN,
+        "padj_2group_48h_only_no_DT24": NaN
+      },
+      {
+        "gene": "NGFR",
+        "lfc_3group_with_DT24": NaN,
+        "padj_3group_with_DT24": NaN,
+        "lfc_2group_48h_only_no_DT24": NaN,
+        "padj_2group_48h_only_no_DT24": NaN
+      },
+      {
+        "gene": "SOX10",
+        "lfc_3group_with_DT24": NaN,
+        "padj_3group_with_DT24": NaN,
+        "lfc_2group_48h_only_no_DT24": NaN,
+        "padj_2group_48h_only_no_DT24": NaN
+      },
+      {
+        "gene": "PDGFRA",
+        "lfc_3group_with_DT24": 1.492808553840353,
+        "padj_3group_with_DT24": 1.0375588936501039e-33,
+        "lfc_2group_48h_only_no_DT24": 1.4950522836627713,
+        "padj_2group_48h_only_no_DT24": 6.988691229041337e-33
+      },
+      {
+        "gene": "MBP",
+        "lfc_3group_with_DT24": -0.5834929896975926,
+        "padj_3group_with_DT24": 3.185367748909083e-09,
+        "lfc_2group_48h_only_no_DT24": -0.5812881131786654,
+        "padj_2group_48h_only_no_DT24": 1.6288835243254695e-09
+      },
+      {
+        "gene": "GFAP",
+        "lfc_3group_with_DT24": 2.681151839209232,
+        "padj_3group_with_DT24": 0.0186161517799097,
+        "lfc_2group_48h_only_no_DT24": 2.684485514029144,
+        "padj_2group_48h_only_no_DT24": 0.03454148271843239
+      }
+    ]
+  }
+}

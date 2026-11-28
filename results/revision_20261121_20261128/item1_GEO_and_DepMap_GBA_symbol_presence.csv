@@ -1,0 +1,9 @@
+dataset,has_GBA,has_GBA1
+GSE75299_batch1,True,False
+GSE103687_batch4,True,False
+GSE103688_batch3,True,False
+GSE249718_BT40,True,False
+GSE287972_STN49,True,False
+GSE287972_GSM8756617_SU-aGBM5,True,False
+GSE75299_Patient,True,False
+GSE77940_Patient,False,False

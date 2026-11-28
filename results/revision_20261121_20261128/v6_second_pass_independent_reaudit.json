@@ -1,0 +1,617 @@
+{
+  "total_checks": 120,
+  "failures_count": 0,
+  "failures": [],
+  "checks": {
+    "item1_depmap_has_GBA_2629": {
+      "pass": true,
+      "detail": "['GBA2 (57704)', 'GBA (2629)']"
+    },
+    "item1_S2_has_Pigmentation_Core5": {
+      "pass": true,
+      "detail": ""
+    },
+    "item1_S2_uses_GBA1_symbol": {
+      "pass": true,
+      "detail": ""
+    },
+    "item1_S2_clear_n_measured": {
+      "actual": 28.0,
+      "expected": 28.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item1_S2_kegg_n_measured": {
+      "actual": 80.0,
+      "expected": 80.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item1_S2_kegg_missing_only_HEXDC": {
+      "pass": true,
+      "detail": ""
+    },
+    "item1_panZ_r_clear28_vs_27": {
+      "actual": 0.9993829316762802,
+      "expected": 0.9994,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item1_panZ_r_kegg80_vs_79": {
+      "actual": 0.9998728877765792,
+      "expected": 0.9999,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item2_n_models": {
+      "actual": 42.0,
+      "expected": 42.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item2_n_donors": {
+      "actual": 39.0,
+      "expected": 39.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item2_R2_BRAF": {
+      "actual": -0.06719022812720654,
+      "expected": -0.06719,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item2_RMSE_BRAF": {
+      "actual": 3.052694264609283,
+      "expected": 3.053,
+      "tol": 0.001,
+      "pass": true
+    },
+    "item2_Q2_BRAF": {
+      "actual": -0.01866863923389639,
+      "expected": -0.019,
+      "tol": 0.001,
+      "pass": true
+    },
+    "item2_R2_state": {
+      "actual": 0.395886791453015,
+      "expected": 0.39589,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item2_RMSE_state": {
+      "actual": 2.296791416620909,
+      "expected": 2.297,
+      "tol": 0.001,
+      "pass": true
+    },
+    "item2_Q2_state": {
+      "actual": 0.42335380902641917,
+      "expected": 0.423,
+      "tol": 0.001,
+      "pass": true
+    },
+    "item2_R2_state_plus_BRAF": {
+      "actual": 0.3788383904469811,
+      "expected": 0.37884,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item2_RMSE_state_plus_BRAF": {
+      "actual": 2.328974288897397,
+      "expected": 2.329,
+      "tol": 0.001,
+      "pass": true
+    },
+    "item2_Q2_state_plus_BRAF": {
+      "actual": 0.4070805420903014,
+      "expected": 0.407,
+      "tol": 0.001,
+      "pass": true
+    },
+    "item2_delta_R2": {
+      "actual": -0.017048401006033886,
+      "expected": -0.01705,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item2_Fig1d_src_state_plus_BRAF": {
+      "actual": 0.3788383904469811,
+      "expected": 0.3788383904469811,
+      "tol": 1e-10,
+      "pass": true
+    },
+    "item3_raw_GPX4_max_diff_mel": {
+      "actual": 0.0,
+      "expected": 0.0,
+      "tol": 1e-12,
+      "pass": true
+    },
+    "item3_raw_GPX4_max_diff_gli": {
+      "actual": 8.881784197001252e-16,
+      "expected": 0.0,
+      "tol": 1e-12,
+      "pass": true
+    },
+    "item3_gli_68_total": {
+      "actual": 68.0,
+      "expected": 68.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item3_gli_68_other_BRAF": {
+      "actual": 1.0,
+      "expected": 1.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item3_gli_68_no_call": {
+      "actual": 67.0,
+      "expected": 67.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item3_all_67_nocall_have_dna_profile": {
+      "pass": true,
+      "detail": ""
+    },
+    "item3_NP5_protein_change": {
+      "pass": true,
+      "detail": "['p.A404CfsTer9']"
+    },
+    "item3_NP5_GPX4": {
+      "actual": -0.9807769175192328,
+      "expected": -0.9807769,
+      "tol": 1e-05,
+      "pass": true
+    },
+    "item3_67_gbm_count": {
+      "actual": 46.0,
+      "expected": 46.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item3_67_astro_count": {
+      "actual": 14.0,
+      "expected": 14.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item3_67_anap_astro_count": {
+      "actual": 3.0,
+      "expected": 3.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item3_67_gliosarc_count": {
+      "actual": 2.0,
+      "expected": 2.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item3_67_oligo_count": {
+      "actual": 2.0,
+      "expected": 2.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item3_mel_45vs6_HL": {
+      "actual": -0.17706953232139233,
+      "expected": -0.17707,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item3_mel_45vs6_MWU_p": {
+      "actual": 0.09335116100094062,
+      "expected": 0.09335,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item3_mel_45vs6_exact_rank_CI_lo": {
+      "actual": -0.5546324530818723,
+      "expected": -0.55463,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item3_mel_45vs6_exact_rank_CI_hi": {
+      "actual": 0.026489196453208963,
+      "expected": 0.02649,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item3_gli_4vs1_HL": {
+      "actual": -0.04761022834926243,
+      "expected": -0.04761,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item3_gli_4vs1_pw_min": {
+      "actual": -0.6508950359854003,
+      "expected": -0.6509,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item3_gli_4vs1_pw_max": {
+      "actual": 0.5271266148010882,
+      "expected": 0.52713,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item3_gli_4vs1_MWU_p": {
+      "actual": 1.0,
+      "expected": 1.0,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "item4_transforms_count": {
+      "actual": 5.0,
+      "expected": 5.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item4_6v2_nonoverlap_Master_NC_Progenitor_TFs_Receptors_common_log2_plus0.1": {
+      "pass": true,
+      "detail": "min_mel=0.6828, max_gli=-0.0873"
+    },
+    "item4_6v2_p_Master_NC_Progenitor_TFs_Receptors_common_log2_plus0.1": {
+      "actual": 0.03571428571428571,
+      "expected": 0.03571428571428571,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "item4_6v2_nonoverlap_Master_NC_TF_only_excluding_receptors_common_log2_plus0.1": {
+      "pass": true,
+      "detail": "min_mel=0.9605, max_gli=-0.1239"
+    },
+    "item4_6v2_p_Master_NC_TF_only_excluding_receptors_common_log2_plus0.1": {
+      "actual": 0.03571428571428571,
+      "expected": 0.03571428571428571,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "item4_6v2_nonoverlap_Master_NC_Progenitor_TFs_Receptors_common_log2_plus1": {
+      "pass": true,
+      "detail": "min_mel=0.5915, max_gli=-0.1783"
+    },
+    "item4_6v2_p_Master_NC_Progenitor_TFs_Receptors_common_log2_plus1": {
+      "actual": 0.03571428571428571,
+      "expected": 0.03571428571428571,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "item4_6v2_nonoverlap_Master_NC_TF_only_excluding_receptors_common_log2_plus1": {
+      "pass": true,
+      "detail": "min_mel=0.8325, max_gli=-0.2452"
+    },
+    "item4_6v2_p_Master_NC_TF_only_excluding_receptors_common_log2_plus1": {
+      "actual": 0.03571428571428571,
+      "expected": 0.03571428571428571,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "item4_6v2_nonoverlap_Master_NC_Progenitor_TFs_Receptors_common_log2_plus10": {
+      "pass": true,
+      "detail": "min_mel=0.3738, max_gli=-0.1825"
+    },
+    "item4_6v2_p_Master_NC_Progenitor_TFs_Receptors_common_log2_plus10": {
+      "actual": 0.03571428571428571,
+      "expected": 0.03571428571428571,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "item4_6v2_nonoverlap_Master_NC_TF_only_excluding_receptors_common_log2_plus10": {
+      "pass": true,
+      "detail": "min_mel=0.5262, max_gli=-0.2611"
+    },
+    "item4_6v2_p_Master_NC_TF_only_excluding_receptors_common_log2_plus10": {
+      "actual": 0.03571428571428571,
+      "expected": 0.03571428571428571,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "item4_6v2_nonoverlap_Master_NC_Progenitor_TFs_Receptors_common_within_sample_percentile_rank": {
+      "pass": true,
+      "detail": "min_mel=0.0302, max_gli=-0.0047"
+    },
+    "item4_6v2_p_Master_NC_Progenitor_TFs_Receptors_common_within_sample_percentile_rank": {
+      "actual": 0.03571428571428571,
+      "expected": 0.03571428571428571,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "item4_6v2_nonoverlap_Master_NC_TF_only_excluding_receptors_common_within_sample_percentile_rank": {
+      "pass": true,
+      "detail": "min_mel=0.0646, max_gli=-0.0086"
+    },
+    "item4_6v2_p_Master_NC_TF_only_excluding_receptors_common_within_sample_percentile_rank": {
+      "actual": 0.03571428571428571,
+      "expected": 0.03571428571428571,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "item4_6v2_nonoverlap_Master_NC_Progenitor_TFs_Receptors_original_log2_plus1": {
+      "pass": true,
+      "detail": "min_mel=0.5915, max_gli=-0.1783"
+    },
+    "item4_6v2_p_Master_NC_Progenitor_TFs_Receptors_original_log2_plus1": {
+      "actual": 0.03571428571428571,
+      "expected": 0.03571428571428571,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "item4_6v2_nonoverlap_Master_NC_TF_only_excluding_receptors_original_log2_plus1": {
+      "pass": true,
+      "detail": "min_mel=0.8325, max_gli=-0.2452"
+    },
+    "item4_6v2_p_Master_NC_TF_only_excluding_receptors_original_log2_plus1": {
+      "actual": 0.03571428571428571,
+      "expected": 0.03571428571428571,
+      "tol": 1e-09,
+      "pass": true
+    },
+    "item4_6v2_NC_TF_rec_mel_orig": {
+      "actual": 1.0371893543538107,
+      "expected": 1.037189,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item4_6v2_NC_TF_rec_gli_orig": {
+      "actual": -0.196869135201002,
+      "expected": -0.196869,
+      "tol": 0.0005,
+      "pass": true
+    },
+    "item5_xlsx_byte_identical_to_S8": {
+      "pass": true,
+      "detail": ""
+    },
+    "item5_sheet_names_exact": {
+      "pass": true,
+      "detail": "['00_README_Overview', '01_DepMap_CTRPv2_Models', '02_Treatment_Bulk_GEO_GSM', '03_Clinical_Biopsy_GEO_GSM', '04_Auxiliary_scRNA_GEO', '05_CTRPv2_Compounds']"
+    },
+    "item5_sh1_crispr_mel": {
+      "actual": 66.0,
+      "expected": 66.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_crispr_gli": {
+      "actual": 72.0,
+      "expected": 72.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_rna_crispr_mel": {
+      "actual": 65.0,
+      "expected": 65.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_rna_crispr_gli": {
+      "actual": 64.0,
+      "expected": 64.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_ml210_mel": {
+      "actual": 43.0,
+      "expected": 43.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_ml210_gli": {
+      "actual": 43.0,
+      "expected": 43.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_ml210_cv42": {
+      "actual": 42.0,
+      "expected": 42.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_rsl3_mel": {
+      "actual": 45.0,
+      "expected": 45.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_rsl3_gli": {
+      "actual": 43.0,
+      "expected": 43.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_ml162_mel": {
+      "actual": 44.0,
+      "expected": 44.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_ml162_gli": {
+      "actual": 42.0,
+      "expected": 42.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_erastin_mel": {
+      "actual": 44.0,
+      "expected": 44.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_erastin_gli": {
+      "actual": 44.0,
+      "expected": 44.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh1_no_missing_ModelID": {
+      "pass": true,
+      "detail": ""
+    },
+    "item5_sh1_no_missing_Donor": {
+      "pass": true,
+      "detail": ""
+    },
+    "item5_sh1_no_missing_Diagnosis": {
+      "pass": true,
+      "detail": ""
+    },
+    "item5_sh1_no_missing_BRAF_cat": {
+      "pass": true,
+      "detail": ""
+    },
+    "item5_sh2_control_gsm_refs_valid": {
+      "pass": true,
+      "detail": "[]"
+    },
+    "item5_sh5_total_compounds": {
+      "actual": 545.0,
+      "expected": 545.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh5_gli_491": {
+      "actual": 491.0,
+      "expected": 491.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item5_sh5_mel_475": {
+      "actual": 475.0,
+      "expected": 475.0,
+      "tol": 0,
+      "pass": true
+    },
+    "item6_docx_zero_melanin_core": {
+      "pass": true,
+      "detail": ""
+    },
+    "item6_docx_has_pigmentation_core": {
+      "pass": true,
+      "detail": ""
+    },
+    "item6_docx_has_models_without_recorded_V600E": {
+      "pass": true,
+      "detail": ""
+    },
+    "email_matches_docx_2629": {
+      "pass": true,
+      "detail": "2629"
+    },
+    "email_matches_docx_0.9994": {
+      "pass": true,
+      "detail": "0.9994"
+    },
+    "email_matches_docx_0.9999": {
+      "pass": true,
+      "detail": "0.9999"
+    },
+    "email_matches_docx_\u22120.067": {
+      "pass": true,
+      "detail": "\u22120.067"
+    },
+    "email_matches_docx_0.396": {
+      "pass": true,
+      "detail": "0.396"
+    },
+    "email_matches_docx_0.379": {
+      "pass": true,
+      "detail": "0.379"
+    },
+    "email_matches_docx_\u22120.017": {
+      "pass": true,
+      "detail": "\u22120.017"
+    },
+    "email_matches_docx_\u22120.071": {
+      "pass": true,
+      "detail": "\u22120.071"
+    },
+    "email_matches_docx_+0.023": {
+      "pass": true,
+      "detail": "+0.023"
+    },
+    "email_matches_docx_0.456": {
+      "pass": true,
+      "detail": "0.456"
+    },
+    "email_matches_docx_p.A404CfsTer9": {
+      "pass": true,
+      "detail": "p.A404CfsTer9"
+    },
+    "email_matches_docx_\u22120.981": {
+      "pass": true,
+      "detail": "\u22120.981"
+    },
+    "email_matches_docx_\u22120.177": {
+      "pass": true,
+      "detail": "\u22120.177"
+    },
+    "email_matches_docx_\u22120.555": {
+      "pass": true,
+      "detail": "\u22120.555"
+    },
+    "email_matches_docx_+0.026": {
+      "pass": true,
+      "detail": "+0.026"
+    },
+    "email_matches_docx_0.0934": {
+      "pass": true,
+      "detail": "0.0934"
+    },
+    "email_matches_docx_\u22120.610": {
+      "pass": true,
+      "detail": "\u22120.610"
+    },
+    "email_matches_docx_+0.107": {
+      "pass": true,
+      "detail": "+0.107"
+    },
+    "email_matches_docx_\u22120.048": {
+      "pass": true,
+      "detail": "\u22120.048"
+    },
+    "email_matches_docx_\u22120.651": {
+      "pass": true,
+      "detail": "\u22120.651"
+    },
+    "email_matches_docx_+0.527": {
+      "pass": true,
+      "detail": "+0.527"
+    },
+    "email_matches_docx_\u22121.830": {
+      "pass": true,
+      "detail": "\u22121.830"
+    },
+    "email_matches_docx_+1.721": {
+      "pass": true,
+      "detail": "+1.721"
+    },
+    "email_matches_docx_+1.037": {
+      "pass": true,
+      "detail": "+1.037"
+    },
+    "email_matches_docx_\u22120.197": {
+      "pass": true,
+      "detail": "\u22120.197"
+    },
+    "email_matches_docx_0.0357": {
+      "pass": true,
+      "detail": "0.0357"
+    },
+    "email_matches_docx_0.1679": {
+      "pass": true,
+      "detail": "0.1679"
+    },
+    "email_matches_docx_0.0576": {
+      "pass": true,
+      "detail": "0.0576"
+    },
+    "email_matches_docx_0.0107": {
+      "pass": true,
+      "detail": "0.0107"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "n_pairs": 9,
+  "total_rows": 60667,
+  "gene_assigned_rows": 60662,
+  "excluded_counter_rows": [
+    "__no_feature",
+    "__ambiguous",
+    "__too_low_aQual",
+    "__not_aligned",
+    "__alignment_not_unique"
+  ],
+  "mapped_rows": 42050,
+  "unique_mapped_symbols": 42014,
+  "duplicate_rows_aggregated": 36,
+  "min_mapped_fraction_of_gene_assigned_counts": 0.968516960899945,
+  "max_mapped_fraction_of_gene_assigned_counts": 0.9947498596572991,
+  "smallest_module_p": 0.10546875,
+  "smallest_module_BH_q": 0.9606119791666666
+}

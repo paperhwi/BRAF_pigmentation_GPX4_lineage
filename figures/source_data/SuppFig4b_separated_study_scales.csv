@@ -1,0 +1,8 @@
+dataset,group,pigment_panel,scale,pigment_val,Lysosome_Core4,CTNS
+DepMap_24Q4,Melanoma_n65,Pigmentation_Core5,log2(TPM+1)_median,6.465,6.784,3.788
+DepMap_24Q4,Glioma_n64,Pigmentation_Core5,log2(TPM+1)_median,0.458,6.695,3.88
+Tirosh_GSE72056_15tumors,MITF_high_tertile_419,Melanin_Enzymes3,log2(TPM/10+1)_mean,5.286004066467285,2.6616711616516118,0.5883051753044128
+Tirosh_GSE72056_15tumors,AXL_high_tertile_419,Melanin_Enzymes3,log2(TPM/10+1)_mean,1.3820501565933228,2.9730570316314697,0.5688043832778931
+Rambow_GSE116237_MEL006_T28,enzyme_score_gt3_n7,Melanin_Enzymes3,ln(1+norm_counts)_mean,3.303192377090454,1.046618103981018,0.2471889704465866
+Rambow_GSE116237_MEL006_T28,remainder_n160,Melanin_Enzymes3,ln(1+norm_counts)_mean,1.5065701007843018,0.7782164812088013,0.2465396374464035
+Rambow_GSE116237_MEL006_T28,NGFR_logexpr_gt1_n32,Melanin_Enzymes3,ln(1+norm_counts)_mean,0.2695346176624298,0.5800294876098633,0.2550731301307678

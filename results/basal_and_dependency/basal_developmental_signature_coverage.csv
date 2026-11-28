@@ -1,0 +1,7 @@
+signature,n_requested,n_present,missing
+Dev_NC_SCP_Core_Human,32,32,
+Dev_NC_SCP_Hub_Kastriti_GSE201257_Ortho,35,35,
+Disjoint_NC_SCP_Progenitor,49,49,
+Master_NC_Progenitor_TFs_Receptors,10,10,
+Dev_NC_FetalMel_Belote_GSE151091,47,43,C14ORF132;NOTCH2NL;MARCH9;MIR205HG
+Dev_Mature_Melanocyte_Human,24,23,SILV

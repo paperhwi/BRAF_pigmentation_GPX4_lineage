@@ -1,0 +1,10 @@
+model,lineage,condition,source_unit,transform,feature,score,genes_measured
+M229,Melanoma,DTP,FPKM,original_log2_plus1,GSH_Defense,-0.4803301354485745,5
+M238,Melanoma,DTP,FPKM,original_log2_plus1,GSH_Defense,-0.5845202905204465,5
+M397,Melanoma,DTP,FPKM,original_log2_plus1,GSH_Defense,-0.0797466827482593,5
+SKMEL28,Melanoma,DTP,FPKM,original_log2_plus1,GSH_Defense,-0.3762635614565849,5
+M249,Melanoma,DTP,FPKM,original_log2_plus1,GSH_Defense,-0.524093735272111,5
+M395,Melanoma,DTP,FPKM,original_log2_plus1,GSH_Defense,-0.4850976184465371,5
+BT-40,Glioma,on_drug_5d,CPM,original_log2_plus1,GSH_Defense,0.0632165694293183,5
+STN-49,Glioma,BRAFi_MEKi_48h,CPM,original_log2_plus1,GSH_Defense,0.2439866352096544,5
+SU-aGBM5,Glioma,BRAFi_MEKi_48h,CPM,original_log2_plus1,GSH_Defense,0.2153130488687921,5

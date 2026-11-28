@@ -1,0 +1,11 @@
+artifact,n_rows,n_matched_fresh,max_absolute_numeric_error,mismatching_columns,status
+Figure2_Lineage_associated_NC_adaptation_model_scores.csv,261,261,0.0,,PASS
+Figure2_Lineage_associated_NC_adaptation_sensitivity.csv,40,40,0.0,,PASS
+Figure3_Markers_and_clinical_boundary_gene_effects.csv,72,72,0.0,,PASS
+Figure4_Redox_and_LOMO_sensitivity_model_scores.csv,9,9,0.0,,PASS
+Figure4_Redox_and_LOMO_sensitivity_LOMO.csv,72,72,0.0,,PASS
+Figure4_Redox_and_LOMO_sensitivity_LOMO_summary.csv,8,8,0.0,,PASS
+SuppFigureS3_Scoring_gene_and_exposure_sensitivity_gene_deletion.csv,178,178,0.0,,PASS
+SuppFigureS3_Scoring_gene_and_exposure_sensitivity_score_sensitivity.csv,20,20,0.0,,PASS
+SuppFigureS3_Scoring_gene_and_exposure_sensitivity_strict48h_tests.csv,3,3,0.0,,PASS
+SuppFigureS2_Melanoma_stage_trajectories_trajectories.csv,60,60,8.881784197001252e-16,,PASS
