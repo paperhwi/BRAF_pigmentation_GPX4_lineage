@@ -1,0 +1,9 @@
+cohort,CRISPR_n_models,CRISPR_n_donors,CRISPR_V600E_n,CRISPR_OtherBRAF_n,CRISPR_NoCall_n,RNA_CRISPR_n_models,RNA_CRISPR_n_donors,CTRP_unique_n_models,CTRP_ML210_n,CTRP_RSL3_n,CTRP_ML162_n,CTRP_erastin_n
+Group1_MolecularGBM,55,53,2,0,53,50,49,36,35,36,36,36
+Group12_IDHwt_H3wt,69,67,3,1,65,61,60,42,41,41,40,42
+Original_DiffuseGlioma_72,72,70,4,1,67,64,63,44,43,43,42,44
+Sens_Group1_DepMapOnlyStrict,47,45,0,0,47,45,44,32,32,32,32,32
+Sens_Group1_CleanNoProblematic,49,47,2,0,47,45,44,32,31,32,32,32
+Sens_Group12_CleanNoProblematic,62,60,3,1,58,55,54,38,37,37,36,38
+Sens_Group1_ExcludePXACandidates,53,51,0,0,53,48,47,34,34,34,34,34
+Sens_Group12_ExcludePXACandidates,66,64,0,1,65,58,57,39,39,39,38,39

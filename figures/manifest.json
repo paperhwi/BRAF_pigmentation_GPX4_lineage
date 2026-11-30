@@ -22,8 +22,9 @@
     "section": "main",
     "files": [
       "main/Fig2_Lineage_associated_NC_adaptation.png",
-      "main/Fig2_Lineage_associated_NC_adaptation.pdf",
-      "main/Fig2_Lineage_associated_NC_adaptation.svg"
+      "main/Fig2_Lineage_associated_NC_adaptation.tif",
+      "main/Fig2_Lineage_associated_NC_adaptation.svg",
+      "main/Fig2_Lineage_associated_NC_adaptation.pdf"
     ],
     "source_data": [
       "source_data/Fig2a_model_scores.csv",
@@ -36,8 +37,9 @@
     "section": "main",
     "files": [
       "main/Fig3_Markers_and_clinical_boundary.png",
-      "main/Fig3_Markers_and_clinical_boundary.pdf",
-      "main/Fig3_Markers_and_clinical_boundary.svg"
+      "main/Fig3_Markers_and_clinical_boundary.tif",
+      "main/Fig3_Markers_and_clinical_boundary.svg",
+      "main/Fig3_Markers_and_clinical_boundary.pdf"
     ],
     "source_data": [
       "source_data/Fig3a_gene_effects.csv",
@@ -51,8 +53,9 @@
     "section": "main",
     "files": [
       "main/Fig4_Redox_and_LOMO_sensitivity.png",
-      "main/Fig4_Redox_and_LOMO_sensitivity.pdf",
-      "main/Fig4_Redox_and_LOMO_sensitivity.svg"
+      "main/Fig4_Redox_and_LOMO_sensitivity.tif",
+      "main/Fig4_Redox_and_LOMO_sensitivity.svg",
+      "main/Fig4_Redox_and_LOMO_sensitivity.pdf"
     ],
     "source_data": [
       "source_data/Fig4a_GSH_scores.csv",
@@ -66,8 +69,9 @@
     "section": "main",
     "files": [
       "main/Fig5_Basal_State_and_NC_Specificity.png",
-      "main/Fig5_Basal_State_and_NC_Specificity.pdf",
-      "main/Fig5_Basal_State_and_NC_Specificity.svg"
+      "main/Fig5_Basal_State_and_NC_Specificity.tif",
+      "main/Fig5_Basal_State_and_NC_Specificity.svg",
+      "main/Fig5_Basal_State_and_NC_Specificity.pdf"
     ],
     "source_data": [
       "source_data/Fig5a_NC_specificity.csv",
@@ -82,8 +86,9 @@
     "section": "main",
     "files": [
       "main/Fig6_Three_Axis_Pigmentation_Dissection.png",
-      "main/Fig6_Three_Axis_Pigmentation_Dissection.pdf",
-      "main/Fig6_Three_Axis_Pigmentation_Dissection.svg"
+      "main/Fig6_Three_Axis_Pigmentation_Dissection.tif",
+      "main/Fig6_Three_Axis_Pigmentation_Dissection.svg",
+      "main/Fig6_Three_Axis_Pigmentation_Dissection.pdf"
     ],
     "source_data": [
       "source_data/Fig6a_genomewide_candidate_ranks.csv",
@@ -98,8 +103,9 @@
     "section": "main",
     "files": [
       "main/Fig7_Lineage_Adaptation_Model.png",
-      "main/Fig7_Lineage_Adaptation_Model.pdf",
-      "main/Fig7_Lineage_Adaptation_Model.svg"
+      "main/Fig7_Lineage_Adaptation_Model.tif",
+      "main/Fig7_Lineage_Adaptation_Model.svg",
+      "main/Fig7_Lineage_Adaptation_Model.pdf"
     ],
     "source_data": []
   },
@@ -109,8 +115,9 @@
     "section": "supplementary",
     "files": [
       "supplementary/SuppFig1_PanCancer_and_Allele_Strata.png",
-      "supplementary/SuppFig1_PanCancer_and_Allele_Strata.pdf",
-      "supplementary/SuppFig1_PanCancer_and_Allele_Strata.svg"
+      "supplementary/SuppFig1_PanCancer_and_Allele_Strata.tif",
+      "supplementary/SuppFig1_PanCancer_and_Allele_Strata.svg",
+      "supplementary/SuppFig1_PanCancer_and_Allele_Strata.pdf"
     ],
     "source_data": [
       "source_data/SuppFig1a_pan_cancer_rank.csv",
@@ -123,8 +130,9 @@
     "section": "supplementary",
     "files": [
       "supplementary/SuppFig2_Melanoma_stage_trajectories.png",
-      "supplementary/SuppFig2_Melanoma_stage_trajectories.pdf",
-      "supplementary/SuppFig2_Melanoma_stage_trajectories.svg"
+      "supplementary/SuppFig2_Melanoma_stage_trajectories.tif",
+      "supplementary/SuppFig2_Melanoma_stage_trajectories.svg",
+      "supplementary/SuppFig2_Melanoma_stage_trajectories.pdf"
     ],
     "source_data": [
       "source_data/SuppFig2_trajectories.csv"
@@ -136,8 +144,9 @@
     "section": "supplementary",
     "files": [
       "supplementary/SuppFig3_Scoring_gene_and_exposure_sensitivity.png",
-      "supplementary/SuppFig3_Scoring_gene_and_exposure_sensitivity.pdf",
-      "supplementary/SuppFig3_Scoring_gene_and_exposure_sensitivity.svg"
+      "supplementary/SuppFig3_Scoring_gene_and_exposure_sensitivity.tif",
+      "supplementary/SuppFig3_Scoring_gene_and_exposure_sensitivity.svg",
+      "supplementary/SuppFig3_Scoring_gene_and_exposure_sensitivity.pdf"
     ],
     "source_data": [
       "source_data/SuppFig3a_score_sensitivity.csv",
@@ -151,8 +160,9 @@
     "section": "supplementary",
     "files": [
       "supplementary/SuppFig4_Persister_Kinetics_and_ScRNA_Scales.png",
-      "supplementary/SuppFig4_Persister_Kinetics_and_ScRNA_Scales.pdf",
-      "supplementary/SuppFig4_Persister_Kinetics_and_ScRNA_Scales.svg"
+      "supplementary/SuppFig4_Persister_Kinetics_and_ScRNA_Scales.tif",
+      "supplementary/SuppFig4_Persister_Kinetics_and_ScRNA_Scales.svg",
+      "supplementary/SuppFig4_Persister_Kinetics_and_ScRNA_Scales.pdf"
     ],
     "source_data": [
       "source_data/SuppFig4a_persister_kinetics.csv",
@@ -165,15 +175,16 @@
     "section": "supplementary",
     "files": [
       "supplementary/SuppFig5_Attenuation_AIFM2_and_Glioma_CTRP_Specificity.png",
-      "supplementary/SuppFig5_Attenuation_AIFM2_and_Glioma_CTRP_Specificity.pdf",
-      "supplementary/SuppFig5_Attenuation_AIFM2_and_Glioma_CTRP_Specificity.svg"
+      "supplementary/SuppFig5_Attenuation_AIFM2_and_Glioma_CTRP_Specificity.tif",
+      "supplementary/SuppFig5_Attenuation_AIFM2_and_Glioma_CTRP_Specificity.svg",
+      "supplementary/SuppFig5_Attenuation_AIFM2_and_Glioma_CTRP_Specificity.pdf"
     ],
     "source_data": [
       "source_data/SuppFig5a_glioma_coefficient_attenuation_95CI.csv",
       "source_data/SuppFig5b_CRISPR_5genes.csv",
       "source_data/SuppFig5c_AIFM2_glioma_panZ.csv",
       "source_data/SuppFig5d_CTRPv2_pan_drug_specificity_ferro_summary.csv",
-      "source_data/SuppFig5d_Glioma_KEGG80_all_491_CTRPv2_entries.csv",
+      "source_data/SuppFig5d_MolecularGBM_KEGG80_all_440_CTRPv2_entries.csv",
       "source_data/SuppFig5d_Melanoma_PigmentationCore5_all_475_CTRPv2_entries.csv",
       "source_data/SuppFig5d_Melanoma_AXL_minus_MITF_all_475_CTRPv2_entries.csv"
     ]
@@ -184,8 +195,9 @@
     "section": "supplementary",
     "files": [
       "supplementary/SuppFig6_Model_Level_MITF_vs_Melanin_Enzymes.png",
-      "supplementary/SuppFig6_Model_Level_MITF_vs_Melanin_Enzymes.pdf",
-      "supplementary/SuppFig6_Model_Level_MITF_vs_Melanin_Enzymes.svg"
+      "supplementary/SuppFig6_Model_Level_MITF_vs_Melanin_Enzymes.tif",
+      "supplementary/SuppFig6_Model_Level_MITF_vs_Melanin_Enzymes.svg",
+      "supplementary/SuppFig6_Model_Level_MITF_vs_Melanin_Enzymes.pdf"
     ],
     "source_data": [
       "source_data/SuppFig6_melanoma_6models_MITF_vs_enzymes_48h_DTP.csv"

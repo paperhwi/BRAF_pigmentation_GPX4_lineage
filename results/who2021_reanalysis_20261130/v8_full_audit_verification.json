@@ -1,0 +1,235 @@
+{
+  "v8_docx": "<PROJECT_ROOT>\\BRAF_Pigmentation_GPX4_Manuscript_20261130_v8.docx",
+  "v8_docx_sha256": "17531df1e002a86148ffc5106853842f304862c555065d65b3148a911ddd6d3f",
+  "quantitative_checks_passed": 55,
+  "immutable_historical_docx_verified": 8,
+  "excel_workbooks": {
+    "s9_sheets": [
+      "00_WHO2021_Criteria_Guide",
+      "00b_Cohort_Sample_Sizes",
+      "01_DepMap_CTRP_78_Gliomas",
+      "02_Treatment_3_GliomaLines",
+      "03a_Fig1a_Within_BRAF",
+      "03b_Fig1b_Lineage_CRISPR",
+      "03c_Fig1c_Lineage_CTRPv2",
+      "04a_Fig5c_Basal_States",
+      "04b_Fig6d_Pigment_Strata",
+      "05a_SuppFig5a_Attenuation",
+      "05b_SuppFig5b_5DefGenes",
+      "05c_SuppFig4b_Medians",
+      "05d_SuppFig5c_PanZ_Corrs"
+    ],
+    "s8_sheets": [
+      "00_README_Overview",
+      "01_DepMap_CTRPv2_Models",
+      "02_Treatment_Bulk_GEO_GSM",
+      "03_Clinical_Biopsy_GEO_GSM",
+      "04_Auxiliary_scRNA_GEO",
+      "05_CTRPv2_Compounds"
+    ]
+  },
+  "pdf_layout_qa": {
+    "total_pages_v8_pdf": 31,
+    "blank_pages": [],
+    "references_page_check": [
+      {
+        "page": 14,
+        "has_ref1": true,
+        "has_ref29": true
+      }
+    ],
+    "lysosome_clear_row_pages": [
+      12
+    ],
+    "missing_in_text_figure_citations": [],
+    "missing_in_text_reference_citations": [],
+    "pages": [
+      {
+        "page": 1,
+        "chars": 4711,
+        "images": 0,
+        "first_line": "Pigmentation-associated expression tracks basal GPX4 dependency in"
+      },
+      {
+        "page": 2,
+        "chars": 5377,
+        "images": 0,
+        "first_line": "+0.026, 10,000-resample bootstrap 95% CI \u22120.334 to \u22120.072, exact two-sided Mann\u2013Whitney P = 0.0"
+      },
+      {
+        "page": 3,
+        "chars": 5471,
+        "images": 0,
+        "first_line": "grouped fixed-reference 0.408 versus 0.391), and further adding glutathione (GSH)/NRF2 or GSH/d"
+      },
+      {
+        "page": 4,
+        "chars": 4970,
+        "images": 0,
+        "first_line": "exact combinatorial floor P = 0.0357 across all five tested expression scales (log\u2082[x + 0.1], +"
+      },
+      {
+        "page": 5,
+        "chars": 5228,
+        "images": 0,
+        "first_line": "Basal melanoma state associations decouple from neural-crest progenitor signatures"
+      },
+      {
+        "page": 6,
+        "chars": 5745,
+        "images": 0,
+        "first_line": "does not fully capture MITF protein activity), and the 10-gene AXL program preserved positive p"
+      },
+      {
+        "page": 7,
+        "chars": 5786,
+        "images": 0,
+        "first_line": "0.980; Group 1 + Group 2 P = 0.938; original P = 0.849) and CTNS (3.807 versus 3.788, P = 0.957"
+      },
+      {
+        "page": 8,
+        "chars": 5830,
+        "images": 0,
+        "first_line": "491 entries: median +0.066, 64.8% positive) and correlated positively with each model's global "
+      },
+      {
+        "page": 9,
+        "chars": 5553,
+        "images": 0,
+        "first_line": "0.051) in all three and baseline mean 3-gene enzyme expression was 0.096 (primary on-drug mean "
+      },
+      {
+        "page": 10,
+        "chars": 5203,
+        "images": 0,
+        "first_line": "Methods"
+      },
+      {
+        "page": 11,
+        "chars": 5320,
+        "images": 0,
+        "first_line": "Treatment-response preprocessing, differential expression, and clinical biopsies"
+      },
+      {
+        "page": 12,
+        "chars": 4089,
+        "images": 0,
+        "first_line": "paired donor-bootstraps on fixed out-of-fold predictions. Cross-lineage donor-clustered OLS acr"
+      },
+      {
+        "page": 13,
+        "chars": 2794,
+        "images": 0,
+        "first_line": "Category"
+      },
+      {
+        "page": 14,
+        "chars": 5676,
+        "images": 0,
+        "first_line": "References"
+      },
+      {
+        "page": 15,
+        "chars": 5761,
+        "images": 0,
+        "first_line": "Figure legends"
+      },
+      {
+        "page": 16,
+        "chars": 6407,
+        "images": 0,
+        "first_line": "MITF (\u22120.598; red). b, Basal AXL-minus-MITF program score versus GPX4 Chronos (n = 65; filled r"
+      },
+      {
+        "page": 17,
+        "chars": 5857,
+        "images": 0,
+        "first_line": "box demarcates untested causal boundaries (acquired persister GPX4 lethality, functional melani"
+      },
+      {
+        "page": 18,
+        "chars": 1330,
+        "images": 0,
+        "first_line": "denote ML162 (teal diamond), RSL3 (green square), ML210 (red circle), and erastin (violet trian"
+      },
+      {
+        "page": 19,
+        "chars": 170,
+        "images": 1,
+        "first_line": "Figures"
+      },
+      {
+        "page": 20,
+        "chars": 141,
+        "images": 1,
+        "first_line": "Fig. 2"
+      },
+      {
+        "page": 21,
+        "chars": 122,
+        "images": 1,
+        "first_line": "Fig. 3"
+      },
+      {
+        "page": 22,
+        "chars": 167,
+        "images": 1,
+        "first_line": "Fig. 4"
+      },
+      {
+        "page": 23,
+        "chars": 101,
+        "images": 1,
+        "first_line": "Fig. 5"
+      },
+      {
+        "page": 24,
+        "chars": 167,
+        "images": 1,
+        "first_line": "Fig. 6"
+      },
+      {
+        "page": 25,
+        "chars": 227,
+        "images": 1,
+        "first_line": "Fig. 7"
+      },
+      {
+        "page": 26,
+        "chars": 113,
+        "images": 1,
+        "first_line": "Supplementary Fig. 1"
+      },
+      {
+        "page": 27,
+        "chars": 113,
+        "images": 1,
+        "first_line": "Supplementary Fig. 2"
+      },
+      {
+        "page": 28,
+        "chars": 143,
+        "images": 1,
+        "first_line": "Supplementary Fig. 3"
+      },
+      {
+        "page": 29,
+        "chars": 148,
+        "images": 1,
+        "first_line": "Supplementary Fig. 4"
+      },
+      {
+        "page": 30,
+        "chars": 279,
+        "images": 1,
+        "first_line": "Supplementary Fig. 5"
+      },
+      {
+        "page": 31,
+        "chars": 206,
+        "images": 1,
+        "first_line": "Supplementary Fig. 6"
+      }
+    ]
+  }
+}

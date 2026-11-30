@@ -1,7 +1,7 @@
 [project]
 name = "braf-pigmentation-gpx4-lineage"
-version = "1.0.0"
-description = "Reproducibility code and manifests for BRAF V600E lineage adaptation and pigmentation-associated basal GPX4 dependency across melanoma and diffuse glioma"
+version = "1.1.0"
+description = "Reproducibility code and WHO 2021 CNS5 manifests for BRAF V600E lineage adaptation and pigmentation-associated basal GPX4 dependency across melanoma, molecular glioblastoma, and high-grade astrocytic glioma"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
