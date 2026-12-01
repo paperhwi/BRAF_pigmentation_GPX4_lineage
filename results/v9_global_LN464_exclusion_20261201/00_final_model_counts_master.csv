@@ -1,0 +1,12 @@
+cohort,role,union_n_models,CRISPR_n_models,CRISPR_n_donors,Fig1a_V600E_n,Fig1a_OtherBRAF_n,Fig1a_NoCall_n,Fig1a_WithoutV600E_n,RNA_CRISPR_n_models,RNA_CRISPR_n_donors,Avana_member_n,Avana_only_n,CTRP_unique_n_models,CTRP_unique_n_donors,CTRP_ML210_n,CTRP_RSL3_n,CTRP_ML162_n,CTRP_erastin_n,SuppFig5a_CRISPR_combined_n,SuppFig5a_ML210_combined_n,SuppFig5a_RSL3_combined_n,SuppFig5a_ML162_combined_n,SuppFig5b_GPX4_lt_neg05_n,SuppFig5b_GPX4_lt_neg05_pct
+Melanoma_Reference,Comparator Lineage,79,66,58,45,6,15,21,65,57,63,59,46,43,43,45,44,44,,,,,28,42.42424242424242
+Group1_MolecularGBM,Primary CNS Cohort,60,55,53,2,0,53,53,50,49,45,27,36,36,35,36,36,36,115.0,78.0,81.0,80.0,51,92.72727272727272
+Group12_IDHwt_H3wt,Secondary CNS Cohort (Group 1+2),74,69,67,3,1,65,66,61,60,57,37,42,42,41,41,40,42,126.0,84.0,86.0,84.0,61,88.40579710144928
+Sens_BroadGlioma_Excl_LN464_n71,Sensitivity,77,71,69,3,1,67,68,63,62,59,38,44,44,43,43,42,44,128.0,86.0,88.0,86.0,63,88.73239436619718
+Sens_Group1_CleanNoProblematic,Sensitivity,53,49,47,2,0,47,47,45,44,40,23,32,32,31,32,32,32,110.0,74.0,77.0,76.0,46,93.87755102040816
+Sens_Group12_CleanNoProblematic,Sensitivity,66,62,60,3,1,58,59,55,54,51,32,38,38,37,37,36,38,120.0,80.0,82.0,80.0,56,90.32258064516128
+Sens_Broad71_CleanNoProblematic,Sensitivity,69,64,62,3,1,60,61,57,56,53,33,40,40,39,39,38,40,122.0,82.0,84.0,82.0,58,90.625
+Sens_Group1_Excl_AM38_DBTRG,Sensitivity,58,53,51,0,0,53,53,48,47,45,27,34,34,34,34,34,34,113.0,77.0,79.0,78.0,50,94.33962264150944
+Sens_Group12_Excl_AM38_DBTRG,Sensitivity,72,67,65,1,1,65,66,59,58,57,37,40,40,40,39,38,40,124.0,83.0,84.0,82.0,60,89.55223880597015
+Sens_Group12_Excl_AM38_DBTRG_NMCG1,Sensitivity,71,66,64,0,1,65,66,58,57,56,37,39,39,39,39,38,39,123.0,82.0,84.0,82.0,59,89.39393939393939
+Sens_Group1_DepMapOnlyStrict,Sensitivity,52,47,45,0,0,47,47,45,44,43,26,32,32,32,32,32,32,110.0,75.0,77.0,76.0,44,93.61702127659575
