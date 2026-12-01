@@ -107,7 +107,10 @@
       "main/Fig7_Lineage_Adaptation_Model.svg",
       "main/Fig7_Lineage_Adaptation_Model.pdf"
     ],
-    "source_data": []
+    "source_data": [
+      "source_data/Figure7_recomputed_values.csv",
+      "source_data/Figure7_NC_exact_tests.csv"
+    ]
   },
   {
     "id": "SuppFig1",
@@ -186,7 +189,10 @@
       "source_data/SuppFig5d_CTRPv2_pan_drug_specificity_ferro_summary.csv",
       "source_data/SuppFig5d_MolecularGBM_KEGG80_all_440_CTRPv2_entries.csv",
       "source_data/SuppFig5d_Melanoma_PigmentationCore5_all_475_CTRPv2_entries.csv",
-      "source_data/SuppFig5d_Melanoma_AXL_minus_MITF_all_475_CTRPv2_entries.csv"
+      "source_data/SuppFig5d_Melanoma_AXL_minus_MITF_all_475_CTRPv2_entries.csv",
+      "source_data/SuppFig5d_Group12_KEGG80_all_487_CTRPv2_entries.csv",
+      "source_data/SuppFig5d_BroadGlioma_KEGG80_all_491_CTRPv2_entries.csv",
+      "source_data/SuppFig5d_background_summary.csv"
     ]
   },
   {

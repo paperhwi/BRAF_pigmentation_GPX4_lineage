@@ -1,0 +1,79 @@
+DepMap_ModelID,CellLineName,Age_at_Sampling,WHO2021_Group,WHO2021_Classification_Basis,tertp,archived_egfr,methods_egfr,archived_chr,methods_chr,archived_rule_g1,methods_rule_g1
+ACH-000027,GOS-3,64Y (DepMap) / 54Y (Cellosaurus),Group 1: Molecular GBM,Adult IDH-wt/H3-wt + +7/-10,False,False,False,True,True,True,True
+ACH-000036,U343,64Y (DepMap) / 54Y (Cellosaurus),Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000040,U-118 MG,47Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + +7/-10,True,False,False,True,True,True,True
+ACH-000067,Hs 683,76Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + +7/-10,False,False,False,True,True,True,True
+ACH-000075,U-87 MG,44Y (DepMap) / Age unspecified (Cellosaurus),Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000098,GAMG,42Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + +7/-10,True,False,False,True,True,True,True
+ACH-000102,GMS-10,49Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000126,KG-1-C,13Y,Group 3: Non-GBM,Excluded: Pediatric (13Y); BRAF V600E + CDKN2A/B homdel,False,False,False,False,False,False,False
+ACH-000128,LN-319,67Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000137,8-MG-BA,54Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000152,M059K,33Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,True,True,True
+ACH-000200,NMC-G1,Unknown (unrecorded in DepMap & Cellosaurus),Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; age unrecorded,True,False,False,False,False,False,False
+ACH-000208,U-178,56Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000215,LN382,67Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000231,KALS-1,74Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000232,U-251 MG,75Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000244,DK-MG,67Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + EGFR amp + +7/-10,True,True,False,True,True,True,True
+ACH-000269,AM-38,36Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp (lit. Sanger),True,False,False,False,False,True,True
+ACH-000273,SF539,34Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000289,SNU-466,61Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + +7/-10,True,False,False,True,True,True,True
+ACH-000323,42-MG-BA,63Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp (lit. Sanger),True,False,False,False,False,True,True
+ACH-000329,CCF-STTG1,68Y,Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,False,False,False
+ACH-000368,SNU-1105,61Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000370,SNU-626,65Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + +7/-10,True,False,False,True,True,True,True
+ACH-000376,SF-295,67Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + +7/-10,True,False,False,True,True,True,True
+ACH-000389,H4,37Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000437,SW 1088,72Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,True,True,True
+ACH-000445,KNS-60,55Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + EGFR amp,True,True,False,False,False,True,True
+ACH-000455,LN-428,48Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000464,CAS-1,63Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + +7/-10,False,False,False,True,True,True,True
+ACH-000469,YH-13,40Y (DepMap) / 49Y (Cellosaurus),Group 1: Molecular GBM,Adult IDH-wt/H3-wt + +7/-10,False,False,False,True,True,True,True
+ACH-000479,KNS-81,65Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + +7/-10,True,False,False,True,True,True,True
+ACH-000504,SNB75,75Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,True,True,True
+ACH-000543,SNU-489,54Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + +7/-10,False,False,False,True,True,True,True
+ACH-000558,A-172,53Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp (lit. Sanger),True,False,False,False,False,True,True
+ACH-000570,YKG1,53Y,Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,False,False,False
+ACH-000571,T98G,61Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp (lit. Sanger) + +7/-10,True,False,False,True,True,True,True
+ACH-000591,LN-235,38Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,True,True,True
+ACH-000592,TM-31,42Y,Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,False,False,False
+ACH-000595,LN-229,60Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000609,SF126,50Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000622,KNS-42,16Y,Group 3: Non-GBM,Excluded: H3-3A p.G35V (G34V); Pediatric (16Y),False,False,False,False,False,False,False
+ACH-000623,SNU-201,58Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + +7/-10,True,False,False,True,True,True,True
+ACH-000631,KS-1,45Y,Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,False,False,False
+ACH-000634,LN-340,57Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000655,SF268,24Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + +7/-10,True,False,False,True,True,True,True
+ACH-000673,LN-443,48Y (Cellosaurus; DepMap unrecorded),Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000676,LN-464,Reported 67Y (contaminated by ACN melanoma),Group 3: Non-GBM,Excluded: Contaminated non-glioma (ACN melanoma),True,False,False,False,False,False,False
+ACH-000738,GB-1,35Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000756,GI-1,61Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000760,LNZ308,60Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000807,SNU-738,40Y,Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,False,False,False
+ACH-000819,LN-18,65Y (DepMap) / 61Y (Cellosaurus),Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,False,False,False
+ACH-000863,DBTRG-05MG,59Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp (lit. Sanger),True,False,False,False,False,True,True
+ACH-000883,SW 1783,68Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-000887,SF-172,36Y,Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,False,False,False
+ACH-001016,Becker,57Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + +7/-10,True,False,False,True,True,True,True
+ACH-001126,MOG-G-UVW,Unknown (unrecorded in DepMap & Cellosaurus),Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; age unrecorded; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,True,False,False
+ACH-001172,U-251 MG DM,75Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-001329,ANGM-CSS,65Y (DepMap) / 56Y (Cellosaurus),Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + +7/-10,True,False,False,True,True,True,True
+ACH-001605,no.10,62Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + +7/-10,True,False,False,True,True,True,True
+ACH-001606,no.11,64Y,Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,False,False,False
+ACH-001608,NP 2,63Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-001609,NP 3,64Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-001610,NP 5,27Y,Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,False,False,False
+ACH-001611,NP 8,38Y,Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,False,False,False
+ACH-001622,Onda 7,51Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-001623,Onda 8,31Y,Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,False,False,False
+ACH-001624,Onda 9,58Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + EGFR amp + +7/-10,True,True,True,True,True,True,True
+ACH-002228,D-423MG,Adult (Cellosaurus; exact year unrecorded),Group 2: IDH-wt/H3-wt Unconfirmed,IDH-wt/H3-wt; no TERTp / focal EGFR amp / +7-10 confirmed,False,False,False,False,False,False,False
+ACH-002229,D-502MG,Adult (Cellosaurus; exact year unrecorded),Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-002230,D-542MG,Adult (Cellosaurus; exact year unrecorded),Group 1: Molecular GBM,Adult IDH-wt/H3-wt + +7/-10,False,False,False,True,True,True,True
+ACH-002257,KINGS-1,67Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-002269,LNZTA3WT4,60Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-002304,SK-MG-1,59Y (Cellosaurus; DepMap unrecorded),Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-002680,170-MG-BA,74Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp + EGFR amp + +7/-10,True,True,True,True,True,True,True
+ACH-002681,538-MG-BA,49Y,Group 1: Molecular GBM,Adult IDH-wt/H3-wt + TERTp,True,False,False,False,False,True,True
+ACH-002806,TB096,25Y (DepMap) / 26Y (Cellosaurus),Group 3: Non-GBM,Excluded: IDH1 p.R132H,False,False,False,False,False,False,False

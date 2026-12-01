@@ -4,10 +4,16 @@ Raw public datasets (~6 GB uncompressed) are **not** redistributed in this Git r
 
 | Source | Accession / DOI | Cohort Role |
 | :--- | :--- | :--- |
-| **DepMap Public 24Q4** | Figshare+ DOI: [`10.25452/figshare.plus.27993248.v1`](https://doi.org/10.25452/figshare.plus.27993248.v1) | Basal CRISPR `Chronos` (`66` melanoma; `55` WHO 2021 Group 1 molecular glioblastoma [`69` Group 1+2, `72` historical diffuse glioma]; `1,178` pan-cancer), `log2(TPM + 1)` RNA-seq (`65` and `50` [`61` / `64`] matched), somatic `MAF` mutations, segment/gene CN & `+7/-10` signatures, and screen QC |
-| **CTRPv2** | Broad CTD² Data Portal (`CTRPv2.csv`, `v20.meta.per_compound.txt`, `v20.meta.per_cell_line.txt`) | Basal pharmacogenomic AUCs (`ML210`, `RSL3`, `ML162`, `erastin`, and pan-drug specificity screens across `440` Group 1 molecular glioblastoma [`487` Group 1+2, `491` historical] and `475` melanoma entries) |
-| **Cellosaurus** | Expasy Cellosaurus REST API | Age at sampling, original histological diagnosis, donor deduplication, and cross-contamination / problematic cell-line curation across all 78 CNS models (`LN-464` = `ACN` melanoma contaminant excluded) |
+| **DepMap Public 24Q4** | [Figshare+ release](https://doi.org/10.25452/figshare.plus.27993248.v1) | Basal CRISPR Chronos (66 melanoma, 55 Group 1, 69 Group 1+2, 71 broad diffuse glioma and 1,177 pan-cancer outcome models), matched RNA-seq, somatic calls, segment/gene copy-number profiles, and screen QC |
+| **CTRPv2** | [Broad CTD² Data Portal](https://ctd2-data.nci.nih.gov/Public/Broad/CTRPv2.0_2015_ctd2_ExpandedDataset/) and [drevalpy processed release](https://doi.org/10.5281/zenodo.23916090) | Basal AUCs and pan-drug screens across 440 Group 1, 487 Group 1+2, 491 broad glioma and 475 melanoma entries |
+| **Cellosaurus** | Expasy Cellosaurus REST API | Age at sampling, source diagnosis, identity and problematic-line curation. The `LN-464` profile matches `ACN` by STR and SNP profiling. Its outcome rows are excluded from v10. |
 | **NCBI GEO** | `GSE75299`, `GSE103687`, `GSE103688` | Human *BRAF* V600E melanoma bulk treatment-response series (`M229`, `M238`, `M249`, `M395`, `M397`, `SKMEL28`: parental, 48 h, DTP, DTPP, SDR) |
-| **NCBI GEO** | `GSE249718` (`BT-40`), `GSE287972` (`STN-49`, `SU-aGBM5`) | Human *BRAF* V600E high-grade astrocytic glioma bulk treatment-response RNA-seq and raw counts |
+| **NCBI GEO** | `GSE249718` (`BT-40`), `GSE287972` (`STN-49`, `SU-aGBM5`) | Human *BRAF* V600E glioma bulk treatment-response RNA-seq and raw counts |
 | **NCBI GEO** | `GSE75299` (*n* = 7 pairs), `GSE196434` (*n* = 9 FFPE pairs), `GSE77940` (*n* = 6 relapse pairs) | Paired clinical melanoma bulk baseline vs on-treatment / relapse biopsies |
 | **NCBI GEO** | `GSE116237` (Rambow *MEL006* PDX), `GSE72056` (Tirosh patient melanomas), `GSE288791` / `GSM8775515` (murine RCAS-*BRAF* glioma) | Auxiliary single-cell RNA-seq state-resolution and cross-lineage reference cohorts |
+
+## Supplementary Fig. 5d replay inputs
+
+- From DepMap Public 24Q4, place `Model.csv` and `OmicsExpressionProteinCodingGenesTPMLogp1.csv` in the directory supplied as `--depmap-dir`.
+- From `CTRPv2.zip` in the drevalpy release, place `CTRPv2.csv` and `cell_line_names.csv` in the directory supplied as `--ctrp-dir`. The response CSV must include `cell_line_name`, `drug_name` and `area_under_curve`. The identity CSV maps `cell_line_name` to `cellosaurus_id`.
+- The model classification table, fixed gene sets and S7 reference outputs are included in the repository.
