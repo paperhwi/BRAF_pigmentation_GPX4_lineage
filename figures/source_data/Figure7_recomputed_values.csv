@@ -1,9 +1,0 @@
-feature,lineage,n,mean,negative,positive,mean_MITF,mean_enzymes,enzyme_positive,opposite_sign,MITF_lower,paired_signflip_p
-Master_NC_Progenitor_TFs_Receptors,Melanoma,6,1.2789541539994034,0.0,6.0,,,,,,
-Master_NC_Progenitor_TFs_Receptors,Glioma,3,-0.12857430041006437,3.0,0.0,,,,,,
-Cell_Cycle_Proliferation,Melanoma,6,-0.9182367902523092,6.0,0.0,,,,,,
-Cell_Cycle_Proliferation,Glioma,3,-1.2133354896236899,3.0,0.0,,,,,,
-GSH_Defense,Melanoma,6,-0.4216753373154189,6.0,0.0,,,,,,
-GSH_Defense,Glioma,3,0.17417208450258825,0.0,3.0,,,,,,
-MITF_vs_Enzymes3_48h,Melanoma,6,,,,-1.4489493068322918,0.9739729574046154,5.0,4.0,6.0,0.03125
-MITF_vs_Enzymes3_DTP,Melanoma,6,,,,-1.9762552897862136,0.7311545976009882,5.0,5.0,6.0,0.03125
