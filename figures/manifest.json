@@ -202,5 +202,39 @@
     "source_data": [
       "source_data/SuppFig6_melanoma_6models_MITF_vs_enzymes_48h_DTP.csv"
     ]
+  },
+  {
+    "id": "SuppFig7",
+    "basename": "SuppFig7_PanCancer_BRAF_V600E_and_DEMETER2_RNAi",
+    "section": "supplementary",
+    "files": [
+      "supplementary/SuppFig7_PanCancer_BRAF_V600E_and_DEMETER2_RNAi.png",
+      "supplementary/SuppFig7_PanCancer_BRAF_V600E_and_DEMETER2_RNAi.tif",
+      "supplementary/SuppFig7_PanCancer_BRAF_V600E_and_DEMETER2_RNAi.svg",
+      "supplementary/SuppFig7_PanCancer_BRAF_V600E_and_DEMETER2_RNAi.pdf"
+    ],
+    "source_data": [
+      "source_data/SuppFig7a_pancancer_R2.csv",
+      "source_data/SuppFig7b_within_V600E_CRISPR.csv",
+      "source_data/SuppFig7c_DEMETER2_melanoma_scatter.csv",
+      "source_data/SuppFig7d_DEMETER2_strata_vs_MolGBM.csv"
+    ]
+  },
+  {
+    "id": "SuppFig8",
+    "basename": "SuppFig8_Patient_Tumors_TCGA_CPTAC_GLASS_and_V600E_Glioma_Census",
+    "section": "supplementary",
+    "files": [
+      "supplementary/SuppFig8_Patient_Tumors_TCGA_CPTAC_GLASS_and_V600E_Glioma_Census.png",
+      "supplementary/SuppFig8_Patient_Tumors_TCGA_CPTAC_GLASS_and_V600E_Glioma_Census.tif",
+      "supplementary/SuppFig8_Patient_Tumors_TCGA_CPTAC_GLASS_and_V600E_Glioma_Census.svg",
+      "supplementary/SuppFig8_Patient_Tumors_TCGA_CPTAC_GLASS_and_V600E_Glioma_Census.pdf"
+    ],
+    "source_data": [
+      "source_data/SuppFig8a_V600E_glioma_census.csv",
+      "source_data/SuppFig8b_TCGA_patient_tumors.csv",
+      "source_data/SuppFig8c_CPTAC_mRNA_prot_concordance.csv",
+      "source_data/SuppFig8d_WHO2021_patient_census.csv"
+    ]
   }
 ]

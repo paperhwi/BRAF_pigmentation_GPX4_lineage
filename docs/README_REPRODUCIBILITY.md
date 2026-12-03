@@ -1,4 +1,4 @@
-# Reproducibility guide for v10
+# Reproducibility guide for v11
 
 ## Recalculate Supplementary Fig. 5d
 
@@ -52,3 +52,8 @@ Raw multi-gigabyte public matrices are retrieved directly from their official so
 - Group 1 is a WHO CNS5-informed screening cohort of 60 cell-line models. It includes 55 CRISPR models (53 donors), 50 RNA-matched CRISPR models and 35–36 CTRPv2 models per probe. Group 1+2 includes 74 models, 69 with CRISPR and 61 with matched RNA. Group 2 covers unconfirmed adult status or qualifying molecular marker status. See Methods and S9 for the cutoffs and hotspot no-call definition.
 - `LN-464` (`ACH-000676`) matches `ACN` by STR and SNP profiling. It is excluded as an observation from outcome analyses and benchmarks. Its RNA profile is included in the fixed 1,673-model expression standardization reference. The outcome counts after exclusion are 71 CRISPR and 63 RNA-matched models in the broad glioma cohort, and 1,177 models in the pan-cancer GPX4 benchmark.
 - Sensitivity subsets exclude eight Cellosaurus-flagged intra-glioma lines or omit `AM-38` and `DBTRG-05MG` to assess epithelioid-GBM/PXA overlap. The additional Group 1+2 exclusion of `NMC-G1` leaves 66 CRISPR models.
+
+
+## Complementary Pan-Cancer & External Cohort Validation (`v11`, 2026-12-03)
+
+- Scripts in `scripts/v11_external_validation_20261203/` (`01`–`04` and `01_build_v11_md_docx_and_zip.py`) and results in `results/v11_external_validation_20261203/` (`01a`–`03e` CSVs) plus `supplement/S10_External_Validation_PanCancer_RNAi_TCGA_CPTAC_GLASS.xlsx` preserve 100% parity with WHO 2021 CNS5 3-group rules, global `LN-464` exclusion, fixed `S2` panels (`GBA1`/`GBA` Entrez `2629`, 19-gene `AXL - MITF`), patient deduplication, within-platform testing, and the `n < 3` non-testing rule across DepMap Pan-cancer CRISPR/CTRPv2, DEMETER2 Combined RNAi (Figshare `9170975`), TCGA PanCan Atlas (GBM/LGG/SKCM), CPTAC-GBM (mRNA + MS proteomics), and GLASS.

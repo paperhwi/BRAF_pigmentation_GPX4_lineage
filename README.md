@@ -1,21 +1,22 @@
 # Melanocytic state and basal GPX4 dependency across melanoma and glioma models
 
-This repository accompanies the [v10 manuscript](docs/BRAF_Pigmentation_GPX4_Manuscript_20261201_v10.docx) dated 2026-12-01. It includes the [Markdown manuscript](docs/BRAF_Pigmentation_GPX4_Manuscript_20261201_v10.md), publication figures, statistical source data, and reproducibility tables. The analyses use public, de-identified datasets.
+This repository accompanies the [v11 manuscript](docs/BRAF_Pigmentation_GPX4_Manuscript_20261203_v11.docx) dated 2026-12-03. It includes the [Markdown manuscript](docs/BRAF_Pigmentation_GPX4_Manuscript_20261203_v11.md), Main Figures 1–7 and Supplementary Figures 1–8, statistical source data, WHO 2021 CNS5 model and patient classification manifests, and reproducibility tables (`S0`–`S10`). All analyses use public, de-identified datasets.
 
-## v10 audit and reanalysis
+## v11 highlights: WHO 2021 parity, Pan-cancer *BRAF* V600E, DEMETER2 RNAi, and Patient Tumor Validation
 
-- Group 1 is a WHO CNS5-informed cell-line screening cohort with 60 models (55 CRISPR, 50 RNA-matched, 36 in CTRPv2). The classification rules in Methods and [S9](supplement/S9_WHO2021_Glioma_Classification_and_Lineage_Reanalysis.xlsx) describe the cutoffs used to assign these models. Group 2 covers models whose adult status or qualifying molecular feature was unconfirmed.
-- `LN-464` is excluded as an outcome observation. Its RNA profile remains in the fixed 1,673-model DepMap expression standardization reference.
-- Supplementary Fig. 5d applies endpoint-excluded global mean standardized AUC across all tested cohort–predictor families. The [S7 table](supplement/S7_CTRPv2_pan_drug_specificity_glioma_and_melanoma.csv) contains 3,318 rechecked entries. The [background summary](results/v10_endpoint_exclusion_20261201/SuppFig5d_background_summary.csv) reports adjusted minimum BH q values of .951, .963 and .928 for Group 1, Group 1+2 and broad glioma, respectively.
-- Figure 7 summarizes cell-cycle transcript-score declines during MAPK inhibition and basal GPX4 results from independent screening cohorts. Stronger basal GPX4 dependency in Group 1 and the association of GPX4-targeting compound response with melanocytic state were retained.
+- **WHO CNS5 glioma audit & global `LN-464` exclusion**: Group 1 covers 60 Molecular GBM models (55 CRISPR, 50 RNA-matched, 35–36 CTRPv2), Group 2 covers 14 unconfirmed *IDH*-wt/*H3*-wt models, and Group 3 excludes *TB096*, *KNS-42*, *KG-1-C*, and *ACN* melanoma contaminant `LN-464` globally across all outcomes (details in [S9](supplement/S9_WHO2021_Glioma_Classification_and_Lineage_Reanalysis.xlsx)).
+- **Pan-cancer *BRAF* V600E vs lineage (`n = 1,177` CRISPR, `74` V600E; CTRPv2 `n = 768–808`)**: Lineage explains 23.95% of pan-cancer *GPX4* Chronos variance versus 0.87% for *BRAF* V600E alone (added Δ*R*² = 0.000001, *P* = 0.965); within the 74 *BRAF* V600E models alone, lineage explains 32.5% (*P* = 0.00341; CTRPv2 34.4–44.2%).
+- **Orthogonal DEMETER2 RNAi (`n = 711` excl. `LN-464`)**: Reproduces pigmentation–*GPX4* correlation in melanoma (*ρ* = +0.429, *P* = 0.0144; *AXL* − *MITF* *ρ* = −0.503, *P* = 0.00338) and pigmentation-stratified separation from Group 1 Molecular GBM (`<5` *P* = 0.336 versus `≥5` *P* = 0.0297; stronger Group 1 *SLC7A11*/*AIFM2* RNAi dependency).
+- **External WHO 2021 CNS5 patient tumors (TCGA `n = 1,099`, TCGA-SKCM `n = 440`, CPTAC-GBM `n = 99` mRNA+MS proteomics, GLASS `n = 222`)**: Confirm cross-lineage divergence, CPTAC mRNA–proteome concordance (*ρ* = 0.55–0.81), and *BRAF* V600E Group 1 patient tumors anchored within the non-V600E Molecular GBM state ([S10](supplement/S10_External_Validation_PanCancer_RNAi_TCGA_CPTAC_GLASS.xlsx)).
+- **Model terminology & CTRPv2 endpoint-exclusion (`S7`)**: Figures uniformly separate `Molecular GBM` from treated `BRAF V600E HGAG models` (`BT-40`, `STN-49`, `SU-aGBM5`), with `Fig. 1a` plotting `n = 2, not tested` for Group 1 V600E (`AM-38`, `DBTRG-05MG`).
 
 ## Materials and reproduction
 
 | Path | Contents |
 | --- | --- |
-| [docs/](docs/) | Manuscripts and [reproducibility guide](docs/README_REPRODUCIBILITY.md) |
-| [figures/](figures/) | Main Figures 1–7 and Supplementary Figures 1–6 as PNG, TIFF, SVG and PDF, with panel-level source CSVs |
-| [supplement/](supplement/) | S0–S9, including gene sets, sample manifests, statistical tables, and S8/S9 workbooks |
-| [results/](results/) | Precomputed analyses and v10 audit sensitivity tables |
-| [scripts/](scripts/) | Analysis scripts, including the [v10 S7 recalculation](scripts/v10_endpoint_exclusion_20261201/recompute_suppfig5d.py) |
+| [docs/](docs/) | v11 Manuscripts (`.docx`/`.md`) and [reproducibility guide](docs/README_REPRODUCIBILITY.md) |
+| [figures/](figures/) | Main Figures 1–7 and Supplementary Figures 1–8 (PNG, TIFF, SVG, PDF) with `source_data/` CSVs |
+| [supplement/](supplement/) | `S0`–`S10`, including fixed gene sets, manifests, and Excel workbooks `S8`–`S10` |
+| [results/](results/) | Precomputed v10 audit tables and `v11_external_validation_20261203/` (`01a`–`03e`) |
+| [scripts/](scripts/) | Reproducible analysis scripts including `v11_external_validation_20261203/` |
 | [data/](data/) | [Public dataset accessions and input files](data/README_DATA_SOURCES.md) |

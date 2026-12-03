@@ -1,0 +1,10 @@
+cohort,WHO2021_Mol_Group,n_patients_total,n_patients_with_RNA,n_StrictAdult_with_RNA,n_age_NaN_with_RNA,n_BRAF_V600E_total,n_BRAF_V600E_with_RNA,n_Group1_WHO_incl_HistGBM
+TCGA_DiffuseGlioma,Group1_MolGBM,359,179,138,41,3,2,359
+TCGA_DiffuseGlioma,Group2_Unconfirmed,294,64,105,6,3,1,56
+TCGA_DiffuseGlioma,Group3_NonGBM,446,426,426,3,0,0,0
+CPTAC_GBM,Group1_MolGBM,70,70,70,0,1,1,70
+CPTAC_GBM,Group2_Unconfirmed,22,22,22,0,3,3,19
+CPTAC_GBM,Group3_NonGBM,7,7,7,0,0,0,0
+GLASS_DiffuseGlioma,Group1_MolGBM,55,12,12,0,0,0,55
+GLASS_DiffuseGlioma,Group2_Unconfirmed,77,19,19,0,1,0,64
+GLASS_DiffuseGlioma,Group3_NonGBM,90,12,12,0,1,0,0
