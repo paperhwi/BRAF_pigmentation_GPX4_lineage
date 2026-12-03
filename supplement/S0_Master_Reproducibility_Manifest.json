@@ -779,17 +779,6 @@
     "Cellosaurus_annotation": "LN-464 matches ACN by STR and SNP profiling and shows a melanoma-like RNA profile (Cellosaurus CVCL_3962).",
     "CN_rule": "EGFR max segment relative CN >=3.0 and max segment/7p >=1.8. +7/-10 requires 7p and 7q >=1.15, 10p and 10q <=0.85."
   },
-  "Supplement_files_S0_to_S9": [
-    "S1_developmental_and_treatment_26_gene_sets.csv",
-    "S2_mechanistic_and_basal_gene_sets_complete.csv",
-    "S3_Rambow_T28_MRD_operational_threshold_cells.csv",
-    "S4_treatment_47_feature_catalog.csv",
-    "S5_basal_10_test_state_defense_family.csv",
-    "S6_clinical_12_feature_paired_family.csv",
-    "S7_CTRPv2_pan_drug_specificity_glioma_and_melanoma.csv",
-    "S8_Reproducibility_Models_GEO_and_CTRPv2_Workbook.xlsx",
-    "S9_WHO2021_Glioma_Classification_and_Lineage_Reanalysis.xlsx"
-  ],
   "DepMap_24Q4_CRISPR_Glioma_Group1_MolecularGBM_n55": [
     "ACH-000036",
     "ACH-000040",
@@ -1292,5 +1281,20 @@
       "adjusted_BH_hits": 15,
       "adjusted_positive_nominal_nonferro": 50
     }
+  ],
+  "Revision": "v12 (2026-12-03)",
+  "S10_external_datasets": "Pan-cancer model fits, DEMETER2 RNAi, cohort-specific tumor screening and paired-expression comparisons.",
+  "Supplement_files_S0_to_S10": [
+    "S0_Master_Reproducibility_Manifest.json",
+    "S10_External_Validation_PanCancer_RNAi_TCGA_CPTAC_GLASS.xlsx",
+    "S1_developmental_and_treatment_26_gene_sets.csv",
+    "S2_mechanistic_and_basal_gene_sets_complete.csv",
+    "S3_Rambow_T28_MRD_operational_threshold_cells.csv",
+    "S4_treatment_47_feature_catalog.csv",
+    "S5_basal_10_test_state_defense_family.csv",
+    "S6_clinical_12_feature_paired_family.csv",
+    "S7_CTRPv2_pan_drug_specificity_glioma_and_melanoma.csv",
+    "S8_Reproducibility_Models_GEO_and_CTRPv2_Workbook.xlsx",
+    "S9_WHO2021_Glioma_Classification_and_Lineage_Reanalysis.xlsx"
   ]
 }

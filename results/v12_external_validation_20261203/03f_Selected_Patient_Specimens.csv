@@ -1,0 +1,1862 @@
+cohort,sampleId,patientId,age_years,SAMPLE_TYPE,WHO2021_Mol_Group,WHO2021_Mol_Group_StrictAdult,IDH_mut_any,H3_mut_WES,has_RNA,BRAF_V600E
+TCGA_DiffuseGlioma,TCGA-02-0047-01,TCGA-02-0047,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-02-0055-01,TCGA-02-0055,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-02-2483-01,TCGA-02-2483,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-02-2485-01,TCGA-02-2485,53.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-02-2486-01,TCGA-02-2486,64.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0125-01,TCGA-06-0125,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0129-01,TCGA-06-0129,,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0130-01,TCGA-06-0130,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0132-01,TCGA-06-0132,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0138-01,TCGA-06-0138,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0141-01,TCGA-06-0141,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0157-01,TCGA-06-0157,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0158-01,TCGA-06-0158,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0168-01,TCGA-06-0168,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0174-01,TCGA-06-0174,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0178-01,TCGA-06-0178,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0184-01,TCGA-06-0184,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0187-01,TCGA-06-0187,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0190-01,TCGA-06-0190,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0210-01,TCGA-06-0210,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0211-01,TCGA-06-0211,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0219-01,TCGA-06-0219,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0238-01,TCGA-06-0238,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0644-01,TCGA-06-0644,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,True
+TCGA_DiffuseGlioma,TCGA-06-0645-01,TCGA-06-0645,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0646-01,TCGA-06-0646,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0649-01,TCGA-06-0649,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0686-01,TCGA-06-0686,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0743-01,TCGA-06-0743,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0744-01,TCGA-06-0744,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0745-01,TCGA-06-0745,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0747-01,TCGA-06-0747,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0749-01,TCGA-06-0749,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0750-01,TCGA-06-0750,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0878-01,TCGA-06-0878,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0882-01,TCGA-06-0882,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-1804-01,TCGA-06-1804,81.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-2557-01,TCGA-06-2557,76.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-2558-01,TCGA-06-2558,75.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-2559-01,TCGA-06-2559,83.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-2561-01,TCGA-06-2561,53.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-2562-01,TCGA-06-2562,81.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-2563-01,TCGA-06-2563,72.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-2564-01,TCGA-06-2564,50.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-2565-01,TCGA-06-2565,59.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-2567-01,TCGA-06-2567,65.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-2569-01,TCGA-06-2569,24.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-2570-01,TCGA-06-2570,21.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5408-01,TCGA-06-5408,54.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5410-01,TCGA-06-5410,72.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5411-01,TCGA-06-5411,51.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5412-01,TCGA-06-5412,78.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5413-01,TCGA-06-5413,67.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5414-01,TCGA-06-5414,61.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5415-01,TCGA-06-5415,60.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5416-01,TCGA-06-5416,23.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5417-01,TCGA-06-5417,45.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5418-01,TCGA-06-5418,75.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5856-01,TCGA-06-5856,58.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5858-01,TCGA-06-5858,45.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-5859-01,TCGA-06-5859,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-08-0386-01,TCGA-08-0386,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-12-0616-01,TCGA-12-0616,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-12-0618-01,TCGA-12-0618,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-12-0619-01,TCGA-12-0619,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-12-0821-01,TCGA-12-0821,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-12-1597-01,TCGA-12-1597,62.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-12-3650-01,TCGA-12-3650,46.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-12-3652-01,TCGA-12-3652,60.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-12-3653-01,TCGA-12-3653,34.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-12-5295-01,TCGA-12-5295,60.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-12-5299-01,TCGA-12-5299,56.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-14-0781-01,TCGA-14-0781,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-14-0787-01,TCGA-14-0787,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-14-0789-01,TCGA-14-0789,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-14-0790-01,TCGA-14-0790,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-14-0817-01,TCGA-14-0817,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-14-0871-01,TCGA-14-0871,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-14-1034-01,TCGA-14-1034,60.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-14-1823-01,TCGA-14-1823,58.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-14-1825-01,TCGA-14-1825,70.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-14-1829-01,TCGA-14-1829,57.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-14-2554-01,TCGA-14-2554,52.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-15-0742-01,TCGA-15-0742,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-15-1444-01,TCGA-15-1444,21.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-16-0846-01,TCGA-16-0846,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-16-1045-01,TCGA-16-1045,49.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-19-1390-01,TCGA-19-1390,63.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-19-1787-01,TCGA-19-1787,48.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-19-2619-01,TCGA-19-2619,55.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-19-2620-01,TCGA-19-2620,70.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-19-2624-01,TCGA-19-2624,51.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-19-2625-01,TCGA-19-2625,76.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-19-2629-01,TCGA-19-2629,60.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-19-4065-01,TCGA-19-4065,36.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-19-5960-01,TCGA-19-5960,56.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-26-1442-01,TCGA-26-1442,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-26-5132-01,TCGA-26-5132,74.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-26-5133-01,TCGA-26-5133,59.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-26-5134-01,TCGA-26-5134,74.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-26-5135-01,TCGA-26-5135,72.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-26-5136-01,TCGA-26-5136,78.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-26-5139-01,TCGA-26-5139,65.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-27-1830-01,TCGA-27-1830,57.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-27-1831-01,TCGA-27-1831,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-27-1832-01,TCGA-27-1832,59.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-27-1834-01,TCGA-27-1834,56.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-27-1835-01,TCGA-27-1835,53.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-27-1837-01,TCGA-27-1837,36.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-27-2519-01,TCGA-27-2519,48.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-27-2521-01,TCGA-27-2521,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-27-2523-01,TCGA-27-2523,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-27-2524-01,TCGA-27-2524,56.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-27-2526-01,TCGA-27-2526,79.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-27-2528-01,TCGA-27-2528,62.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-1747-01,TCGA-28-1747,44.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-1753-01,TCGA-28-1753,53.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-2499-01,TCGA-28-2499,59.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-2509-01,TCGA-28-2509,77.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-2510-01,TCGA-28-2510,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-2513-01,TCGA-28-2513,69.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-2514-01,TCGA-28-2514,45.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-5204-01,TCGA-28-5204,72.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-5207-01,TCGA-28-5207,71.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-5208-01,TCGA-28-5208,52.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-5209-01,TCGA-28-5209,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-5213-01,TCGA-28-5213,72.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-5215-01,TCGA-28-5215,62.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-5216-01,TCGA-28-5216,52.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-5218-01,TCGA-28-5218,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-28-5220-01,TCGA-28-5220,67.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-32-1970-01,TCGA-32-1970,59.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-32-1980-01,TCGA-32-1980,72.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-32-1982-01,TCGA-32-1982,76.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-32-2615-01,TCGA-32-2615,62.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-32-2616-01,TCGA-32-2616,48.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-32-2632-01,TCGA-32-2632,80.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-32-2634-01,TCGA-32-2634,82.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-32-2638-01,TCGA-32-2638,67.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-32-4213-01,TCGA-32-4213,47.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-32-5222-01,TCGA-32-5222,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-41-2571-01,TCGA-41-2571,89.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-41-2572-01,TCGA-41-2572,67.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-41-3915-01,TCGA-41-3915,48.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-41-4097-01,TCGA-41-4097,63.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-41-5651-01,TCGA-41-5651,59.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-76-4925-01,TCGA-76-4925,76.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-76-4926-01,TCGA-76-4926,68.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-76-4927-01,TCGA-76-4927,58.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-76-4928-01,TCGA-76-4928,85.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,True
+TCGA_DiffuseGlioma,TCGA-76-4929-01,TCGA-76-4929,76.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-76-4931-01,TCGA-76-4931,70.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-76-4932-01,TCGA-76-4932,50.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-4938-01,TCGA-CS-4938,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-4941-01,TCGA-CS-4941,67.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-4942-01,TCGA-CS-4942,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-4943-01,TCGA-CS-4943,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-4944-01,TCGA-CS-4944,50.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-5390-01,TCGA-CS-5390,47.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-5393-01,TCGA-CS-5393,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-5394-01,TCGA-CS-5394,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-5395-01,TCGA-CS-5395,43.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-5396-01,TCGA-CS-5396,53.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-5397-01,TCGA-CS-5397,54.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-6186-01,TCGA-CS-6186,58.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-6188-01,TCGA-CS-6188,48.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-6290-01,TCGA-CS-6290,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-6665-01,TCGA-CS-6665,51.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-6666-01,TCGA-CS-6666,22.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-6667-01,TCGA-CS-6667,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-6668-01,TCGA-CS-6668,57.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-6669-01,TCGA-CS-6669,26.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-CS-6670-01,TCGA-CS-6670,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-5270-01,TCGA-DB-5270,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-5273-01,TCGA-DB-5273,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-5274-01,TCGA-DB-5274,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-5275-01,TCGA-DB-5275,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-5276-01,TCGA-DB-5276,32.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-5277-01,TCGA-DB-5277,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-5278-01,TCGA-DB-5278,17.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-5279-01,TCGA-DB-5279,59.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-5280-01,TCGA-DB-5280,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-5281-01,TCGA-DB-5281,61.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A4X9-01,TCGA-DB-A4X9,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A4XA-01,TCGA-DB-A4XA,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A4XB-01,TCGA-DB-A4XB,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A4XC-01,TCGA-DB-A4XC,26.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A4XD-01,TCGA-DB-A4XD,32.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A4XE-01,TCGA-DB-A4XE,27.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A4XF-01,TCGA-DB-A4XF,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A4XG-01,TCGA-DB-A4XG,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A4XH-01,TCGA-DB-A4XH,53.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A64L-01,TCGA-DB-A64L,67.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A64O-01,TCGA-DB-A64O,59.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A64P-01,TCGA-DB-A64P,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A64Q-01,TCGA-DB-A64Q,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A64R-01,TCGA-DB-A64R,24.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A64S-01,TCGA-DB-A64S,20.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A64U-01,TCGA-DB-A64U,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A64V-01,TCGA-DB-A64V,54.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A64W-01,TCGA-DB-A64W,65.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A64X-01,TCGA-DB-A64X,56.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A75K-01,TCGA-DB-A75K,55.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A75L-01,TCGA-DB-A75L,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A75M-01,TCGA-DB-A75M,47.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A75O-01,TCGA-DB-A75O,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DB-A75P-01,TCGA-DB-A75P,25.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,True
+TCGA_DiffuseGlioma,TCGA-DH-5140-01,TCGA-DH-5140,38.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-5141-01,TCGA-DH-5141,32.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-5142-01,TCGA-DH-5142,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-5143-01,TCGA-DH-5143,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-5144-01,TCGA-DH-5144,56.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-A669-01,TCGA-DH-A669,70.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-A66B-01,TCGA-DH-A66B,52.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-A66D-01,TCGA-DH-A66D,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-A66F-01,TCGA-DH-A66F,49.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-A66G-01,TCGA-DH-A66G,49.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-A7UR-01,TCGA-DH-A7UR,59.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-A7US-01,TCGA-DH-A7US,50.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-A7UT-01,TCGA-DH-A7UT,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-A7UU-01,TCGA-DH-A7UU,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DH-A7UV-01,TCGA-DH-A7UV,49.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-5847-01,TCGA-DU-5847,34.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-5849-01,TCGA-DU-5849,48.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-5851-01,TCGA-DU-5851,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-5852-01,TCGA-DU-5852,61.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-5853-01,TCGA-DU-5853,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-5854-01,TCGA-DU-5854,57.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-5855-01,TCGA-DU-5855,49.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-5870-01,TCGA-DU-5870,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-5871-01,TCGA-DU-5871,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-5872-01,TCGA-DU-5872,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-5874-01,TCGA-DU-5874,62.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6392-01,TCGA-DU-6392,35.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6393-01,TCGA-DU-6393,66.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6394-01,TCGA-DU-6394,53.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6395-01,TCGA-DU-6395,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6396-01,TCGA-DU-6396,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6397-01,TCGA-DU-6397,45.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6399-01,TCGA-DU-6399,54.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6400-01,TCGA-DU-6400,66.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6401-01,TCGA-DU-6401,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6402-01,TCGA-DU-6402,52.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6403-01,TCGA-DU-6403,60.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6404-01,TCGA-DU-6404,24.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6405-01,TCGA-DU-6405,51.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6406-01,TCGA-DU-6406,59.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6407-01,TCGA-DU-6407,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6408-01,TCGA-DU-6408,23.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6410-01,TCGA-DU-6410,56.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-6542-01,TCGA-DU-6542,25.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7006-01,TCGA-DU-7006,60.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7007-01,TCGA-DU-7007,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7008-01,TCGA-DU-7008,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7009-01,TCGA-DU-7009,32.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7010-01,TCGA-DU-7010,58.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7011-01,TCGA-DU-7011,25.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7012-01,TCGA-DU-7012,74.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7013-01,TCGA-DU-7013,59.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7014-01,TCGA-DU-7014,59.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7015-01,TCGA-DU-7015,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7018-01,TCGA-DU-7018,57.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7019-01,TCGA-DU-7019,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7290-01,TCGA-DU-7290,45.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7292-01,TCGA-DU-7292,69.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7294-01,TCGA-DU-7294,53.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7298-01,TCGA-DU-7298,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7299-01,TCGA-DU-7299,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7300-01,TCGA-DU-7300,53.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7301-01,TCGA-DU-7301,53.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7302-01,TCGA-DU-7302,48.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7304-01,TCGA-DU-7304,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7306-01,TCGA-DU-7306,67.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-7309-01,TCGA-DU-7309,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-8158-01,TCGA-DU-8158,57.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-8161-01,TCGA-DU-8161,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-8162-01,TCGA-DU-8162,61.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-8163-01,TCGA-DU-8163,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-8164-01,TCGA-DU-8164,51.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-8165-01,TCGA-DU-8165,60.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-8166-01,TCGA-DU-8166,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-8167-01,TCGA-DU-8167,69.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-8168-01,TCGA-DU-8168,55.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A5TP-01,TCGA-DU-A5TP,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A5TR-01,TCGA-DU-A5TR,51.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A5TS-01,TCGA-DU-A5TS,42.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A5TT-01,TCGA-DU-A5TT,70.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A5TU-01,TCGA-DU-A5TU,62.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A5TW-01,TCGA-DU-A5TW,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A5TY-01,TCGA-DU-A5TY,46.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A6S2-01,TCGA-DU-A6S2,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A6S3-01,TCGA-DU-A6S3,60.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A6S6-01,TCGA-DU-A6S6,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A6S7-01,TCGA-DU-A6S7,27.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A6S8-01,TCGA-DU-A6S8,74.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A76K-01,TCGA-DU-A76K,87.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A76L-01,TCGA-DU-A76L,54.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A76O-01,TCGA-DU-A76O,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A76R-01,TCGA-DU-A76R,51.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A7T6-01,TCGA-DU-A7T6,73.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A7T8-01,TCGA-DU-A7T8,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A7TA-01,TCGA-DU-A7TA,32.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A7TB-01,TCGA-DU-A7TB,56.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A7TC-01,TCGA-DU-A7TC,32.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A7TD-01,TCGA-DU-A7TD,52.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A7TG-01,TCGA-DU-A7TG,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A7TI-01,TCGA-DU-A7TI,32.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-DU-A7TJ-01,TCGA-DU-A7TJ,55.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-5302-01,TCGA-E1-5302,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-5303-01,TCGA-E1-5303,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-5304-01,TCGA-E1-5304,42.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-5305-01,TCGA-E1-5305,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-5307-01,TCGA-E1-5307,62.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-5311-01,TCGA-E1-5311,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-5318-01,TCGA-E1-5318,42.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-5319-01,TCGA-E1-5319,48.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-5322-01,TCGA-E1-5322,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YD-01,TCGA-E1-A7YD,57.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YE-01,TCGA-E1-A7YE,32.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YH-01,TCGA-E1-A7YH,47.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YI-01,TCGA-E1-A7YI,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YJ-01,TCGA-E1-A7YJ,55.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YK-01,TCGA-E1-A7YK,52.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YL-01,TCGA-E1-A7YL,46.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YM-01,TCGA-E1-A7YM,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YN-01,TCGA-E1-A7YN,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YO-01,TCGA-E1-A7YO,45.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YQ-01,TCGA-E1-A7YQ,58.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YS-01,TCGA-E1-A7YS,71.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YU-01,TCGA-E1-A7YU,42.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YV-01,TCGA-E1-A7YV,26.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YW-01,TCGA-E1-A7YW,28.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7YY-01,TCGA-E1-A7YY,27.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7Z2-01,TCGA-E1-A7Z2,58.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7Z3-01,TCGA-E1-A7Z3,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7Z4-01,TCGA-E1-A7Z4,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-E1-A7Z6-01,TCGA-E1-A7Z6,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-EZ-7264-01,TCGA-EZ-7264,47.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-F6-A8O3-01,TCGA-F6-A8O3,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-F6-A8O4-01,TCGA-F6-A8O4,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-5962-01,TCGA-FG-5962,54.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-5963-01,TCGA-FG-5963,23.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-5964-01,TCGA-FG-5964,62.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-5965-01,TCGA-FG-5965,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-6688-01,TCGA-FG-6688,59.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-6689-01,TCGA-FG-6689,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-6690-01,TCGA-FG-6690,70.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-6691-01,TCGA-FG-6691,23.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-6692-01,TCGA-FG-6692,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-7634-01,TCGA-FG-7634,28.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-7636-01,TCGA-FG-7636,48.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-7637-01,TCGA-FG-7637,49.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-7638-01,TCGA-FG-7638,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-7641-01,TCGA-FG-7641,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-7643-01,TCGA-FG-7643,49.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-8181-01,TCGA-FG-8181,23.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-8182-01,TCGA-FG-8182,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-8185-01,TCGA-FG-8185,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-8186-01,TCGA-FG-8186,42.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-8187-01,TCGA-FG-8187,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-8188-01,TCGA-FG-8188,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-8189-01,TCGA-FG-8189,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-8191-01,TCGA-FG-8191,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A4MT-01,TCGA-FG-A4MT,27.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A4MU-01,TCGA-FG-A4MU,58.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A4MW-01,TCGA-FG-A4MW,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A4MX-01,TCGA-FG-A4MX,47.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A4MY-01,TCGA-FG-A4MY,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A60J-01,TCGA-FG-A60J,47.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A60K-01,TCGA-FG-A60K,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A60L-01,TCGA-FG-A60L,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A6IZ-01,TCGA-FG-A6IZ,60.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A6J1-01,TCGA-FG-A6J1,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A6J3-01,TCGA-FG-A6J3,52.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A70Y-01,TCGA-FG-A70Y,20.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A70Z-01,TCGA-FG-A70Z,53.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A710-01,TCGA-FG-A710,50.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A711-01,TCGA-FG-A711,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A713-01,TCGA-FG-A713,74.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A87N-01,TCGA-FG-A87N,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FG-A87Q-01,TCGA-FG-A87Q,61.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-FN-7833-01,TCGA-FN-7833,25.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7467-01,TCGA-HT-7467,54.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7468-01,TCGA-HT-7468,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7469-01,TCGA-HT-7469,30.0,Primary,Group3_NonGBM,Group3_NonGBM,0.0,1.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7470-01,TCGA-HT-7470,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7471-01,TCGA-HT-7471,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7472-01,TCGA-HT-7472,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7473-01,TCGA-HT-7473,28.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7474-01,TCGA-HT-7474,52.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7475-01,TCGA-HT-7475,67.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7476-01,TCGA-HT-7476,26.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7477-01,TCGA-HT-7477,62.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7478-01,TCGA-HT-7478,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7479-01,TCGA-HT-7479,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7480-01,TCGA-HT-7480,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7481-01,TCGA-HT-7481,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7482-01,TCGA-HT-7482,18.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7483-01,TCGA-HT-7483,14.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7485-01,TCGA-HT-7485,42.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7601-01,TCGA-HT-7601,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7602-01,TCGA-HT-7602,21.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7603-01,TCGA-HT-7603,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7604-01,TCGA-HT-7604,50.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7605-01,TCGA-HT-7605,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7606-01,TCGA-HT-7606,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7607-01,TCGA-HT-7607,61.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7608-01,TCGA-HT-7608,61.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7609-01,TCGA-HT-7609,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7610-01,TCGA-HT-7610,25.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7611-01,TCGA-HT-7611,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7616-01,TCGA-HT-7616,75.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7620-01,TCGA-HT-7620,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7676-01,TCGA-HT-7676,26.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7677-01,TCGA-HT-7677,53.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7680-01,TCGA-HT-7680,32.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7681-01,TCGA-HT-7681,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7684-01,TCGA-HT-7684,58.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7686-01,TCGA-HT-7686,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7687-01,TCGA-HT-7687,74.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7688-01,TCGA-HT-7688,59.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7689-01,TCGA-HT-7689,58.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7690-01,TCGA-HT-7690,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7691-01,TCGA-HT-7691,31.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7692-01,TCGA-HT-7692,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7693-01,TCGA-HT-7693,51.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7694-01,TCGA-HT-7694,60.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7695-01,TCGA-HT-7695,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7854-01,TCGA-HT-7854,62.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7855-01,TCGA-HT-7855,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7856-01,TCGA-HT-7856,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7857-01,TCGA-HT-7857,24.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7858-01,TCGA-HT-7858,28.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7860-01,TCGA-HT-7860,60.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7873-01,TCGA-HT-7873,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7874-01,TCGA-HT-7874,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7875-01,TCGA-HT-7875,56.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7877-01,TCGA-HT-7877,20.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7879-01,TCGA-HT-7879,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7880-01,TCGA-HT-7880,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7881-01,TCGA-HT-7881,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7882-01,TCGA-HT-7882,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7884-01,TCGA-HT-7884,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-7902-01,TCGA-HT-7902,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8010-01,TCGA-HT-8010,64.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8011-01,TCGA-HT-8011,55.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8012-01,TCGA-HT-8012,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8013-01,TCGA-HT-8013,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8015-01,TCGA-HT-8015,21.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8018-01,TCGA-HT-8018,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8019-01,TCGA-HT-8019,34.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8104-01,TCGA-HT-8104,51.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8105-01,TCGA-HT-8105,54.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8106-01,TCGA-HT-8106,53.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8107-01,TCGA-HT-8107,62.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8108-01,TCGA-HT-8108,26.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8109-01,TCGA-HT-8109,64.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8110-01,TCGA-HT-8110,57.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8111-01,TCGA-HT-8111,32.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8113-01,TCGA-HT-8113,49.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8114-01,TCGA-HT-8114,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8558-01,TCGA-HT-8558,29.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8563-01,TCGA-HT-8563,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-8564-01,TCGA-HT-8564,47.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A4DS-01,TCGA-HT-A4DS,55.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A4DV-01,TCGA-HT-A4DV,51.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A5R5-01,TCGA-HT-A5R5,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A5R7-01,TCGA-HT-A5R7,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A5R9-01,TCGA-HT-A5R9,48.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A5RA-01,TCGA-HT-A5RA,65.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A5RB-01,TCGA-HT-A5RB,24.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A5RC-01,TCGA-HT-A5RC,70.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A614-01,TCGA-HT-A614,47.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A615-01,TCGA-HT-A615,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A616-01,TCGA-HT-A616,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A617-01,TCGA-HT-A617,47.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A618-01,TCGA-HT-A618,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A61A-01,TCGA-HT-A61A,20.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A61B-01,TCGA-HT-A61B,22.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A61C-01,TCGA-HT-A61C,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A74H-01,TCGA-HT-A74H,62.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A74J-01,TCGA-HT-A74J,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A74K-01,TCGA-HT-A74K,58.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A74L-01,TCGA-HT-A74L,22.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HT-A74O-01,TCGA-HT-A74O,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-7486-01,TCGA-HW-7486,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-7487-01,TCGA-HW-7487,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-7489-01,TCGA-HW-7489,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-7490-01,TCGA-HW-7490,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-7491-01,TCGA-HW-7491,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-7493-01,TCGA-HW-7493,40.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-7495-01,TCGA-HW-7495,45.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-8319-01,TCGA-HW-8319,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-8320-01,TCGA-HW-8320,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-8321-01,TCGA-HW-8321,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-8322-01,TCGA-HW-8322,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-A5KJ-01,TCGA-HW-A5KJ,68.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-A5KK-01,TCGA-HW-A5KK,64.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-A5KL-01,TCGA-HW-A5KL,42.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-HW-A5KM-01,TCGA-HW-A5KM,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-IK-7675-01,TCGA-IK-7675,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-IK-8125-01,TCGA-IK-8125,62.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-KT-A74X-01,TCGA-KT-A74X,26.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-KT-A7W1-01,TCGA-KT-A7W1,45.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A5ET-01,TCGA-P5-A5ET,27.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A5EU-01,TCGA-P5-A5EU,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A5EV-01,TCGA-P5-A5EV,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A5EW-01,TCGA-P5-A5EW,20.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A5EX-01,TCGA-P5-A5EX,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A5EY-01,TCGA-P5-A5EY,21.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A5EZ-01,TCGA-P5-A5EZ,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A5F0-01,TCGA-P5-A5F0,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A5F1-01,TCGA-P5-A5F1,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A5F2-01,TCGA-P5-A5F2,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A5F4-01,TCGA-P5-A5F4,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A5F6-01,TCGA-P5-A5F6,26.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A72U-01,TCGA-P5-A72U,71.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A72W-01,TCGA-P5-A72W,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A72X-01,TCGA-P5-A72X,21.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A72Z-01,TCGA-P5-A72Z,64.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A730-01,TCGA-P5-A730,22.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A731-01,TCGA-P5-A731,59.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A733-01,TCGA-P5-A733,52.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A735-01,TCGA-P5-A735,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A736-01,TCGA-P5-A736,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A737-01,TCGA-P5-A737,47.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A77W-01,TCGA-P5-A77W,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A77X-01,TCGA-P5-A77X,55.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A780-01,TCGA-P5-A780,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-P5-A781-01,TCGA-P5-A781,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A65R-01,TCGA-QH-A65R,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A65S-01,TCGA-QH-A65S,32.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A65V-01,TCGA-QH-A65V,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A65X-01,TCGA-QH-A65X,28.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A65Z-01,TCGA-QH-A65Z,54.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6CS-01,TCGA-QH-A6CS,41.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6CU-01,TCGA-QH-A6CU,52.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6CV-01,TCGA-QH-A6CV,51.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6CW-01,TCGA-QH-A6CW,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6CX-01,TCGA-QH-A6CX,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6CY-01,TCGA-QH-A6CY,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6CZ-01,TCGA-QH-A6CZ,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6X3-01,TCGA-QH-A6X3,27.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6X4-01,TCGA-QH-A6X4,47.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6X5-01,TCGA-QH-A6X5,58.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6X8-01,TCGA-QH-A6X8,56.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6X9-01,TCGA-QH-A6X9,73.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6XA-01,TCGA-QH-A6XA,23.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A6XC-01,TCGA-QH-A6XC,48.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A86X-01,TCGA-QH-A86X,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-QH-A870-01,TCGA-QH-A870,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-R8-A6MK-01,TCGA-R8-A6MK,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-R8-A6ML-01,TCGA-R8-A6ML,52.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-R8-A6MO-01,TCGA-R8-A6MO,53.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-R8-A6YH-01,TCGA-R8-A6YH,,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-RY-A83X-01,TCGA-RY-A83X,46.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-RY-A83Y-01,TCGA-RY-A83Y,45.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-RY-A83Z-01,TCGA-RY-A83Z,54.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-RY-A840-01,TCGA-RY-A840,47.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-RY-A843-01,TCGA-RY-A843,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-RY-A845-01,TCGA-RY-A845,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-RY-A847-01,TCGA-RY-A847,45.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6TS-01,TCGA-S9-A6TS,48.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6TU-01,TCGA-S9-A6TU,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6TV-01,TCGA-S9-A6TV,50.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6TW-01,TCGA-S9-A6TW,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6TX-01,TCGA-S9-A6TX,46.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6TY-01,TCGA-S9-A6TY,50.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6TZ-01,TCGA-S9-A6TZ,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6U0-01,TCGA-S9-A6U0,46.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6U1-01,TCGA-S9-A6U1,22.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6U2-01,TCGA-S9-A6U2,48.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6U5-01,TCGA-S9-A6U5,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6U6-01,TCGA-S9-A6U6,28.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6U8-01,TCGA-S9-A6U8,24.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6U9-01,TCGA-S9-A6U9,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6UA-01,TCGA-S9-A6UA,66.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6UB-01,TCGA-S9-A6UB,52.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6WD-01,TCGA-S9-A6WD,58.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6WE-01,TCGA-S9-A6WE,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6WG-01,TCGA-S9-A6WG,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6WH-01,TCGA-S9-A6WH,73.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6WI-01,TCGA-S9-A6WI,56.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6WL-01,TCGA-S9-A6WL,52.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6WM-01,TCGA-S9-A6WM,59.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6WN-01,TCGA-S9-A6WN,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6WO-01,TCGA-S9-A6WO,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6WP-01,TCGA-S9-A6WP,42.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A6WQ-01,TCGA-S9-A6WQ,57.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7IQ-01,TCGA-S9-A7IQ,45.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7IS-01,TCGA-S9-A7IS,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7IX-01,TCGA-S9-A7IX,57.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7IY-01,TCGA-S9-A7IY,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7IZ-01,TCGA-S9-A7IZ,48.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7J0-01,TCGA-S9-A7J0,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7J1-01,TCGA-S9-A7J1,43.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7J2-01,TCGA-S9-A7J2,25.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7J3-01,TCGA-S9-A7J3,52.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7QW-01,TCGA-S9-A7QW,54.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7QX-01,TCGA-S9-A7QX,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7QY-01,TCGA-S9-A7QY,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7QZ-01,TCGA-S9-A7QZ,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7R1-01,TCGA-S9-A7R1,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7R2-01,TCGA-S9-A7R2,69.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7R3-01,TCGA-S9-A7R3,28.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7R4-01,TCGA-S9-A7R4,46.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7R7-01,TCGA-S9-A7R7,27.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A7R8-01,TCGA-S9-A7R8,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A89V-01,TCGA-S9-A89V,70.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-S9-A89Z-01,TCGA-S9-A89Z,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A7C3-01,TCGA-TM-A7C3,43.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A7C4-01,TCGA-TM-A7C4,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A7C5-01,TCGA-TM-A7C5,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A7CA-01,TCGA-TM-A7CA,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A7CF-01,TCGA-TM-A7CF,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84B-01,TCGA-TM-A84B,40.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84C-01,TCGA-TM-A84C,32.0,Primary,Group3_NonGBM,Group3_NonGBM,0.0,1.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84F-01,TCGA-TM-A84F,48.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84G-01,TCGA-TM-A84G,54.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84H-01,TCGA-TM-A84H,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84I-01,TCGA-TM-A84I,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84J-01,TCGA-TM-A84J,63.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84L-01,TCGA-TM-A84L,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84M-01,TCGA-TM-A84M,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84O-01,TCGA-TM-A84O,61.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84Q-01,TCGA-TM-A84Q,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84R-01,TCGA-TM-A84R,46.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84S-01,TCGA-TM-A84S,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TM-A84T-01,TCGA-TM-A84T,19.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RF-01,TCGA-TQ-A7RF,27.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RG-01,TCGA-TQ-A7RG,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RH-01,TCGA-TQ-A7RH,39.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RI-01,TCGA-TQ-A7RI,37.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RJ-01,TCGA-TQ-A7RJ,25.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RK-01,TCGA-TQ-A7RK,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RM-01,TCGA-TQ-A7RM,41.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RN-01,TCGA-TQ-A7RN,32.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RO-01,TCGA-TQ-A7RO,29.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RP-01,TCGA-TQ-A7RP,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RQ-01,TCGA-TQ-A7RQ,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RR-01,TCGA-TQ-A7RR,38.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RS-01,TCGA-TQ-A7RS,25.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RU-01,TCGA-TQ-A7RU,51.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RV-01,TCGA-TQ-A7RV,27.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A7RW-01,TCGA-TQ-A7RW,32.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-TQ-A8XE-01,TCGA-TQ-A8XE,42.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-VM-A8C8-01,TCGA-VM-A8C8,50.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-VM-A8C9-01,TCGA-VM-A8C9,37.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-VM-A8CA-01,TCGA-VM-A8CA,54.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-VM-A8CB-01,TCGA-VM-A8CB,33.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-VM-A8CD-01,TCGA-VM-A8CD,58.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-VM-A8CE-01,TCGA-VM-A8CE,25.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-VM-A8CF-01,TCGA-VM-A8CF,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-VM-A8CH-01,TCGA-VM-A8CH,24.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-VV-A829-01,TCGA-VV-A829,44.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-VV-A86M-01,TCGA-VV-A86M,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-VW-A7QS-01,TCGA-VW-A7QS,35.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-VW-A8FI-01,TCGA-VW-A8FI,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-W9-A837-01,TCGA-W9-A837,47.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-WH-A86K-01,TCGA-WH-A86K,65.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-WY-A858-01,TCGA-WY-A858,32.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-WY-A859-01,TCGA-WY-A859,34.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-WY-A85A-01,TCGA-WY-A85A,20.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-WY-A85B-01,TCGA-WY-A85B,24.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-WY-A85C-01,TCGA-WY-A85C,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-WY-A85D-01,TCGA-WY-A85D,60.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-WY-A85E-01,TCGA-WY-A85E,48.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0171-02,TCGA-06-0171,,Recurrence,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-06-0221-02,TCGA-06-0221,,Recurrence,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+TCGA_DiffuseGlioma,TCGA-02-0001-01,TCGA-02-0001,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0003-01,TCGA-02-0003,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0006-01,TCGA-02-0006,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0007-01,TCGA-02-0007,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0009-01,TCGA-02-0009,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0010-01,TCGA-02-0010,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0011-01,TCGA-02-0011,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0014-01,TCGA-02-0014,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0015-01,TCGA-02-0015,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0016-01,TCGA-02-0016,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0021-01,TCGA-02-0021,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0023-01,TCGA-02-0023,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0024-01,TCGA-02-0024,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0025-01,TCGA-02-0025,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0026-01,TCGA-02-0026,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0027-01,TCGA-02-0027,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0028-01,TCGA-02-0028,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0033-01,TCGA-02-0033,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0034-01,TCGA-02-0034,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0037-01,TCGA-02-0037,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0038-01,TCGA-02-0038,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0039-01,TCGA-02-0039,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0043-01,TCGA-02-0043,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0046-01,TCGA-02-0046,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0048-01,TCGA-02-0048,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0051-01,TCGA-02-0051,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0052-01,TCGA-02-0052,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0054-01,TCGA-02-0054,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0057-01,TCGA-02-0057,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0058-01,TCGA-02-0058,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0059-01,TCGA-02-0059,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0060-01,TCGA-02-0060,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0064-01,TCGA-02-0064,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0068-01,TCGA-02-0068,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0069-01,TCGA-02-0069,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0070-01,TCGA-02-0070,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0071-01,TCGA-02-0071,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0074-01,TCGA-02-0074,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0075-01,TCGA-02-0075,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0079-01,TCGA-02-0079,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0080-01,TCGA-02-0080,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0083-01,TCGA-02-0083,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0084-01,TCGA-02-0084,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0085-01,TCGA-02-0085,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0086-01,TCGA-02-0086,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0087-01,TCGA-02-0087,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0089-01,TCGA-02-0089,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0099-01,TCGA-02-0099,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0102-01,TCGA-02-0102,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0104-01,TCGA-02-0104,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0106-01,TCGA-02-0106,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0107-01,TCGA-02-0107,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0111-01,TCGA-02-0111,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0113-01,TCGA-02-0113,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0114-01,TCGA-02-0114,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0115-01,TCGA-02-0115,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0116-01,TCGA-02-0116,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0258-01,TCGA-02-0258,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0260-01,TCGA-02-0260,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0266-01,TCGA-02-0266,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0269-01,TCGA-02-0269,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0271-01,TCGA-02-0271,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0281-01,TCGA-02-0281,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0285-01,TCGA-02-0285,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0289-01,TCGA-02-0289,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0290-01,TCGA-02-0290,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0317-01,TCGA-02-0317,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0321-01,TCGA-02-0321,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0324-01,TCGA-02-0324,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0325-01,TCGA-02-0325,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0326-01,TCGA-02-0326,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0330-01,TCGA-02-0330,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0332-01,TCGA-02-0332,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0333-01,TCGA-02-0333,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0337-01,TCGA-02-0337,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0338-01,TCGA-02-0338,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0339-01,TCGA-02-0339,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0422-01,TCGA-02-0422,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0430-01,TCGA-02-0430,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0432-01,TCGA-02-0432,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0440-01,TCGA-02-0440,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0446-01,TCGA-02-0446,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0451-01,TCGA-02-0451,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-0456-01,TCGA-02-0456,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-2466-01,TCGA-02-2466,61.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-02-2470-01,TCGA-02-2470,57.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0119-01,TCGA-06-0119,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0121-01,TCGA-06-0121,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0122-01,TCGA-06-0122,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0124-01,TCGA-06-0124,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0126-01,TCGA-06-0126,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0127-01,TCGA-06-0127,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0128-01,TCGA-06-0128,,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0133-01,TCGA-06-0133,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0137-01,TCGA-06-0137,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0139-01,TCGA-06-0139,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0140-01,TCGA-06-0140,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0142-01,TCGA-06-0142,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0143-01,TCGA-06-0143,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0145-01,TCGA-06-0145,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0146-01,TCGA-06-0146,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0147-01,TCGA-06-0147,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0148-01,TCGA-06-0148,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0149-01,TCGA-06-0149,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0150-01,TCGA-06-0150,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0151-01,TCGA-06-0151,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,True
+TCGA_DiffuseGlioma,TCGA-06-0152-01,TCGA-06-0152,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0154-01,TCGA-06-0154,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0155-01,TCGA-06-0155,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0159-01,TCGA-06-0159,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0160-01,TCGA-06-0160,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0162-01,TCGA-06-0162,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0164-01,TCGA-06-0164,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0165-01,TCGA-06-0165,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0166-01,TCGA-06-0166,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0167-01,TCGA-06-0167,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0169-01,TCGA-06-0169,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0173-01,TCGA-06-0173,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0175-01,TCGA-06-0175,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0176-01,TCGA-06-0176,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0177-01,TCGA-06-0177,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0179-01,TCGA-06-0179,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0182-01,TCGA-06-0182,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0185-01,TCGA-06-0185,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0188-01,TCGA-06-0188,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0189-01,TCGA-06-0189,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0192-01,TCGA-06-0192,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0194-01,TCGA-06-0194,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0195-01,TCGA-06-0195,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0197-01,TCGA-06-0197,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0201-01,TCGA-06-0201,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0206-01,TCGA-06-0206,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0208-01,TCGA-06-0208,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0213-01,TCGA-06-0213,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0214-01,TCGA-06-0214,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0216-01,TCGA-06-0216,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0237-01,TCGA-06-0237,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0240-01,TCGA-06-0240,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0241-01,TCGA-06-0241,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0394-01,TCGA-06-0394,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0397-01,TCGA-06-0397,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0402-01,TCGA-06-0402,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0409-01,TCGA-06-0409,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0410-01,TCGA-06-0410,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0412-01,TCGA-06-0412,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0413-01,TCGA-06-0413,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0414-01,TCGA-06-0414,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0648-01,TCGA-06-0648,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0650-01,TCGA-06-0650,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0875-01,TCGA-06-0875,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0876-01,TCGA-06-0876,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0877-01,TCGA-06-0877,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0879-01,TCGA-06-0879,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0881-01,TCGA-06-0881,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-0939-01,TCGA-06-0939,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-1084-01,TCGA-06-1084,54.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-1086-01,TCGA-06-1086,42.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-1087-01,TCGA-06-1087,75.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-1800-01,TCGA-06-1800,61.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-1801-01,TCGA-06-1801,56.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-1802-01,TCGA-06-1802,61.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-1805-01,TCGA-06-1805,28.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-1806-01,TCGA-06-1806,47.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,True
+TCGA_DiffuseGlioma,TCGA-06-2566-01,TCGA-06-2566,23.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,True
+TCGA_DiffuseGlioma,TCGA-06-6388-01,TCGA-06-6388,64.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-6389-01,TCGA-06-6389,49.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-6390-01,TCGA-06-6390,58.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-6693-01,TCGA-06-6693,64.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-6694-01,TCGA-06-6694,76.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-6695-01,TCGA-06-6695,64.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-6697-01,TCGA-06-6697,65.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-6698-01,TCGA-06-6698,53.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-6699-01,TCGA-06-6699,58.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-6700-01,TCGA-06-6700,76.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-6701-01,TCGA-06-6701,60.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-A5U0-01,TCGA-06-A5U0,21.0,Primary,Group3_NonGBM,Group3_NonGBM,0.0,1.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-A5U1-01,TCGA-06-A5U1,78.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-A6S0-01,TCGA-06-A6S0,79.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-A6S1-01,TCGA-06-A6S1,53.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-A7TK-01,TCGA-06-A7TK,64.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-06-A7TL-01,TCGA-06-A7TL,30.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0244-01,TCGA-08-0244,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0245-01,TCGA-08-0245,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0246-01,TCGA-08-0246,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0344-01,TCGA-08-0344,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0345-01,TCGA-08-0345,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0346-01,TCGA-08-0346,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0347-01,TCGA-08-0347,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0348-01,TCGA-08-0348,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0349-01,TCGA-08-0349,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0350-01,TCGA-08-0350,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0351-01,TCGA-08-0351,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0352-01,TCGA-08-0352,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0353-01,TCGA-08-0353,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0354-01,TCGA-08-0354,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0355-01,TCGA-08-0355,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0356-01,TCGA-08-0356,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0357-01,TCGA-08-0357,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0358-01,TCGA-08-0358,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0359-01,TCGA-08-0359,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0375-01,TCGA-08-0375,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0380-01,TCGA-08-0380,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0389-01,TCGA-08-0389,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0390-01,TCGA-08-0390,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0392-01,TCGA-08-0392,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0509-01,TCGA-08-0509,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0510-01,TCGA-08-0510,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0512-01,TCGA-08-0512,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0514-01,TCGA-08-0514,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0516-01,TCGA-08-0516,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0517-01,TCGA-08-0517,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0518-01,TCGA-08-0518,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0520-01,TCGA-08-0520,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0521-01,TCGA-08-0521,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0524-01,TCGA-08-0524,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0525-01,TCGA-08-0525,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0529-01,TCGA-08-0529,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-08-0531-01,TCGA-08-0531,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0615-01,TCGA-12-0615,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0620-01,TCGA-12-0620,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0654-01,TCGA-12-0654,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0656-01,TCGA-12-0656,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0657-01,TCGA-12-0657,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0662-01,TCGA-12-0662,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0670-01,TCGA-12-0670,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0688-01,TCGA-12-0688,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0691-01,TCGA-12-0691,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0692-01,TCGA-12-0692,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0703-01,TCGA-12-0703,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0707-01,TCGA-12-0707,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0769-01,TCGA-12-0769,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0772-01,TCGA-12-0772,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0773-01,TCGA-12-0773,,Primary,Group3_NonGBM,Group3_NonGBM,0.0,1.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0775-01,TCGA-12-0775,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0776-01,TCGA-12-0776,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0778-01,TCGA-12-0778,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0780-01,TCGA-12-0780,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0818-01,TCGA-12-0818,,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0819-01,TCGA-12-0819,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0820-01,TCGA-12-0820,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0822-01,TCGA-12-0822,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0826-01,TCGA-12-0826,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0827-01,TCGA-12-0827,,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0828-01,TCGA-12-0828,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-0829-01,TCGA-12-0829,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1088-01,TCGA-12-1088,53.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1089-01,TCGA-12-1089,64.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1090-01,TCGA-12-1090,58.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1091-01,TCGA-12-1091,10.0,Primary,Group3_NonGBM,Group3_NonGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1092-01,TCGA-12-1092,58.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1093-01,TCGA-12-1093,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1094-01,TCGA-12-1094,56.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1095-01,TCGA-12-1095,65.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1096-01,TCGA-12-1096,55.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1097-01,TCGA-12-1097,61.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1098-01,TCGA-12-1098,75.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1099-01,TCGA-12-1099,68.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1598-01,TCGA-12-1598,75.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1599-01,TCGA-12-1599,47.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1600-01,TCGA-12-1600,86.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-1602-01,TCGA-12-1602,58.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-3644-01,TCGA-12-3644,47.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-3646-01,TCGA-12-3646,59.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-3648-01,TCGA-12-3648,61.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-3649-01,TCGA-12-3649,76.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-3651-01,TCGA-12-3651,77.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-12-5301-01,TCGA-12-5301,59.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-0736-01,TCGA-14-0736,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-0740-01,TCGA-14-0740,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-0783-01,TCGA-14-0783,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-0786-01,TCGA-14-0786,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-0812-01,TCGA-14-0812,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-0813-01,TCGA-14-0813,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-0862-01,TCGA-14-0862,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-0865-01,TCGA-14-0865,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-0866-01,TCGA-14-0866,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-0867-01,TCGA-14-0867,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1037-01,TCGA-14-1037,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1043-01,TCGA-14-1043,61.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1395-01,TCGA-14-1395,52.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1396-01,TCGA-14-1396,78.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1401-01,TCGA-14-1401,54.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1402-01,TCGA-14-1402,58.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1450-01,TCGA-14-1450,57.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1451-01,TCGA-14-1451,39.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1452-01,TCGA-14-1452,60.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1453-01,TCGA-14-1453,69.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1454-01,TCGA-14-1454,54.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1455-01,TCGA-14-1455,61.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1456-01,TCGA-14-1456,23.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1458-01,TCGA-14-1458,54.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1459-01,TCGA-14-1459,63.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1794-01,TCGA-14-1794,59.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1795-01,TCGA-14-1795,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1821-01,TCGA-14-1821,31.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-1827-01,TCGA-14-1827,51.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-2555-01,TCGA-14-2555,44.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-3476-01,TCGA-14-3476,74.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-3477-01,TCGA-14-3477,38.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-14-4157-01,TCGA-14-4157,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-15-1446-01,TCGA-15-1446,55.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-15-1447-01,TCGA-15-1447,36.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-15-1449-01,TCGA-15-1449,65.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-16-0848-01,TCGA-16-0848,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-16-0849-01,TCGA-16-0849,,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-16-0850-01,TCGA-16-0850,,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-16-0861-01,TCGA-16-0861,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-16-1047-01,TCGA-16-1047,66.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-16-1048-01,TCGA-16-1048,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-16-1055-01,TCGA-16-1055,48.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-16-1056-01,TCGA-16-1056,55.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-16-1060-01,TCGA-16-1060,70.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-16-1062-01,TCGA-16-1062,57.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-16-1063-01,TCGA-16-1063,72.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-16-1460-01,TCGA-16-1460,36.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-0955-01,TCGA-19-0955,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-0957-01,TCGA-19-0957,,Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-0960-01,TCGA-19-0960,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-0962-01,TCGA-19-0962,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-0963-01,TCGA-19-0963,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-0964-01,TCGA-19-0964,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-1385-01,TCGA-19-1385,69.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-1386-01,TCGA-19-1386,51.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-1387-01,TCGA-19-1387,81.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-1388-01,TCGA-19-1388,58.0,Primary,Group3_NonGBM,Group3_NonGBM,0.0,1.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-1389-01,TCGA-19-1389,51.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-1392-01,TCGA-19-1392,72.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-1786-01,TCGA-19-1786,64.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-1789-01,TCGA-19-1789,69.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-1790-01,TCGA-19-1790,56.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-1791-01,TCGA-19-1791,82.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-2621-01,TCGA-19-2621,83.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-2623-01,TCGA-19-2623,65.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-2631-01,TCGA-19-2631,74.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-4068-01,TCGA-19-4068,68.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-5947-01,TCGA-19-5947,47.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-5950-01,TCGA-19-5950,52.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-5951-01,TCGA-19-5951,76.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-5952-01,TCGA-19-5952,62.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-5953-01,TCGA-19-5953,58.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-5954-01,TCGA-19-5954,72.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-5955-01,TCGA-19-5955,83.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-5956-01,TCGA-19-5956,53.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-5958-01,TCGA-19-5958,56.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-5959-01,TCGA-19-5959,77.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-A60I-01,TCGA-19-A60I,39.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-A6J4-01,TCGA-19-A6J4,68.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-19-A6J5-01,TCGA-19-A6J5,40.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-26-1438-01,TCGA-26-1438,36.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-26-1439-01,TCGA-26-1439,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-26-1440-01,TCGA-26-1440,48.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-26-1443-01,TCGA-26-1443,60.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-26-1799-01,TCGA-26-1799,68.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-26-6173-01,TCGA-26-6173,57.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-26-6174-01,TCGA-26-6174,65.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-26-A7UX-01,TCGA-26-A7UX,47.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-27-1833-01,TCGA-27-1833,67.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-27-1836-01,TCGA-27-1836,33.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-27-1838-01,TCGA-27-1838,59.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-27-2518-01,TCGA-27-2518,52.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-27-2527-01,TCGA-27-2527,81.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-1746-01,TCGA-28-1746,77.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-1749-01,TCGA-28-1749,73.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-1750-01,TCGA-28-1750,40.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-1751-01,TCGA-28-1751,61.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-1752-01,TCGA-28-1752,42.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-1755-01,TCGA-28-1755,52.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-1756-01,TCGA-28-1756,78.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-1757-01,TCGA-28-1757,71.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-2501-01,TCGA-28-2501,,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-2502-01,TCGA-28-2502,65.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-2506-01,TCGA-28-2506,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-5211-01,TCGA-28-5211,42.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-5214-01,TCGA-28-5214,53.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-5219-01,TCGA-28-5219,47.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-28-6450-01,TCGA-28-6450,60.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-1973-01,TCGA-32-1973,21.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-1976-01,TCGA-32-1976,65.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-1977-01,TCGA-32-1977,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-1978-01,TCGA-32-1978,57.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-1979-01,TCGA-32-1979,69.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-1986-01,TCGA-32-1986,68.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-1987-01,TCGA-32-1987,49.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-1991-01,TCGA-32-1991,60.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-2491-01,TCGA-32-2491,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-2494-01,TCGA-32-2494,58.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-2495-01,TCGA-32-2495,59.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-4208-01,TCGA-32-4208,25.0,Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-4209-01,TCGA-32-4209,40.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-4210-01,TCGA-32-4210,73.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-4211-01,TCGA-32-4211,56.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-32-4719-01,TCGA-32-4719,73.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-41-2573-01,TCGA-41-2573,59.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-41-2575-01,TCGA-41-2575,75.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-41-3392-01,TCGA-41-3392,88.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-41-3393-01,TCGA-41-3393,81.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-41-6646-01,TCGA-41-6646,73.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-4W-AA9R-01,TCGA-4W-AA9R,61.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-4W-AA9S-01,TCGA-4W-AA9S,69.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-4W-AA9T-01,TCGA-4W-AA9T,54.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-74-6573-01,TCGA-74-6573,67.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-74-6575-01,TCGA-74-6575,73.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-74-6577-01,TCGA-74-6577,51.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-74-6578-01,TCGA-74-6578,58.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-74-6581-01,TCGA-74-6581,77.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-74-6584-01,TCGA-74-6584,55.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-4934-01,TCGA-76-4934,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-4935-01,TCGA-76-4935,52.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6191-01,TCGA-76-6191,57.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6192-01,TCGA-76-6192,74.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6193-01,TCGA-76-6193,78.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6280-01,TCGA-76-6280,57.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6282-01,TCGA-76-6282,63.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6283-01,TCGA-76-6283,71.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6285-01,TCGA-76-6285,64.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6286-01,TCGA-76-6286,60.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6656-01,TCGA-76-6656,66.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6657-01,TCGA-76-6657,74.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6660-01,TCGA-76-6660,73.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6661-01,TCGA-76-6661,54.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6662-01,TCGA-76-6662,58.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6663-01,TCGA-76-6663,44.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-76-6664-01,TCGA-76-6664,49.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-81-5910-01,TCGA-81-5910,64.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-81-5911-01,TCGA-81-5911,33.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-87-5896-01,TCGA-87-5896,50.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-OX-A56R-01,TCGA-OX-A56R,68.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-RR-A6KA-01,TCGA-RR-A6KA,72.0,Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-RR-A6KB-01,TCGA-RR-A6KB,51.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_DiffuseGlioma,TCGA-RR-A6KC-01,TCGA-RR-A6KC,55.0,Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+TCGA_SKCM,TCGA-BF-A1PU-01,TCGA-BF-A1PU,46.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-BF-A1PV-01,TCGA-BF-A1PV,74.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-BF-A1PX-01,TCGA-BF-A1PX,56.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-BF-A1PZ-01,TCGA-BF-A1PZ,71.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-BF-A1Q0-01,TCGA-BF-A1Q0,80.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-BF-A3DJ-01,TCGA-BF-A3DJ,36.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-BF-A3DL-01,TCGA-BF-A3DL,84.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-BF-A3DM-01,TCGA-BF-A3DM,63.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-BF-A3DN-01,TCGA-BF-A3DN,81.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-BF-A5EO-01,TCGA-BF-A5EO,65.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-BF-A5EP-01,TCGA-BF-A5EP,75.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-BF-A5EQ-01,TCGA-BF-A5EQ,63.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-BF-A5ER-01,TCGA-BF-A5ER,63.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-BF-A5ES-01,TCGA-BF-A5ES,76.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-D3-A5GT-01,TCGA-D3-A5GT,43.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-D9-A3Z4-01,TCGA-D9-A3Z4,54.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-D9-A4Z2-01,TCGA-D9-A4Z2,50.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-D9-A4Z3-01,TCGA-D9-A4Z3,73.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-D9-A4Z5-01,TCGA-D9-A4Z5,68.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A1NK-01,TCGA-EB-A1NK,48.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A24C-01,TCGA-EB-A24C,56.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A24D-01,TCGA-EB-A24D,72.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A299-01,TCGA-EB-A299,63.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A3HV-01,TCGA-EB-A3HV,37.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A3XB-01,TCGA-EB-A3XB,63.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A3XC-01,TCGA-EB-A3XC,74.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A3XD-01,TCGA-EB-A3XD,53.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A3XE-01,TCGA-EB-A3XE,77.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A3XF-01,TCGA-EB-A3XF,57.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A3Y6-01,TCGA-EB-A3Y6,56.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A3Y7-01,TCGA-EB-A3Y7,86.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A41A-01,TCGA-EB-A41A,90.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A41B-01,TCGA-EB-A41B,76.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A42Y-01,TCGA-EB-A42Y,73.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A42Z-01,TCGA-EB-A42Z,49.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A430-01,TCGA-EB-A430,83.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A431-01,TCGA-EB-A431,34.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A44N-01,TCGA-EB-A44N,59.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A44O-01,TCGA-EB-A44O,69.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A44P-01,TCGA-EB-A44P,58.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A4IQ-01,TCGA-EB-A4IQ,42.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A4IS-01,TCGA-EB-A4IS,77.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A4OY-01,TCGA-EB-A4OY,65.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A4OZ-01,TCGA-EB-A4OZ,41.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A4P0-01,TCGA-EB-A4P0,82.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A4XL-01,TCGA-EB-A4XL,56.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A551-01,TCGA-EB-A551,78.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A553-01,TCGA-EB-A553,62.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A57M-01,TCGA-EB-A57M,56.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A5FP-01,TCGA-EB-A5FP,65.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A5SE-01,TCGA-EB-A5SE,73.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A5SF-01,TCGA-EB-A5SF,78.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A5UM-01,TCGA-EB-A5UM,48.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A5VU-01,TCGA-EB-A5VU,56.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A6QY-01,TCGA-EB-A6QY,71.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-EB-A6QZ-01,TCGA-EB-A6QZ,76.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-EB-A6R0-01,TCGA-EB-A6R0,58.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-ER-A194-01,TCGA-ER-A194,77.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-ER-A196-01,TCGA-ER-A196,64.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-ER-A19K-01,TCGA-ER-A19K,79.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-ER-A19T-01,TCGA-ER-A19T,51.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-ER-A2NB-01,TCGA-ER-A2NB,57.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-ER-A2NF-01,TCGA-ER-A2NF,53.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-ER-A42H-01,TCGA-ER-A42H,76.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-FR-A2OS-01,TCGA-FR-A2OS,49.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-FR-A3R1-01,TCGA-FR-A3R1,69.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-FR-A726-01,TCGA-FR-A726,90.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-FR-A728-01,TCGA-FR-A728,54.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-FS-A1ZN-01,TCGA-FS-A1ZN,43.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-FW-A5DX-01,TCGA-FW-A5DX,71.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-GF-A2C7-01,TCGA-GF-A2C7,48.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-GF-A769-01,TCGA-GF-A769,39.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-GN-A263-01,TCGA-GN-A263,24.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-GN-A26C-01,TCGA-GN-A26C,77.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-GN-A4U5-01,TCGA-GN-A4U5,61.0,Primary,,,,,True,True
+TCGA_SKCM,TCGA-IH-A3EA-01,TCGA-IH-A3EA,61.0,Primary,,,,,True,False
+TCGA_SKCM,TCGA-3N-A9WB-06,TCGA-3N-A9WB,71.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-3N-A9WC-06,TCGA-3N-A9WC,82.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-3N-A9WD-06,TCGA-3N-A9WD,82.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-BF-AAP0-06,TCGA-BF-AAP0,40.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A1Q1-06,TCGA-D3-A1Q1,79.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A1Q3-06,TCGA-D3-A1Q3,64.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A1Q4-06,TCGA-D3-A1Q4,53.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A1Q5-06,TCGA-D3-A1Q5,60.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A1Q6-06,TCGA-D3-A1Q6,55.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A1Q7-06,TCGA-D3-A1Q7,42.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A1Q8-06,TCGA-D3-A1Q8,33.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A1Q9-06,TCGA-D3-A1Q9,72.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A1QA-06,TCGA-D3-A1QA,55.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A1QB-06,TCGA-D3-A1QB,75.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A2J6-06,TCGA-D3-A2J6,65.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A2J7-06,TCGA-D3-A2J7,67.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A2J8-06,TCGA-D3-A2J8,48.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A2J9-06,TCGA-D3-A2J9,75.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A2JA-06,TCGA-D3-A2JA,68.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A2JB-06,TCGA-D3-A2JB,70.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A2JC-06,TCGA-D3-A2JC,53.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A2JD-06,TCGA-D3-A2JD,58.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A2JE-06,TCGA-D3-A2JE,75.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A2JF-06,TCGA-D3-A2JF,74.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A2JG-06,TCGA-D3-A2JG,30.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A2JH-06,TCGA-D3-A2JH,68.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A2JK-06,TCGA-D3-A2JK,24.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A2JL-06,TCGA-D3-A2JL,43.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A2JN-06,TCGA-D3-A2JN,46.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A2JO-06,TCGA-D3-A2JO,50.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A2JP-06,TCGA-D3-A2JP,37.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A3BZ-06,TCGA-D3-A3BZ,63.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A3C1-06,TCGA-D3-A3C1,,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A3C3-06,TCGA-D3-A3C3,,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A3C6-06,TCGA-D3-A3C6,54.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A3C7-06,TCGA-D3-A3C7,57.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A3C8-06,TCGA-D3-A3C8,58.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A3CB-06,TCGA-D3-A3CB,39.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A3CC-06,TCGA-D3-A3CC,69.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A3CE-06,TCGA-D3-A3CE,74.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A3CF-06,TCGA-D3-A3CF,61.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A3ML-06,TCGA-D3-A3ML,70.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A3MO-06,TCGA-D3-A3MO,47.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A3MR-06,TCGA-D3-A3MR,42.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A3MU-06,TCGA-D3-A3MU,53.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A3MV-06,TCGA-D3-A3MV,38.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A51E-06,TCGA-D3-A51E,39.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A51F-06,TCGA-D3-A51F,51.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A51G-06,TCGA-D3-A51G,,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A51H-06,TCGA-D3-A51H,60.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A51J-06,TCGA-D3-A51J,19.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A51K-06,TCGA-D3-A51K,51.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A51N-06,TCGA-D3-A51N,56.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A51R-06,TCGA-D3-A51R,60.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A51T-06,TCGA-D3-A51T,59.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A5GL-06,TCGA-D3-A5GL,74.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A5GO-06,TCGA-D3-A5GO,61.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A5GR-06,TCGA-D3-A5GR,23.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A5GS-06,TCGA-D3-A5GS,58.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A5GU-06,TCGA-D3-A5GU,36.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A8GB-06,TCGA-D3-A8GB,48.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A8GC-06,TCGA-D3-A8GC,48.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A8GD-06,TCGA-D3-A8GD,63.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A8GE-06,TCGA-D3-A8GE,26.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A8GI-06,TCGA-D3-A8GI,68.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A8GJ-06,TCGA-D3-A8GJ,18.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A8GK-06,TCGA-D3-A8GK,45.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A8GL-06,TCGA-D3-A8GL,43.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A8GM-06,TCGA-D3-A8GM,73.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A8GN-06,TCGA-D3-A8GN,27.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A8GO-06,TCGA-D3-A8GO,,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A8GP-06,TCGA-D3-A8GP,77.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A8GQ-06,TCGA-D3-A8GQ,66.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A8GR-06,TCGA-D3-A8GR,54.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D3-A8GS-06,TCGA-D3-A8GS,52.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D3-A8GV-06,TCGA-D3-A8GV,25.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D9-A148-06,TCGA-D9-A148,40.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D9-A149-06,TCGA-D9-A149,65.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D9-A1JW-06,TCGA-D9-A1JW,82.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D9-A1JX-06,TCGA-D9-A1JX,80.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D9-A1X3-06,TCGA-D9-A1X3,63.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D9-A3Z1-06,TCGA-D9-A3Z1,66.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D9-A3Z3-06,TCGA-D9-A3Z3,39.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D9-A4Z6-06,TCGA-D9-A4Z6,54.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D9-A6E9-06,TCGA-D9-A6E9,75.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-D9-A6EA-06,TCGA-D9-A6EA,70.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D9-A6EC-06,TCGA-D9-A6EC,56.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-D9-A6EG-06,TCGA-D9-A6EG,56.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-DA-A1HV-06,TCGA-DA-A1HV,75.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-DA-A1HW-06,TCGA-DA-A1HW,37.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-DA-A1HY-06,TCGA-DA-A1HY,42.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-DA-A1I0-06,TCGA-DA-A1I0,63.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-DA-A1I1-06,TCGA-DA-A1I1,55.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-DA-A1I2-06,TCGA-DA-A1I2,45.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-DA-A1I4-06,TCGA-DA-A1I4,51.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-DA-A1I5-06,TCGA-DA-A1I5,27.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-DA-A1I7-06,TCGA-DA-A1I7,62.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-DA-A1I8-06,TCGA-DA-A1I8,63.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-DA-A1IA-06,TCGA-DA-A1IA,32.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-DA-A1IB-06,TCGA-DA-A1IB,69.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-DA-A1IC-06,TCGA-DA-A1IC,81.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-DA-A3F2-06,TCGA-DA-A3F2,55.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-DA-A3F3-06,TCGA-DA-A3F3,52.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-DA-A3F5-06,TCGA-DA-A3F5,45.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-DA-A3F8-06,TCGA-DA-A3F8,39.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-DA-A95V-06,TCGA-DA-A95V,83.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-DA-A95W-06,TCGA-DA-A95W,52.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-DA-A95X-06,TCGA-DA-A95X,62.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-DA-A95Y-06,TCGA-DA-A95Y,68.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-DA-A95Z-06,TCGA-DA-A95Z,87.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EB-A44Q-06,TCGA-EB-A44Q,51.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EB-A44R-06,TCGA-EB-A44R,52.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EB-A5KH-06,TCGA-EB-A5KH,55.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EB-A5SG-06,TCGA-EB-A5SG,57.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EB-A5SH-06,TCGA-EB-A5SH,60.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EB-A5UL-06,TCGA-EB-A5UL,71.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EB-A5UN-06,TCGA-EB-A5UN,49.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EB-A5VV-06,TCGA-EB-A5VV,74.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EB-A6L9-06,TCGA-EB-A6L9,55.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A17X-06,TCGA-EE-A17X,54.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A17Y-06,TCGA-EE-A17Y,69.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A17Z-06,TCGA-EE-A17Z,57.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A180-06,TCGA-EE-A180,69.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A181-06,TCGA-EE-A181,82.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A182-06,TCGA-EE-A182,84.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A183-06,TCGA-EE-A183,48.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A184-06,TCGA-EE-A184,72.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A185-06,TCGA-EE-A185,55.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A20B-06,TCGA-EE-A20B,66.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A20C-06,TCGA-EE-A20C,59.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A20F-06,TCGA-EE-A20F,53.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A20H-06,TCGA-EE-A20H,56.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A20I-06,TCGA-EE-A20I,79.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A29A-06,TCGA-EE-A29A,68.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A29B-06,TCGA-EE-A29B,67.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A29C-06,TCGA-EE-A29C,20.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A29D-06,TCGA-EE-A29D,87.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A29E-06,TCGA-EE-A29E,54.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A29G-06,TCGA-EE-A29G,53.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A29H-06,TCGA-EE-A29H,59.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A29L-06,TCGA-EE-A29L,78.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A29M-06,TCGA-EE-A29M,33.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A29N-06,TCGA-EE-A29N,78.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A29P-06,TCGA-EE-A29P,73.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A29Q-06,TCGA-EE-A29Q,70.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A29R-06,TCGA-EE-A29R,48.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A29S-06,TCGA-EE-A29S,79.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A29T-06,TCGA-EE-A29T,51.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A29V-06,TCGA-EE-A29V,85.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A29W-06,TCGA-EE-A29W,42.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A29X-06,TCGA-EE-A29X,58.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2A0-06,TCGA-EE-A2A0,77.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2A1-06,TCGA-EE-A2A1,46.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2A2-06,TCGA-EE-A2A2,71.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2A5-06,TCGA-EE-A2A5,43.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2A6-06,TCGA-EE-A2A6,43.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A2GB-06,TCGA-EE-A2GB,51.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GC-06,TCGA-EE-A2GC,82.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GD-06,TCGA-EE-A2GD,58.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GE-06,TCGA-EE-A2GE,44.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A2GH-06,TCGA-EE-A2GH,34.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A2GI-06,TCGA-EE-A2GI,39.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GJ-06,TCGA-EE-A2GJ,83.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GK-06,TCGA-EE-A2GK,46.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GL-06,TCGA-EE-A2GL,40.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GM-06,TCGA-EE-A2GM,70.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GN-06,TCGA-EE-A2GN,67.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GO-06,TCGA-EE-A2GO,66.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GP-06,TCGA-EE-A2GP,80.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GR-06,TCGA-EE-A2GR,78.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GS-06,TCGA-EE-A2GS,28.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A2GT-06,TCGA-EE-A2GT,77.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2GU-06,TCGA-EE-A2GU,65.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2M5-06,TCGA-EE-A2M5,49.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A2M6-06,TCGA-EE-A2M6,61.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A2M7-06,TCGA-EE-A2M7,66.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A2M8-06,TCGA-EE-A2M8,54.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A2MC-06,TCGA-EE-A2MC,73.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2MD-06,TCGA-EE-A2MD,52.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2ME-06,TCGA-EE-A2ME,51.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2MF-06,TCGA-EE-A2MF,39.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2MG-06,TCGA-EE-A2MG,23.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A2MH-06,TCGA-EE-A2MH,66.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A2MI-06,TCGA-EE-A2MI,43.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2MJ-06,TCGA-EE-A2MJ,60.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2MK-06,TCGA-EE-A2MK,18.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A2ML-06,TCGA-EE-A2ML,35.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2MM-06,TCGA-EE-A2MM,63.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2MN-06,TCGA-EE-A2MN,58.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2MP-06,TCGA-EE-A2MP,34.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A2MQ-06,TCGA-EE-A2MQ,70.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2MR-06,TCGA-EE-A2MR,61.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2MS-06,TCGA-EE-A2MS,72.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2MT-06,TCGA-EE-A2MT,45.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A2MU-06,TCGA-EE-A2MU,71.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A3AA-06,TCGA-EE-A3AA,47.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A3AB-06,TCGA-EE-A3AB,30.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A3AC-06,TCGA-EE-A3AC,47.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A3AD-06,TCGA-EE-A3AD,50.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A3AE-06,TCGA-EE-A3AE,52.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A3AF-06,TCGA-EE-A3AF,48.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A3AG-06,TCGA-EE-A3AG,25.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A3AH-06,TCGA-EE-A3AH,30.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A3J3-06,TCGA-EE-A3J3,42.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A3J4-06,TCGA-EE-A3J4,72.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A3J5-06,TCGA-EE-A3J5,71.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A3J7-06,TCGA-EE-A3J7,43.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A3J8-06,TCGA-EE-A3J8,59.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A3JA-06,TCGA-EE-A3JA,44.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A3JB-06,TCGA-EE-A3JB,60.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A3JD-06,TCGA-EE-A3JD,70.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A3JE-06,TCGA-EE-A3JE,75.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-EE-A3JH-06,TCGA-EE-A3JH,54.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-EE-A3JI-06,TCGA-EE-A3JI,48.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A193-06,TCGA-ER-A193,62.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A195-06,TCGA-ER-A195,46.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A197-06,TCGA-ER-A197,83.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A198-06,TCGA-ER-A198,45.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A199-06,TCGA-ER-A199,86.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A19A-06,TCGA-ER-A19A,79.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A19B-06,TCGA-ER-A19B,42.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A19C-06,TCGA-ER-A19C,77.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A19D-06,TCGA-ER-A19D,46.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A19E-06,TCGA-ER-A19E,36.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A19F-06,TCGA-ER-A19F,82.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A19G-06,TCGA-ER-A19G,48.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A19H-06,TCGA-ER-A19H,40.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A19J-06,TCGA-ER-A19J,54.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A19L-06,TCGA-ER-A19L,35.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A19M-06,TCGA-ER-A19M,36.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A19N-06,TCGA-ER-A19N,47.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A19O-06,TCGA-ER-A19O,56.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A19P-06,TCGA-ER-A19P,47.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A19Q-06,TCGA-ER-A19Q,37.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A19S-06,TCGA-ER-A19S,81.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A19W-06,TCGA-ER-A19W,48.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A1A1-06,TCGA-ER-A1A1,58.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A2NC-06,TCGA-ER-A2NC,50.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A2ND-06,TCGA-ER-A2ND,57.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A2NE-06,TCGA-ER-A2NE,39.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A2NG-06,TCGA-ER-A2NG,43.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A2NH-06,TCGA-ER-A2NH,49.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A3ES-06,TCGA-ER-A3ES,25.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A3ET-06,TCGA-ER-A3ET,64.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A3EV-06,TCGA-ER-A3EV,55.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-ER-A3PL-06,TCGA-ER-A3PL,30.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A42K-06,TCGA-ER-A42K,40.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-ER-A42L-06,TCGA-ER-A42L,49.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FR-A3YN-06,TCGA-FR-A3YN,44.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FR-A3YO-06,TCGA-FR-A3YO,,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FR-A44A-06,TCGA-FR-A44A,29.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FR-A69P-06,TCGA-FR-A69P,34.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FR-A729-06,TCGA-FR-A729,38.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FR-A7U8-06,TCGA-FR-A7U8,50.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FR-A7U9-06,TCGA-FR-A7U9,63.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FR-A7UA-06,TCGA-FR-A7UA,65.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FR-A8YC-06,TCGA-FR-A8YC,78.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FR-A8YD-06,TCGA-FR-A8YD,56.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FR-A8YE-06,TCGA-FR-A8YE,41.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FS-A1YW-06,TCGA-FS-A1YW,52.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1YX-06,TCGA-FS-A1YX,39.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FS-A1YY-06,TCGA-FS-A1YY,55.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FS-A1Z0-06,TCGA-FS-A1Z0,32.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1Z3-06,TCGA-FS-A1Z3,72.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1Z4-06,TCGA-FS-A1Z4,62.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1Z7-06,TCGA-FS-A1Z7,19.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FS-A1ZA-06,TCGA-FS-A1ZA,45.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZB-06,TCGA-FS-A1ZB,57.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZC-06,TCGA-FS-A1ZC,51.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZD-06,TCGA-FS-A1ZD,63.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FS-A1ZE-06,TCGA-FS-A1ZE,40.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZF-06,TCGA-FS-A1ZF,78.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FS-A1ZG-06,TCGA-FS-A1ZG,60.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZH-06,TCGA-FS-A1ZH,71.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FS-A1ZJ-06,TCGA-FS-A1ZJ,75.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZK-06,TCGA-FS-A1ZK,68.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZM-06,TCGA-FS-A1ZM,74.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FS-A1ZP-06,TCGA-FS-A1ZP,52.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZQ-06,TCGA-FS-A1ZQ,31.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZR-06,TCGA-FS-A1ZR,36.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FS-A1ZS-06,TCGA-FS-A1ZS,54.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FS-A1ZT-06,TCGA-FS-A1ZT,55.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZU-06,TCGA-FS-A1ZU,70.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZW-06,TCGA-FS-A1ZW,65.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZY-06,TCGA-FS-A1ZY,71.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A1ZZ-06,TCGA-FS-A1ZZ,54.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A4F0-06,TCGA-FS-A4F0,67.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A4F2-06,TCGA-FS-A4F2,46.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A4F4-06,TCGA-FS-A4F4,64.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A4F5-06,TCGA-FS-A4F5,77.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A4F8-06,TCGA-FS-A4F8,52.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FS-A4F9-06,TCGA-FS-A4F9,80.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A4FB-06,TCGA-FS-A4FB,46.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FS-A4FC-06,TCGA-FS-A4FC,75.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FS-A4FD-06,TCGA-FS-A4FD,39.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FW-A3I3-06,TCGA-FW-A3I3,59.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FW-A3R5-06,TCGA-FW-A3R5,68.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FW-A3TU-06,TCGA-FW-A3TU,72.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-FW-A3TV-06,TCGA-FW-A3TV,57.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-FW-A5DY-06,TCGA-FW-A5DY,48.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GF-A3OT-06,TCGA-GF-A3OT,58.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GF-A4EO-06,TCGA-GF-A4EO,74.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-GF-A6C8-06,TCGA-GF-A6C8,62.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-GF-A6C9-06,TCGA-GF-A6C9,78.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GN-A262-06,TCGA-GN-A262,47.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-GN-A264-06,TCGA-GN-A264,60.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GN-A265-06,TCGA-GN-A265,53.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-GN-A266-06,TCGA-GN-A266,45.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GN-A267-06,TCGA-GN-A267,38.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GN-A268-06,TCGA-GN-A268,83.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GN-A26A-06,TCGA-GN-A26A,63.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-GN-A26D-06,TCGA-GN-A26D,72.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GN-A4U3-06,TCGA-GN-A4U3,30.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GN-A4U4-06,TCGA-GN-A4U4,73.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GN-A4U7-06,TCGA-GN-A4U7,56.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-GN-A4U8-06,TCGA-GN-A4U8,51.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-GN-A4U9-06,TCGA-GN-A4U9,71.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GN-A8LK-06,TCGA-GN-A8LK,70.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GN-A8LL-06,TCGA-GN-A8LL,68.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-GN-A9SD-06,TCGA-GN-A9SD,59.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-HR-A2OG-06,TCGA-HR-A2OG,50.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-HR-A2OH-06,TCGA-HR-A2OH,46.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-LH-A9QB-06,TCGA-LH-A9QB,24.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-OD-A75X-06,TCGA-OD-A75X,49.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-QB-A6FS-06,TCGA-QB-A6FS,49.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-QB-AA9O-06,TCGA-QB-AA9O,73.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-RP-A690-06,TCGA-RP-A690,66.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-RP-A693-06,TCGA-RP-A693,77.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-RP-A694-06,TCGA-RP-A694,71.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-RP-A695-06,TCGA-RP-A695,,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-RP-A6K9-06,TCGA-RP-A6K9,,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-W3-A824-06,TCGA-W3-A824,63.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-W3-A825-06,TCGA-W3-A825,60.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-W3-A828-06,TCGA-W3-A828,66.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-W3-AA1O-06,TCGA-W3-AA1O,85.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-W3-AA1Q-06,TCGA-W3-AA1Q,57.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-W3-AA1R-06,TCGA-W3-AA1R,71.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-W3-AA1V-06,TCGA-W3-AA1V,63.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-W3-AA1W-06,TCGA-W3-AA1W,64.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-W3-AA21-06,TCGA-W3-AA21,26.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-WE-A8JZ-06,TCGA-WE-A8JZ,70.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-WE-A8K1-06,TCGA-WE-A8K1,74.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-WE-A8K5-06,TCGA-WE-A8K5,65.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-WE-A8K6-06,TCGA-WE-A8K6,79.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-WE-A8ZM-06,TCGA-WE-A8ZM,70.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-WE-A8ZN-06,TCGA-WE-A8ZN,57.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-WE-A8ZO-06,TCGA-WE-A8ZO,73.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-WE-A8ZQ-06,TCGA-WE-A8ZQ,48.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-WE-A8ZT-06,TCGA-WE-A8ZT,25.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-WE-A8ZX-06,TCGA-WE-A8ZX,45.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-WE-A8ZY-06,TCGA-WE-A8ZY,62.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-WE-AA9Y-06,TCGA-WE-AA9Y,37.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-WE-AAA0-06,TCGA-WE-AAA0,47.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-WE-AAA3-06,TCGA-WE-AAA3,84.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-WE-AAA4-06,TCGA-WE-AAA4,56.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-XV-AB01-06,TCGA-XV-AB01,54.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-YD-A89C-06,TCGA-YD-A89C,43.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-YD-A9TA-06,TCGA-YD-A9TA,75.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-YD-A9TB-06,TCGA-YD-A9TB,,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-YG-AA3O-06,TCGA-YG-AA3O,62.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-YG-AA3P-06,TCGA-YG-AA3P,63.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-Z2-A8RT-06,TCGA-Z2-A8RT,42.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-Z2-AA3S-06,TCGA-Z2-AA3S,58.0,Metastasis,,,,,True,False
+TCGA_SKCM,TCGA-Z2-AA3V-06,TCGA-Z2-AA3V,57.0,Metastasis,,,,,True,True
+TCGA_SKCM,TCGA-GN-A269-01,TCGA-GN-A269,70.0,Primary,,,,,False,True
+CPTAC_GBM,C3L-00104,C3L-00104,58.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-00365,C3L-00365,59.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-00674,C3L-00674,45.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-00677,C3L-00677,69.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01040,C3L-01040,77.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01043,C3L-01043,59.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01045,C3L-01045,73.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,True
+CPTAC_GBM,C3L-01046,C3L-01046,50.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01048,C3L-01048,60.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01049,C3L-01049,46.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01061,C3L-01061,66.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01142,C3L-01142,42.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3L-01146,C3L-01146,59.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3L-01149,C3L-01149,48.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01154,C3L-01154,51.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01155,C3L-01155,66.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01156,C3L-01156,57.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01157,C3L-01157,66.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01327,C3L-01327,74.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-01834,C3L-01834,68.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3L-01887,C3L-01887,48.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-02041,C3L-02041,51.0,,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+CPTAC_GBM,C3L-02465,C3L-02465,50.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-02504,C3L-02504,71.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-02542,C3L-02542,58.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-02642,C3L-02642,77.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-02704,C3L-02704,54.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-02705,C3L-02705,60.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-02707,C3L-02707,58.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-02708,C3L-02708,43.0,,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+CPTAC_GBM,C3L-02900,C3L-02900,52.0,,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+CPTAC_GBM,C3L-02955,C3L-02955,76.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3L-02970,C3L-02970,58.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-02984,C3L-02984,34.0,,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+CPTAC_GBM,C3L-03260,C3L-03260,75.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3L-03266,C3L-03266,61.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-03387,C3L-03387,70.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-03390,C3L-03390,44.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-03392,C3L-03392,50.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3L-03400,C3L-03400,38.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3L-03405,C3L-03405,59.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-03407,C3L-03407,57.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3L-03681,C3L-03681,62.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-03727,C3L-03727,71.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3L-03728,C3L-03728,80.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-03744,C3L-03744,75.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-03748,C3L-03748,64.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3L-03968,C3L-03968,60.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3L-04084,C3L-04084,63.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-00661,C3N-00661,49.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-00662,C3N-00662,77.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-00663,C3N-00663,39.0,,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+CPTAC_GBM,C3N-00665,C3N-00665,65.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01192,C3N-01192,60.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01196,C3N-01196,67.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01334,C3N-01334,64.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01364,C3N-01364,34.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,True
+CPTAC_GBM,C3N-01366,C3N-01366,63.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01367,C3N-01367,74.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3N-01368,C3N-01368,65.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01369,C3N-01369,57.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3N-01505,C3N-01505,74.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01515,C3N-01515,73.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01517,C3N-01517,49.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01518,C3N-01518,72.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01798,C3N-01798,44.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01814,C3N-01814,48.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01815,C3N-01815,71.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01816,C3N-01816,53.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,True
+CPTAC_GBM,C3N-01818,C3N-01818,60.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01851,C3N-01851,47.0,,Group3_NonGBM,Group3_NonGBM,0.0,1.0,True,False
+CPTAC_GBM,C3N-01852,C3N-01852,59.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01856,C3N-01856,66.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-01857,C3N-01857,69.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-02181,C3N-02181,53.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3N-02183,C3N-02183,63.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3N-02185,C3N-02185,61.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3N-02186,C3N-02186,53.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-02188,C3N-02188,59.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-02190,C3N-02190,53.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-02255,C3N-02255,88.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3N-02256,C3N-02256,65.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-02769,C3N-02769,53.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-02770,C3N-02770,70.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-02782,C3N-02782,47.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-02783,C3N-02783,24.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3N-02784,C3N-02784,37.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+CPTAC_GBM,C3N-02785,C3N-02785,69.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-02786,C3N-02786,39.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-02788,C3N-02788,64.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-03070,C3N-03070,65.0,,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+CPTAC_GBM,C3N-03088,C3N-03088,31.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,True
+CPTAC_GBM,C3N-03180,C3N-03180,53.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-03182,C3N-03182,47.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-03183,C3N-03183,53.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-03184,C3N-03184,35.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-03186,C3N-03186,54.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-03188,C3N-03188,54.0,,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+CPTAC_GBM,C3N-03473,C3N-03473,30.0,,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-HF-2548-TP,GLSS-HF-2548,52.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-HF-2829-TP,GLSS-HF-2829,44.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-HF-2869-TP,GLSS-HF-2869,35.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-HF-2919-TP,GLSS-HF-2919,64.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-HF-2934-TP,GLSS-HF-2934,46.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-HF-2998-TP,GLSS-HF-2998,67.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-HF-3050-TP,GLSS-HF-3050,63.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-HF-3081-TP,GLSS-HF-3081,62.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-HF-3162-TP,GLSS-HF-3162,52.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R056-TP,GLSS-SM-R056,42.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R060-TP,GLSS-SM-R060,31.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R061-TP,GLSS-SM-R061,41.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R064-TP,GLSS-SM-R064,56.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R066-TP,GLSS-SM-R066,51.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R067-TP,GLSS-SM-R067,51.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R068-TP,GLSS-SM-R068,74.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R070-TP,GLSS-SM-R070,72.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R071-TP,GLSS-SM-R071,65.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R100-TP,GLSS-SM-R100,45.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R101-TP,GLSS-SM-R101,63.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R106-TP,GLSS-SM-R106,51.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R107-TP,GLSS-SM-R107,52.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R108-TP,GLSS-SM-R108,56.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R109-TP,GLSS-SM-R109,51.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-SM-R110-TP,GLSS-SM-R110,49.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-06-0125-TP,TCGA-06-0125,63.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-06-0190-TP,TCGA-06-0190,62.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-06-0210-TP,TCGA-06-0210,72.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-06-0211-TP,TCGA-06-0211,47.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-14-1034-TP,TCGA-14-1034,60.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-DH-A669-TP,TCGA-DH-A669,70.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-DU-5870-TP,TCGA-DU-5870,34.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-DU-6397-TP,TCGA-DU-6397,45.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-DU-6404-TP,TCGA-DU-6404,24.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-DU-6407-TP,TCGA-DU-6407,35.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-DU-7304-TP,TCGA-DU-7304,43.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-FG-5963-TP,TCGA-FG-5963,23.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-FG-5965-TP,TCGA-FG-5965,39.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-FG-A4MT-TP,TCGA-FG-A4MT,27.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-TM-A7CF-TP,TCGA-TM-A7CF,41.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-TQ-A7RK-TP,TCGA-TQ-A7RK,29.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-TQ-A7RV-TP,TCGA-TQ-A7RV,27.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+GLASS_DiffuseGlioma,TCGA-TQ-A8XE-TP,TCGA-TQ-A8XE,42.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,True,False
+GLASS_DiffuseGlioma,GLSS-19-0266-TP,GLSS-19-0266,71.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-19-0267-TP,GLSS-19-0267,61.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-19-0269-TP,GLSS-19-0269,57.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-19-0270-TP,GLSS-19-0270,61.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-19-0271-TP,GLSS-19-0271,56.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-19-0272-TP,GLSS-19-0272,49.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-19-0273-TP,GLSS-19-0273,48.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-19-0274-TP,GLSS-19-0274,72.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-19-0277-TP,GLSS-19-0277,71.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-19-0278-TP,GLSS-19-0278,47.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-19-0279-TP,GLSS-19-0279,34.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-19-0280-TP,GLSS-19-0280,58.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-AT-00P1-TP,GLSS-AT-00P1,47.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-AT-00P2-TP,GLSS-AT-00P2,75.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-AT-00P3-TP,GLSS-AT-00P3,50.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-AT-00P4-TP,GLSS-AT-00P4,65.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-AT-00P5-TP,GLSS-AT-00P5,54.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-AT-00P6-TP,GLSS-AT-00P6,58.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-AT-GP01-TP,GLSS-AT-GP01,58.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R001-TP,GLSS-CU-R001,70.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R002-TP,GLSS-CU-R002,42.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R004-TP,GLSS-CU-R004,50.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R005-TP,GLSS-CU-R005,58.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R007-TP,GLSS-CU-R007,69.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R008-TP,GLSS-CU-R008,46.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R009-TP,GLSS-CU-R009,67.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R010-TP,GLSS-CU-R010,50.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R011-TP,GLSS-CU-R011,53.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R012-TP,GLSS-CU-R012,49.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R013-TP,GLSS-CU-R013,67.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R014-TP,GLSS-CU-R014,57.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R015-TP,GLSS-CU-R015,47.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R018-TP,GLSS-CU-R018,52.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-CU-R019-TP,GLSS-CU-R019,48.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DF-0006-TP,GLSS-DF-0006,36.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DF-0013-TP,GLSS-DF-0013,30.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DF-0014-TP,GLSS-DF-0014,62.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0001-TP,GLSS-DK-0001,,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0002-TP,GLSS-DK-0002,,Tumor Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0003-TP,GLSS-DK-0003,,Tumor Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0004-TP,GLSS-DK-0004,,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0005-TP,GLSS-DK-0005,,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0006-TP,GLSS-DK-0006,,Tumor Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0007-TP,GLSS-DK-0007,,Tumor Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0008-TP,GLSS-DK-0008,,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0009-TP,GLSS-DK-0009,,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0011-TP,GLSS-DK-0011,,Tumor Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0012-TP,GLSS-DK-0012,,Tumor Primary,Group1_MolGBM,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0013-TP,GLSS-DK-0013,,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0014-TP,GLSS-DK-0014,,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-DK-0015-TP,GLSS-DK-0015,,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-HF-3016-TP,GLSS-HF-3016,45.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-HF-3118-TP,GLSS-HF-3118,67.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-HK-0001-TP,GLSS-HK-0001,62.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-HK-0002-TP,GLSS-HK-0002,37.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-HK-0003-TP,GLSS-HK-0003,67.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-HK-0004-TP,GLSS-HK-0004,24.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,0.0,1.0,False,False
+GLASS_DiffuseGlioma,GLSS-HK-0005-TP,GLSS-HK-0005,46.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-JX-0006-TP,GLSS-JX-0006,33.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-LU-00B9-TP,GLSS-LU-00B9,40.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-LU-00C1-TP,GLSS-LU-00C1,36.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-LU-00C2-TP,GLSS-LU-00C2,63.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-LU-00C4-TP,GLSS-LU-00C4,53.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-LU-00C7-TP,GLSS-LU-00C7,55.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-LU-0B10-TP,GLSS-LU-0B10,67.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-LU-0B12-TP,GLSS-LU-0B12,47.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-LU-0B13-TP,GLSS-LU-0B13,45.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0001-TP,GLSS-MD-0001,45.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0005-TP,GLSS-MD-0005,40.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0006-TP,GLSS-MD-0006,52.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0009-TP,GLSS-MD-0009,26.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0012-TP,GLSS-MD-0012,33.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0014-TP,GLSS-MD-0014,49.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0020-TP,GLSS-MD-0020,46.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0021-TP,GLSS-MD-0021,25.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0022-TP,GLSS-MD-0022,68.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0023-TP,GLSS-MD-0023,65.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0025-TP,GLSS-MD-0025,60.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0026-TP,GLSS-MD-0026,77.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0027-TP,GLSS-MD-0027,30.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0030-TP,GLSS-MD-0030,21.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0035-TP,GLSS-MD-0035,44.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0036-TP,GLSS-MD-0036,53.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0038-TP,GLSS-MD-0038,41.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0041-TP,GLSS-MD-0041,45.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0042-TP,GLSS-MD-0042,72.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0043-TP,GLSS-MD-0043,31.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0044-TP,GLSS-MD-0044,56.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0045-TP,GLSS-MD-0045,52.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0046-TP,GLSS-MD-0046,59.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0047-TP,GLSS-MD-0047,33.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0048-TP,GLSS-MD-0048,48.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0049-TP,GLSS-MD-0049,51.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0082-TP,GLSS-MD-0082,24.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0086-TP,GLSS-MD-0086,34.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0088-TP,GLSS-MD-0088,30.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0089-TP,GLSS-MD-0089,38.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0090-TP,GLSS-MD-0090,33.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0091-TP,GLSS-MD-0091,48.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0092-TP,GLSS-MD-0092,29.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0093-TP,GLSS-MD-0093,30.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0094-TP,GLSS-MD-0094,32.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0097-TP,GLSS-MD-0097,38.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0112-TP,GLSS-MD-0112,42.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-LP01-TP,GLSS-MD-LP01,30.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-LP02-TP,GLSS-MD-LP02,28.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-LP04-TP,GLSS-MD-LP04,45.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-LP10-TP,GLSS-MD-LP10,49.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MG-0001-TP,GLSS-MG-0001,55.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MG-0002-TP,GLSS-MG-0002,56.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MG-0003-TP,GLSS-MG-0003,69.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MG-0005-TP,GLSS-MG-0005,68.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MG-0006-TP,GLSS-MG-0006,63.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MG-0007-TP,GLSS-MG-0007,45.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MG-0009-TP,GLSS-MG-0009,70.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MG-0010-TP,GLSS-MG-0010,68.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MG-0011-TP,GLSS-MG-0011,61.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MG-0015-TP,GLSS-MG-0015,62.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-NS-0001-TP,GLSS-NS-0001,37.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0001-TP,GLSS-SF-0001,28.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0002-TP,GLSS-SF-0002,26.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0004-TP,GLSS-SF-0004,22.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0005-TP,GLSS-SF-0005,39.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0006-TP,GLSS-SF-0006,22.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0007-TP,GLSS-SF-0007,30.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0008-TP,GLSS-SF-0008,44.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0009-TP,GLSS-SF-0009,28.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0010-TP,GLSS-SF-0010,41.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0011-TP,GLSS-SF-0011,30.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0012-TP,GLSS-SF-0012,35.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0013-TP,GLSS-SF-0013,24.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0015-TP,GLSS-SF-0015,38.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0016-TP,GLSS-SF-0016,35.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0018-TP,GLSS-SF-0018,49.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,True
+GLASS_DiffuseGlioma,GLSS-SF-0020-TP,GLSS-SF-0020,27.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0021-TP,GLSS-SF-0021,27.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0024-TP,GLSS-SF-0024,34.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0025-TP,GLSS-SF-0025,39.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0026-TP,GLSS-SF-0026,36.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0027-TP,GLSS-SF-0027,56.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0028-TP,GLSS-SF-0028,30.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0029-TP,GLSS-SF-0029,52.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0032-TP,GLSS-SF-0032,46.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0039-TP,GLSS-SF-0039,28.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0058-TP,GLSS-SF-0058,47.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0060-TP,GLSS-SF-0060,21.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0065-TP,GLSS-SF-0065,38.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0069-TP,GLSS-SF-0069,34.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0157-TP,GLSS-SF-0157,27.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0161-TP,GLSS-SF-0161,35.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0163-TP,GLSS-SF-0163,28.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0170-TP,GLSS-SF-0170,62.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0334-TP,GLSS-SF-0334,33.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0339-TP,GLSS-SF-0339,29.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SM-R057-TP,GLSS-SM-R057,53.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SM-R058-TP,GLSS-SM-R058,67.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SM-R062-TP,GLSS-SM-R062,24.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SM-R075-TP,GLSS-SM-R075,49.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SM-R096-TP,GLSS-SM-R096,47.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SM-R097-TP,GLSS-SM-R097,61.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SU-0001-TP,GLSS-SU-0001,28.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SU-0004-TP,GLSS-SU-0004,51.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SU-0005-TP,GLSS-SU-0005,19.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SU-0007-TP,GLSS-SU-0007,44.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SU-0202-TP,GLSS-SU-0202,33.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SU-0270-TP,GLSS-SU-0270,48.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,TCGA-06-0152-TP,TCGA-06-0152,68.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,TCGA-06-0171-TP,TCGA-06-0171,65.0,Tumor Primary,Group1_MolGBM,Group1_MolGBM,0.0,0.0,False,False
+GLASS_DiffuseGlioma,TCGA-06-0221-TP,TCGA-06-0221,31.0,Tumor Primary,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,TCGA-14-0736-TP,TCGA-14-0736,49.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,TCGA-14-1402-TP,TCGA-14-1402,58.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,TCGA-19-0957-TP,TCGA-19-0957,48.0,Tumor Primary,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0003-R1,GLSS-MD-0003,46.0,First Recurrence,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0004-R1,GLSS-MD-0004,53.0,First Recurrence,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0017-R1,GLSS-MD-0017,55.0,First Recurrence,Group3_NonGBM,Group3_NonGBM,0.0,1.0,False,False
+GLASS_DiffuseGlioma,GLSS-MD-0018-R1,GLSS-MD-0018,37.0,First Recurrence,Group2_Unconfirmed,Group2_Unconfirmed,0.0,0.0,False,True
+GLASS_DiffuseGlioma,GLSS-MD-0113-R1,GLSS-MD-0113,41.0,First Recurrence,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SF-0017-R2,GLSS-SF-0017,27.0,Second Recurrence,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False
+GLASS_DiffuseGlioma,GLSS-SM-R076-R1,GLSS-SM-R076,38.0,First Recurrence,Group3_NonGBM,Group3_NonGBM,1.0,0.0,False,False

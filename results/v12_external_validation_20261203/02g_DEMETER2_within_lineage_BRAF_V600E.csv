@@ -1,0 +1,9 @@
+OncotreeLineage,n_V600E,V600E_median,n_nonV600E,nonV600E_median,MW_p,note
+Bone,1,-0.468197980207,15,-0.467222136441,,n<3 in at least one group; descriptive only
+Bowel,8,0.0220466055353999,40,-0.0773370774376999,0.1004689255909345,tested
+Breast,1,-0.4505928529649999,76,-0.2881624575009999,,n<3 in at least one group; descriptive only
+CNS/Brain,3,-0.323601979231,52,-0.302440855319,0.8753192300362116,tested
+Liver,1,-0.977231983181,17,-0.343831221417,,n<3 in at least one group; descriptive only
+Ovary/Fallopian Tube,1,-0.513230409363,35,-0.3461318652139999,,n<3 in at least one group; descriptive only
+Skin,32,-0.0891921341601,15,-0.416531195834,0.0434117200390813,tested
+Thyroid,4,-0.516045382617,0,,,n<3 in at least one group; descriptive only

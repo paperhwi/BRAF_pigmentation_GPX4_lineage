@@ -1,4 +1,4 @@
-# Reproducibility guide for v11
+# Reproducibility guide for v12
 
 ## Recalculate Supplementary Fig. 5d
 
@@ -57,3 +57,8 @@ Raw multi-gigabyte public matrices are retrieved directly from their official so
 ## Complementary Pan-Cancer & External Cohort Validation (`v11`, 2026-12-03)
 
 - Scripts in `scripts/v11_external_validation_20261203/` (`01`–`04` and `01_build_v11_md_docx_and_zip.py`) and results in `results/v11_external_validation_20261203/` (`01a`–`03e` CSVs) plus `supplement/S10_External_Validation_PanCancer_RNAi_TCGA_CPTAC_GLASS.xlsx` preserve 100% parity with WHO 2021 CNS5 3-group rules, global `LN-464` exclusion, fixed `S2` panels (`GBA1`/`GBA` Entrez `2629`, 19-gene `AXL - MITF`), patient deduplication, within-platform testing, and the `n < 3` non-testing rule across DepMap Pan-cancer CRISPR/CTRPv2, DEMETER2 Combined RNAi (Figshare `9170975`), TCGA PanCan Atlas (GBM/LGG/SKCM), CPTAC-GBM (mRNA + MS proteomics), and GLASS.
+
+
+## v12 Audit & Synchronized Release (`v12`, 2026-12-03)
+
+- Scripts in `scripts/v12_audit_and_external_validation_20261203/` (`replay_v11.py`, `recompute_patient_v12.py`, `build_figures_v12.py`, `revise_text_v12.py`, `finalize_v12.py`) and results in `results/v12_external_validation_20261203/` (`01a`–`03f` CSVs) document the audited `v12` numbers (`NMC-G1 −1.632`, `DBTRG-05MG 12.356`), `S7` endpoint-excluded global *z*-AUC replay (0/440, 0/487, 0/491 adjusted *q* < 0.05 in glioma; melanoma GPX4 inhibitors ranked #1–#3 at *q* ≤ 0.00148 / 0.00186), `S9` `v12_Test_Status` (`n < 3` labeled `Descriptive only`), and `S10` specimen selection manifest (`03f_Selected_Specimens`).
