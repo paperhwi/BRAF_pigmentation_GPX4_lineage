@@ -1,0 +1,5 @@
+cohort,SAMPLE_TYPE,n,n_with_age,n_age_missing
+TCGA_MolGBM_Group1,Primary,178,138,40
+TCGA_MolGBM_Group1,Recurrence,1,0,1
+TCGA_SKCM_V600E,Metastasis,127,124,3
+TCGA_SKCM_V600E,Primary,29,29,0

@@ -1,4 +1,17 @@
-# Reproducibility guide for v12
+# Reproducibility guide for v13
+
+## Recalculate the v13 audit tables
+
+Install [requirements.txt](../requirements.txt). The v13 script reads the checked-in figure source tables, DepMap model scores, CTRPv2 AUC joins, and v12 specimen manifest. It requires the following public inputs:
+
+- DepMap Public 24Q4 `Gene.csv`, `Model.csv`, `OmicsDefaultModelProfiles.csv` and `OmicsSomaticMutationsMAFProfile.maf` under `--depmap-dir`.
+- The public cBioPortal CPTAC panel responses `gbm_cptac_2021_mrna_panels_v2.json` and `gbm_cptac_2021_prot_panels_v2.json` under `--cbio-cache`. These are JSON arrays from the `gbm_cptac_2021_mrna` and `gbm_cptac_2021_protein_quantification` profiles. The [external-cohort code](../scripts/v11_external_validation_20261203/03_external_patient_cohorts_validation.py) documents the `/api/molecular-profiles/{profile}/molecular-data/fetch` requests, the CPTAC sample selection, and the panel Entrez mapping from S2 and `Gene.csv`.
+
+```bash
+python scripts/v13_audit_20261204/recompute_v13_audits.py --depmap-dir path/to/depmap24Q4 --cbio-cache path/to/cbioportal --out replay_v13
+```
+
+The script verifies all six audit tables against the [published v13 tables](../results/v13_audit_20261204/). It recalculates TCGA specimen counts and age/primary-tumor sensitivities, the corrected DEMETER2 partial-rank tests, CPTAC complete-case matched-gene correlations, the GLASS ten-comparison BH adjustment, and the CTRPv2 default-DNA-profile sensitivity.
 
 ## Recalculate Supplementary Fig. 5d
 
@@ -54,9 +67,9 @@ Raw multi-gigabyte public matrices are retrieved directly from their official so
 - Sensitivity subsets exclude eight Cellosaurus-flagged intra-glioma lines or omit `AM-38` and `DBTRG-05MG` to assess epithelioid-GBM/PXA overlap. The additional Group 1+2 exclusion of `NMC-G1` leaves 66 CRISPR models.
 
 
-## Complementary Pan-Cancer & External Cohort Validation (`v11`, 2026-12-03)
+## Earlier pan-cancer and external-cohort analyses
 
-- Scripts in `scripts/v11_external_validation_20261203/` (`01`–`04` and `01_build_v11_md_docx_and_zip.py`) and results in `results/v11_external_validation_20261203/` (`01a`–`03e` CSVs) plus `supplement/S10_External_Validation_PanCancer_RNAi_TCGA_CPTAC_GLASS.xlsx` preserve 100% parity with WHO 2021 CNS5 3-group rules, global `LN-464` exclusion, fixed `S2` panels (`GBA1`/`GBA` Entrez `2629`, 19-gene `AXL - MITF`), patient deduplication, within-platform testing, and the `n < 3` non-testing rule across DepMap Pan-cancer CRISPR/CTRPv2, DEMETER2 Combined RNAi (Figshare `9170975`), TCGA PanCan Atlas (GBM/LGG/SKCM), CPTAC-GBM (mRNA + MS proteomics), and GLASS.
+- Scripts in `scripts/v11_external_validation_20261203/` document input retrieval and the original external-cohort analyses. Tumor screening criteria depend on cohort-specific annotation and coverage. The v12 tables include the selected specimens, and v13 supplies the corrected DEMETER2 partial-rank inference in the current S10 workbook.
 
 
 ## v12 Audit & Synchronized Release (`v12`, 2026-12-03)

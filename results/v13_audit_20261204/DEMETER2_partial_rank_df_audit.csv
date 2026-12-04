@@ -1,0 +1,4 @@
+feature,n,rho,v12_p_using_n_minus_2,residual_df,corrected_nominal_p,covariates
+Pigmentation core (5) | 4-covar,32,-0.1505574492677397,0.4107921622394638,26,0.44443369637278635,Lysosome_Core4;Cys_GSH_Core;MITF_Single;AXL_Program_Orig10
+Lysosome core (4) | 4-covar,32,0.3360403812103415,0.06005363674026487,26,0.08040543345224167,Melanin_Core5;Cys_GSH_Core;MITF_Single;AXL_Program_Orig10
+Cys/GSH core (6) | 4-covar,32,0.20543403312492498,0.2593380081508418,26,0.294301731519098,Melanin_Core5;Lysosome_Core4;MITF_Single;AXL_Program_Orig10

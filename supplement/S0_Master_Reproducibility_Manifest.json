@@ -1282,7 +1282,7 @@
       "adjusted_positive_nominal_nonferro": 50
     }
   ],
-  "Revision": "v12 (2026-12-03)",
+  "Revision": "v13 (2026-12-04)",
   "S10_external_datasets": "Pan-cancer model fits, DEMETER2 RNAi, cohort-specific tumor screening and paired-expression comparisons.",
   "Supplement_files_S0_to_S10": [
     "S0_Master_Reproducibility_Manifest.json",
@@ -1296,5 +1296,16 @@
     "S7_CTRPv2_pan_drug_specificity_glioma_and_melanoma.csv",
     "S8_Reproducibility_Models_GEO_and_CTRPv2_Workbook.xlsx",
     "S9_WHO2021_Glioma_Classification_and_Lineage_Reanalysis.xlsx"
-  ]
+  ],
+  "S10_v13_audit": {
+    "RNAi_partial_rank": "Two-sided residual-rank t test with n minus covariate design rank minus 1 degrees of freedom.",
+    "Sensitivity_tables": [
+      "CPTAC_matched_gene_panel_sensitivity.csv",
+      "CTRPv2_default_DNA_profile_sensitivity.csv",
+      "DEMETER2_partial_rank_df_audit.csv",
+      "GLASS_Group1_vs_Group3_BH.csv",
+      "TCGA_SuppFig8b_specimen_counts.csv",
+      "TCGA_specimen_and_age_sensitivity.csv"
+    ]
+  }
 }
